@@ -1,0 +1,6 @@
+stage,stage_label,arm,reference_pass_pct,reference_pass,delta_pp
+0,Direct LLM,direct_llm_no_docs_gpt_5_4_mini,0.0,0,0.0
+1,+ Documentation,direct_llm_docs_only_gpt_5_4_mini,1.4,1,1.4
+2,+ Workflow contract,latticemind_ablate_no_validator_gpt_5_4_mini,58.0,40,56.5
+3,+ Validation gate,latticemind_ablate_no_repair_gpt_5_4_mini,79.7,55,21.7
+4,+ Recovery loop (= LatticeMind),latticemind_full_gpt_5_4_mini,100.0,69,20.3

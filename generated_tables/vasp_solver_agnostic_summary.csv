@@ -1,0 +1,20 @@
+case_id,axes,reference_pass,execution_success,generated_input_count,executed_input_count,expected_step_count
+ge_scf_primitive_cell,SCF (semiconductor),True,True,3,1,1
+nacl_rocksalt_scf,"SCF (ionic, 2-species)",True,True,3,1,1
+diamond_scf_reference_cell,SCF (wide-gap),True,True,3,1,1
+si_scf_dos_fixed_cell,SCF -> DOS,True,True,6,2,2
+fe_spin_dos,spin SCF -> DOS,True,True,6,2,2
+diamond_scf_band_fixed_cell,SCF -> band,True,True,6,2,2
+gaas_scf_band_structure,SCF -> band (III-V),True,True,6,2,2
+al_kmesh_scan,k-mesh scan (3x SCF),True,True,9,3,3
+diamond_eos_three_point_compact,EOS scan (3x SCF),True,True,9,3,3
+ta_bcc_reference_cell,SCF (bcc metal),True,True,3,1,1
+nb_bcc_scf_dos,SCF -> DOS (bcc metal),True,True,6,2,2
+mgb2_scf_dos,SCF -> DOS (metal),True,True,6,2,2
+alpha_al2o3_scf_dos,SCF -> DOS (corundum),True,True,6,2,2
+bn_zincblende_scf_band,SCF -> band (cubic BN),True,True,6,2,2
+zno_wurtzite_scf_band,SCF -> band (wurtzite),True,True,6,2,2
+gan_wurtzite_scf_band,SCF -> band (wurtzite),True,True,6,2,2
+diamond_band_compressed_cell,SCF -> band (compressed),True,True,6,2,2
+diamond_two_strain_band_gap,SCF -> band (2 strains),True,True,12,4,4
+fe_spin_scf_dos_chain,spin SCF -> DOS chain,True,True,6,2,2

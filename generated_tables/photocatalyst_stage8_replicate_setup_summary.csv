@@ -1,0 +1,5 @@
+check,status,count,details
+stage8_replicate_layout,complete,9,nested cluster/slab directories present for all manifest rows
+new_colab_mace_relaxations,complete,6,six new SQS/Rh6 relaxed structures prepared with MACE
+structure_qc,review_needed,9,max MACE force=0.02945 eV/A; min Rh-slab distance=1.816 A; min all-atom distance=1.816 A; negative Rh-bottom gap rows=1
+electronic_replicate_results,complete,3,manuscript_summary_metrics rows=3; sqs_replicate_statistics rows=45

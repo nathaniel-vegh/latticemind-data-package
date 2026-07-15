@@ -1,0 +1,17 @@
+dir,x_In,metric,final_source_column,final_corrected_value,sweep_min,sweep_p16,sweep_median,sweep_p84,sweep_max,n_valid,sign_class,final_within_sweep_range,claim_scope
+In_0,0.000000,Eg_ref_eV,Eg_ref_eV,2.78253,1.3812557,1.5213831,1.6214741,1.7415833,3.3430391,44,robust_positive,yes,"positive gap estimate, absolute value sensitive to onset/reference choices"
+In_0,0.000000,Delta_EC_A_ref_minus_surface_eV,Band_bending_CBM_A_ref_minus_surface_eV,0.400364,-0.040036397,2.1316282e-14,0.24021838,0.46041856,0.54049136,44,sign_sensitive,yes,corrected-pipeline descriptor only; sign or zero sensitivity in sweep
+In_0,0.000000,Delta_Igap_surface_AminusB_states_perAtom,Covered_minus_uncovered_in_gap_weight_surface_states_perAtom,0.4617922,0.17845737,0.18971546,0.19294028,0.19843434,0.51808883,44,robust_positive,yes,robust positive surface A-B gap-window DOS
+In_0,0.000000,Rh_frac_d_in_gap,Rh_frac_d_in_gap,0.90912076,0.88907244,0.94894604,0.94928262,0.94961601,0.94975258,44,robust_positive,yes,robust Rh d-dominance
+In_0.125,0.125000,Eg_ref_eV,Eg_ref_eV,2.742493,1.0809827,1.1810737,1.2411283,1.3011829,2.7625114,40,robust_positive,yes,"positive gap estimate, absolute value sensitive to onset/reference choices"
+In_0.125,0.125000,Delta_EC_A_ref_minus_surface_eV,Band_bending_CBM_A_ref_minus_surface_eV,0.300273,0,0,0.39035487,0.51086442,0.54049136,40,zero_sensitive,yes,corrected-pipeline descriptor only; sign or zero sensitivity in sweep
+In_0.125,0.125000,Delta_Igap_surface_AminusB_states_perAtom,Covered_minus_uncovered_in_gap_weight_surface_states_perAtom,0.4048916,0.20366427,0.22885732,0.23473565,0.2455765,0.4048916,40,robust_positive,yes,robust positive surface A-B gap-window DOS
+In_0.125,0.125000,Rh_frac_d_in_gap,Rh_frac_d_in_gap,0.89937411,0.89937411,0.94807931,0.94900111,0.94978497,0.95028201,40,robust_positive,yes,robust Rh d-dominance
+In_0.25,0.250000,Eg_ref_eV,Eg_ref_eV,2.382166,0.68061875,0.78070974,0.96087352,2.0178344,2.4622384,41,robust_positive,yes,"positive gap estimate, absolute value sensitive to onset/reference choices"
+In_0.25,0.250000,Delta_EC_A_ref_minus_surface_eV,Band_bending_CBM_A_ref_minus_surface_eV,0.4404,0,0,0.10009099,0.4844404,0.58052775,41,zero_sensitive,yes,corrected-pipeline descriptor only; sign or zero sensitivity in sweep
+In_0.25,0.250000,Delta_Igap_surface_AminusB_states_perAtom,Covered_minus_uncovered_in_gap_weight_surface_states_perAtom,0.3572382,0.19595974,0.21631601,0.22933234,0.33142865,0.38160646,41,robust_positive,yes,robust positive surface A-B gap-window DOS
+In_0.25,0.250000,Rh_frac_d_in_gap,Rh_frac_d_in_gap,0.88627705,0.88544467,0.90410923,0.94012436,0.94224001,0.94388937,41,robust_positive,yes,robust Rh d-dominance
+In_0.375,0.375000,Eg_ref_eV,Eg_ref_eV,2.101911,0.74067334,1.5878435,2.021838,2.121929,2.3821656,20,robust_positive,yes,"positive gap estimate, absolute value sensitive to onset/reference choices"
+In_0.375,0.375000,Delta_EC_A_ref_minus_surface_eV,Band_bending_CBM_A_ref_minus_surface_eV,0.580528,-2.9392044e-11,0.024822566,0.39035487,0.58052775,0.74067334,20,sign_sensitive,yes,corrected-pipeline descriptor only; sign or zero sensitivity in sweep
+In_0.375,0.375000,Delta_Igap_surface_AminusB_states_perAtom,Covered_minus_uncovered_in_gap_weight_surface_states_perAtom,0.3386981,0.096179295,0.24530755,0.31350694,0.34460006,0.35775149,20,robust_positive,yes,robust positive surface A-B gap-window DOS
+In_0.375,0.375000,Rh_frac_d_in_gap,Rh_frac_d_in_gap,0.87284374,0.85704199,0.87284374,0.87860724,0.90082989,0.9459048,20,robust_positive,yes,robust Rh d-dominance

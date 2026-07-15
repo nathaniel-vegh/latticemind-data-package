@@ -1,0 +1,9 @@
+arm,label,tokens_per_run,tokens_per_success
+latticemind_full_gpt_5_4_mini,LatticeMind (full),48938,48938
+latticemind_ablate_no_contract_gpt_5_4_mini,- Workflow contract,61630,70874
+latticemind_ablate_no_docs_gpt_5_4_mini,- Documentation,20946,24918
+latticemind_ablate_no_repair_gpt_5_4_mini,- Recovery loop,46177,57931
+latticemind_repair_only_gpt_5_4_mini,Trial-and-repair,72238,101723
+latticemind_ablate_no_validator_gpt_5_4_mini,- Validation gate,47569,82057
+direct_llm_docs_only_gpt_5_4_mini,Direct LLM (+docs),8318,573937
+direct_llm_no_docs_gpt_5_4_mini,Direct LLM,1394,0

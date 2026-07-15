@@ -1,0 +1,5 @@
+finding_type,occurrences,successful_runs,first_pass_successes,repaired_successes,safe_abort_runs,eventual_success_rate
+dependency reuse,20,20,0,20,8,100.0
+incomplete follow-up workflow,1,1,0,1,0,100.0
+malformed structure or lattice,9,9,0,9,4,100.0
+other,22,22,0,22,8,100.0

@@ -1,0 +1,45 @@
+{
+  "campaign": {
+    "campaign_id": "solver_agnostic_vasp",
+    "title": "Solver-agnostic generality (VASP)",
+    "description": "19-case audited subset of the main benchmark, run on the VASP solver pack to demonstrate the architecture is solver-agnostic: same prompts, same agent, same gates; only the solver binding differs. Cases in setup/vasp_benchmark_cases.json; see solver_agnostic.py for axes and documented exclusions.",
+    "case_list_path": "setup/vasp_benchmark_cases.json",
+    "case_kind": "benchmark_case",
+    "repeats": 1,
+    "max_total_runs": 20,
+    "max_total_tokens": 2000000,
+    "max_failures_per_system": 10,
+    "report_every_n_runs": 1,
+    "stop_on_soft_interrupt": true,
+    "system_names": [
+      "latticemind_full_gpt_5_4_mini_vasp"
+    ],
+    "notes": "Requires a real VASP binary; set LATTICEMIND_VASP_CMD (e.g. the WSL bridge) and VASP_PP_PATH. Run: prx run-campaign --campaign-id solver_agnostic_vasp.",
+    "solver": "vasp"
+  },
+  "generated_at": "2026-06-26T14:02:21",
+  "systems": [
+    {
+      "name": "latticemind_full_gpt_5_4_mini_vasp",
+      "adapter": "latticemind",
+      "model_id": "gpt-5.4-mini",
+      "enabled": true,
+      "reasoning_effort": "quick",
+      "llm_provider": "openai",
+      "settings": {
+        "solver": "vasp",
+        "clarify_enabled": true,
+        "use_web_search": false,
+        "use_public_docs": true,
+        "use_workflow_contract": true,
+        "report_format": "off",
+        "benchmark_stop_after": "validated_execution_ready",
+        "benchmark_max_cycles": 24,
+        "benchmark_max_total_tokens": 200000,
+        "benchmark_max_supervisor_calls": 4,
+        "benchmark_max_repeat_signatures": 2
+      }
+    }
+  ],
+  "prompts": []
+}

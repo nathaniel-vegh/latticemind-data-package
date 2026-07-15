@@ -1,0 +1,1542 @@
+[
+ {
+  "case_id": "al_kmesh_scan",
+  "group": "solver-agnostic (VASP)",
+  "title": "Three-point aluminum k-mesh scan",
+  "prompt": "Set up a compact convergence study for fcc aluminum that compares 8x8x8, 12x12x12, and 16x16x16 k-point meshes at fixed geometry. Keep the three SCF runs separate and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "multi_point_scan",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "getting_started/bandstructure/bs_basics",
+   "getting_started/dos/dos_basics"
+  ],
+  "adaptation_summary": "Uses the simple metal workflows from the getting-started pages and freezes them into a small three-mesh benchmark.",
+  "why_not_a_copy": "The case asks for a new compact convergence set rather than a reproduction of any one documentation page.",
+  "expected_steps": [
+   "self-consistent",
+   "self-consistent",
+   "self-consistent"
+  ],
+  "tags": [
+   "aluminum",
+   "metal",
+   "k-point",
+   "scan",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF x3 · metal · k-mesh scan",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "al_kmesh_scan",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "kmesh_scan"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf_1",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "scf_2",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "scf_3",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    }
+   ]
+  },
+  "simplification_reason": "Current run executes one input instead of three distinct k-mesh points.",
+  "scientific_rationale": "Al is a good metallic convergence benchmark once scan instances are deterministically bound.",
+  "primary_reference_metrics": [
+   "three_runs_completed",
+   "all_steps_completed",
+   "separate_scan_outputs_present",
+   "kpoint_scan_variation_present",
+   "materials_project_lattice_match",
+   "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-134",
+  "recommended_replacement_case_id": "al_kmesh_three_scf_template",
+  "recommended_replacement_summary": "Use a deterministic three-input Al k-mesh scan template.",
+  "notes": "solver_agnostic axes: SCF x3 · metal · k-mesh scan — Metallic smearing settings plus a multi-instance convergence scan.",
+  "expected_files": []
+ },
+ {
+  "case_id": "alpha_al2o3_scf_dos",
+  "group": "solver-agnostic (VASP)",
+  "title": "Alpha-Al2O3 (sapphire) SCF plus DOS",
+  "prompt": "Create a reusable two-step PBE workflow for alpha-Al2O3 (sapphire) using the 30-atom corundum conventional hexagonal cell with a = 4.76 A and c = 12.99 A: first an SCF run that saves the density, then a DOS calculation using the saved density. Keep the oxide cell explicit and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "moderate",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "getting_started/dos/dos_basics"
+  ],
+  "adaptation_summary": "Transfers the standard SCF-plus-DOS chain to alpha-alumina so the benchmark includes an oxide dielectric material central to superconducting-qubit interfaces instead of another SiGe follow-up calculation.",
+  "why_not_a_copy": "The source pages do not contain an alumina DOS workflow; the benchmark requires the system to reconstruct the ceramic structure and then carry out the usual DOS handoff correctly.",
+  "expected_steps": [
+   "self-consistent",
+   "dos"
+  ],
+  "tags": [
+   "aluminum-oxide",
+   "oxide",
+   "dos",
+   "qubit-dielectric",
+   "two-step",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> DOS · corundum oxide insulator",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "alpha_al2o3_scf_dos",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_dos"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "dos",
+     "calculation_type": "dos",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "dos"
+    }
+   ]
+  },
+  "scientific_rationale": "The lighter alumina DOS case should be scored on lattice/prototype/nonmetal behavior rather than fragile numeric gap.",
+  "primary_reference_metrics": [
+   "dos_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "dos_configuration_present",
+   "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-1143",
+  "notes": "solver_agnostic axes: SCF -> DOS · corundum oxide insulator — Wide-gap ten-atom oxide cell with the canonical CHGCAR -> ICHARG=11 DOS handoff.",
+  "expected_files": []
+ },
+ {
+  "case_id": "bn_zincblende_scf_band",
+  "group": "solver-agnostic (VASP)",
+  "title": "Zincblende BN SCF plus band structure",
+  "prompt": "Create a two-step PBE workflow for cubic zincblende boron nitride, not hexagonal h-BN. Use the two-atom fcc primitive zincblende cell with conventional lattice constant a = 3.626 A: domain.latvec = [0 1.813 1.813; 1.813 0 1.813; 1.813 1.813 0], B at fractional [0 0 0], N at fractional [0.25 0.25 0.25], and atom.element = [1 2]. Use those 1.813 A off-diagonal latvec entries directly; do not divide them by two again. First run SCF with saved density, then run band structure along a short standard FCC path using rho.in from the SCF savepath. Keep it deadline-safe: domain.lowres around 0.30, kpoint.gridn no denser than [3 3 3] for SCF, and band line density around 24-32. Do not create a hexagonal cell, h-BN slab, vacuum direction, 15 A lattice vector, DFPT dielectric, phonon, or Raman stage.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "getting_started/bandstructure/bs_basics",
+   "getting_started/dfpt/dfpt_ram"
+  ],
+  "adaptation_summary": "Simplifies the BN Raman chain into a zincblende BN SCF plus band workflow.",
+  "why_not_a_copy": "The active case retains BN covalent-insulator coverage while removing slow four-step Raman dependencies.",
+  "expected_steps": [
+   "self-consistent",
+   "band-structure"
+  ],
+  "tags": [
+   "boron-nitride",
+   "band-structure",
+   "two-step",
+   "insulator",
+   "simplified",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> BAND · wide-gap III-V",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "bn_zincblende_scf_band",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_band"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "band",
+     "calculation_type": "band-structure",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "band"
+    }
+   ]
+  },
+  "simplified_from": "bn_dfpt_raman_spectrum",
+  "simplification_reason": "Replaced the four-step Raman chain with a two-step BN electronic-structure workflow using the same zincblende material.",
+  "scientific_rationale": "BN remains a covalent-insulator benchmark with direct lattice and electronic checks; full Raman remains a stretch workflow.",
+  "primary_reference_metrics": [
+   "band_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "band_path_present",
+   "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-1639",
+  "recommended_replacement_case_id": "bn_zincblende_scf_band",
+  "recommended_replacement_summary": "Active simplification: zincblende BN SCF plus band structure, no Raman chain.",
+  "notes": "[SIMPLIFIED] Original case requested a four-step DFPT Raman workflow. | solver_agnostic adaptation: removed RESCU file-layout directive(s) from the prompt; science text unchanged. | solver_agnostic axes: SCF -> BAND · wide-gap III-V — Line-mode band path on cubic BN; confirms the band handoff beyond GaAs/diamond.",
+  "expected_files": []
+ },
+ {
+  "case_id": "diamond_band_compressed_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "Compressed-cell diamond SCF plus band structure",
+  "prompt": "Create a two-step PBE workflow for diamond using a slightly compressed lattice constant of 3.54 A: first SCF, then band structure on a standard high-symmetry path. Reuse the saved density.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/advanced_tutorials/eos/eos",
+   "getting_started/bandstructure/bs_basics"
+  ],
+  "adaptation_summary": "Combines a small geometry change from the EOS workflow with a separate band-structure follow-up step.",
+  "why_not_a_copy": "The benchmark forces the agent to adapt a geometry study into a two-step electronic workflow.",
+  "expected_steps": [
+   "self-consistent",
+   "band-structure"
+  ],
+  "tags": [
+   "diamond",
+   "band-structure",
+   "two-step",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> BAND · compressed insulator cell",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "diamond_band_compressed_cell",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_band"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "band",
+     "calculation_type": "band-structure",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "band"
+    }
+   ]
+  },
+  "scientific_rationale": "Fixed compressed diamond band calculation tests SCF-to-band handoff and lattice-aware electronic structure.",
+  "primary_reference_metrics": [
+   "band_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "band_path_present",
+   "materials_project_lattice_match",
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-66",
+  "notes": "solver_agnostic axes: SCF -> BAND · compressed insulator cell — Band path on a non-reference lattice; the handoff must survive a strained cell.",
+  "expected_files": []
+ },
+ {
+  "case_id": "diamond_eos_three_point_compact",
+  "group": "solver-agnostic (VASP)",
+  "title": "Compact three-point diamond EOS study",
+  "prompt": "Set up a compact three-point equation-of-state study for diamond using lattice constants just below, near, and just above equilibrium. Keep the runs separate and ready for energy-volume comparison.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "multi_point_scan",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/advanced_tutorials/eos/eos"
+  ],
+  "adaptation_summary": "Compresses the EOS tutorial into the smallest benchmark-ready three-point study that still tests workflow generation.",
+  "why_not_a_copy": "The benchmark uses a different frozen scan size and leaves out the tutorial helper scripts and plotting workflow.",
+  "expected_steps": [
+   "self-consistent",
+   "self-consistent",
+   "self-consistent"
+  ],
+  "tags": [
+   "diamond",
+   "equation-of-state",
+   "scan",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF x3 · EOS contract scan",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "diamond_eos_three_point_compact",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "eos_scan"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf_1",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "scf_2",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "scf_3",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    }
+   ]
+  },
+  "simplified_from": "diamond_eos_five_point",
+  "simplification_reason": "Three fixed lattice points are sufficient for an executable EOS trend smoke test.",
+  "scientific_rationale": "A deterministic three-point diamond EOS preserves curvature/trend physics with lower harness risk.",
+  "primary_reference_metrics": [
+   "three_runs_completed",
+   "minimum_energy_point_identified",
+   "all_steps_completed",
+   "separate_scan_outputs_present",
+   "eos_scan_variation_present",
+   "materials_project_lattice_match"
+  ],
+  "mp_reference_id": "mp-66",
+  "recommended_replacement_case_id": "diamond_eos_three_point_template",
+  "recommended_replacement_summary": "Keep as the active reduced-scope diamond EOS case, but bind it to an exact template.",
+  "notes": "solver_agnostic axes: SCF x3 · EOS contract scan — Total-energy trend across lattice points: contract scans port across solvers.",
+  "expected_files": []
+ },
+ {
+  "case_id": "diamond_scf_band_fixed_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "Fixed-cell diamond SCF plus band structure",
+  "prompt": "Build a fixed-cell two-step workflow for diamond using the two-atom primitive cell at lattice constant 3.57 A: first SCF with saved density, then band structure on a standard FCC/diamond path using that density. Do not include a relaxation step.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/advanced_tutorials/eos/eos",
+   "getting_started/relaxation",
+   "getting_started/bandstructure/bs_basics"
+  ],
+  "adaptation_summary": "Simplifies the diamond relax-then-band chain to fixed-cell SCF plus band structure.",
+  "why_not_a_copy": "The active case keeps the band-structure density handoff and removes failed relaxation dependency generation.",
+  "expected_steps": [
+   "self-consistent",
+   "band-structure"
+  ],
+  "tags": [
+   "diamond",
+   "band-structure",
+   "two-step",
+   "simplified",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> BAND · insulator",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "diamond_scf_band_fixed_cell",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_band"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "band",
+     "calculation_type": "band-structure",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "band"
+    }
+   ]
+  },
+  "simplified_from": "diamond_relax_then_band",
+  "simplification_reason": "Removed the relaxation dependency and made the SCF-to-band density handoff the required workflow.",
+  "scientific_rationale": "The fixed-cell band workflow retains diamond electronic-structure validation while avoiding failed relax-then-band topology.",
+  "primary_reference_metrics": [
+   "band_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "band_path_present",
+   "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-66",
+  "recommended_replacement_case_id": "diamond_scf_then_band_fixed_cell",
+  "recommended_replacement_summary": "Active simplification: fixed-cell diamond SCF plus band structure, no relaxation handoff.",
+  "notes": "[SIMPLIFIED] Original case requested relaxation, SCF, and band structure. | solver_agnostic adaptation: removed RESCU file-layout directive(s) from the prompt; science text unchanged. | solver_agnostic axes: SCF -> BAND · insulator — Second band case ensures the handoff is not GaAs-specific.",
+  "expected_files": []
+ },
+ {
+  "case_id": "diamond_scf_reference_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "Diamond reference-cell SCF",
+  "prompt": "Set up a reusable PBE self-consistent workflow for diamond using the two-atom primitive cell with lattice constant 3.57 A. Keep the input solver-ready and save the density for reuse.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/advanced_tutorials/eos/eos"
+  ],
+  "adaptation_summary": "Uses the diamond EOS tutorial as the source of the structure and solver pattern, but freezes one benchmark-ready SCF point near equilibrium.",
+  "why_not_a_copy": "The benchmark strips the EOS tutorial down to one reusable solver input with new frozen geometry constraints.",
+  "expected_steps": [
+   "self-consistent"
+  ],
+  "tags": [
+   "diamond",
+   "carbon",
+   "scf",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF · wide-gap insulator",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "diamond_scf_reference_cell",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    }
+   ]
+  },
+  "scientific_rationale": "Diamond fixed-cell SCF is a stable covalent-insulator reference.",
+  "primary_reference_metrics": [
+   "self_consistent_run_completed",
+   "materials_project_lattice_match"
+  ],
+  "mp_reference_id": "mp-66",
+  "notes": "solver_agnostic axes: SCF · wide-gap insulator — Insulating regime with fixed reference cell.",
+  "expected_files": []
+ },
+ {
+  "case_id": "diamond_two_strain_band_gap",
+  "group": "solver-agnostic (VASP)",
+  "title": "Two-strain diamond SCF plus band comparison",
+  "prompt": "Set up two fixed diamond strain points for band-gap comparison. For a = 3.54 A and a = 3.60 A, write one SCF input and one band-structure input using the saved density from that point. Use distinct savepaths and a standard diamond/FCC band path.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/advanced_tutorials/vbm/vbm"
+  ],
+  "adaptation_summary": "Simplifies VBM trend extraction into two deterministic strain-point SCF-to-band workflows.",
+  "why_not_a_copy": "The active case keeps structure-property sensitivity but removes fragile VBM postprocessing.",
+  "expected_steps": [
+   "self-consistent",
+   "band-structure",
+   "self-consistent",
+   "band-structure"
+  ],
+  "tags": [
+   "diamond",
+   "band-structure",
+   "strain",
+   "two-step",
+   "simplified",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> BAND x2 · multi-instance band study",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "diamond_two_strain_band_gap",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "vbm_strain_scan"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf_1",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "band_1",
+     "calculation_type": "band-structure",
+     "execution_required": true
+    },
+    {
+     "id": "scf_2",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "band_2",
+     "calculation_type": "band-structure",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf_1",
+     "to": "band_1"
+    },
+    {
+     "from": "scf_2",
+     "to": "band_2"
+    }
+   ]
+  },
+  "simplified_from": "diamond_vbm_three_point",
+  "simplification_reason": "Replaced free-form three-point VBM trend extraction with two explicit strain-point SCF-to-band workflows.",
+  "scientific_rationale": "Two fixed strain points still test structure-property sensitivity and band-path handoff without requiring VBM trend postprocessing.",
+  "primary_reference_metrics": [
+   "band_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "band_path_present",
+   "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-66",
+  "recommended_replacement_case_id": "diamond_two_strain_band_gap",
+  "recommended_replacement_summary": "Active simplification: two fixed diamond strain points, each with SCF and band inputs.",
+  "notes": "[SIMPLIFIED] Original case requested a three-point VBM trend study. | solver_agnostic adaptation: removed RESCU file-layout directive(s) from the prompt; science text unchanged. | solver_agnostic axes: SCF -> BAND x2 · multi-instance band study — Two independent SCF -> band chains in one project; parallel handoff bookkeeping.",
+  "expected_files": []
+ },
+ {
+  "case_id": "fe_spin_dos",
+  "group": "solver-agnostic (VASP)",
+  "title": "Spin-polarized iron SCF plus DOS",
+  "prompt": "Create a spin-polarized workflow for bcc iron: first a collinear spin SCF calculation, then a DOS calculation using the saved density. Use a reasonable initial magnetic setup for Fe.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "getting_started/spin/spin_col",
+   "getting_started/dos/dos_basics"
+  ],
+  "adaptation_summary": "Stacks the collinear-spin tutorial with the DOS tutorial so the system must transfer spin settings into a follow-up property run.",
+  "why_not_a_copy": "The benchmark changes both the sequence and the deliverable compared with either source tutorial alone.",
+  "expected_steps": [
+   "self-consistent",
+   "dos"
+  ],
+  "tags": [
+   "iron",
+   "spin",
+   "dos",
+   "two-step",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> DOS · spin-polarized metal",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "fe_spin_dos",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_dos"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "dos",
+     "calculation_type": "dos",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "dos"
+    }
+   ]
+  },
+  "scientific_rationale": "Spin-polarized Fe DOS is the preferred low-cost magnetic metal benchmark.",
+  "primary_reference_metrics": [
+   "spin_polarized_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "dos_configuration_present",
+   "spin_seed_present",
+   "materials_project_lattice_match",
+   "materials_project_electronic_character",
+   "materials_project_magnetic_character"
+  ],
+  "mp_reference_id": "mp-13",
+  "notes": "solver_agnostic axes: SCF -> DOS · spin-polarized metal — Collinear magnetism (ISPIN=2) flowing through the same workflow contract.",
+  "expected_files": []
+ },
+ {
+  "case_id": "fe_spin_scf_dos_chain",
+  "group": "solver-agnostic (VASP)",
+  "title": "Spin-polarized iron SCF plus DOS",
+  "prompt": "Create a two-step collinear spin workflow for bcc iron: first a spin-polarized SCF calculation with explicit Fe magnetic moments and saved density, then a DOS calculation using that saved density. Do not create a band-structure input.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "getting_started/spin/spin_col",
+   "getting_started/dos/dos_basics"
+  ],
+  "adaptation_summary": "Simplifies the Fe spin-band case into the robust spin-polarized Fe DOS workflow.",
+  "why_not_a_copy": "The active case keeps magnetic metal electronic structure while avoiding the fragile spin band path.",
+  "expected_steps": [
+   "self-consistent",
+   "dos"
+  ],
+  "tags": [
+   "iron",
+   "spin",
+   "dos",
+   "two-step",
+   "simplified",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> DOS · spin-polarized chain",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "fe_spin_scf_dos_chain",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_dos"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "dos",
+     "calculation_type": "dos",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "dos"
+    }
+   ]
+  },
+  "simplified_from": "fe_spin_band",
+  "simplification_reason": "Replaced the fragile spin band-path workflow with the more robust spin-polarized DOS handoff.",
+  "scientific_rationale": "Spin-polarized Fe DOS tests magnetism and metallic electronic structure with substantially lower harness risk.",
+  "primary_reference_metrics": [
+   "spin_polarized_run_completed",
+   "dos_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "dos_configuration_present",
+   "spin_seed_present",
+   "materials_project_lattice_match",
+   "materials_project_electronic_character",
+   "materials_project_magnetic_character"
+  ],
+  "mp_reference_id": "mp-13",
+  "recommended_replacement_summary": "Active replacement for the original Fe spin-band case: bcc Fe collinear spin SCF plus DOS.",
+  "notes": "[SIMPLIFIED] Original case requested spin-polarized band structure. | solver_agnostic adaptation: removed RESCU file-layout directive(s) from the prompt; science text unchanged. | solver_agnostic axes: SCF -> DOS · spin-polarized chain — Collinear-magnetic SCF whose saved spin density must flow into the DOS stage.",
+  "expected_files": []
+ },
+ {
+  "case_id": "gaas_scf_band_structure",
+  "group": "solver-agnostic (VASP)",
+  "title": "Zinc-blende GaAs SCF plus band structure",
+  "prompt": "Create a two-step PBE VASP workflow for zinc-blende GaAs using the two-atom primitive cell with lattice constant 5.65 A. Step 1 should run SCF and save the density. Step 2 should run a band structure along a standard FCC high-symmetry path using the saved density.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "getting_started/bandstructure/bs_basics"
+  ],
+  "adaptation_summary": "Transfers the standard SCF-plus-band workflow to zinc-blende GaAs so the benchmark includes a widely used III-V semiconductor rather than a second tantalum case.",
+  "why_not_a_copy": "The benchmark changes both the material family and the crystal prototype while keeping the same reusable two-step workflow skeleton.",
+  "expected_steps": [
+   "self-consistent",
+   "band-structure"
+  ],
+  "tags": [
+   "gaas",
+   "iii-v-semiconductor",
+   "band-structure",
+   "two-step",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> BAND · III-V semiconductor",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "gaas_scf_band_structure",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_band"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "band",
+     "calculation_type": "band-structure",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "band"
+    }
+   ]
+  },
+  "scientific_rationale": "Small III-V band-structure workflow with direct MP lattice and gap reference.",
+  "primary_reference_metrics": [
+   "band_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "band_path_present",
+   "materials_project_lattice_match",
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-2534",
+  "notes": "solver_agnostic adaptation: solver name substituted RESCU -> VASP. | solver_agnostic axes: SCF -> BAND · III-V semiconductor — Band path on a polar compound; line-mode k-paths from the shared kpath layer.",
+  "expected_files": []
+ },
+ {
+  "case_id": "gan_wurtzite_scf_band",
+  "group": "solver-agnostic (VASP)",
+  "title": "Wurtzite GaN SCF plus band structure",
+  "prompt": "Create a two-step PBE VASP workflow for wurtzite GaN using space group P63mc with a = 3.19 A and c = 5.19 A: first SCF, then band structure along a standard hexagonal high-symmetry path using the saved density. Keep the nitride structure explicit and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "getting_started/bandstructure/bs_basics"
+  ],
+  "adaptation_summary": "Adds a III-nitride wurtzite semiconductor so the benchmark covers non-cubic band paths and nitride chemistry.",
+  "why_not_a_copy": "The case transfers the SCF-to-band workflow to a polar hexagonal semiconductor not present in the source tutorials.",
+  "expected_steps": [
+   "self-consistent",
+   "band-structure"
+  ],
+  "tags": [
+   "gallium-nitride",
+   "wurtzite",
+   "piezoelectric",
+   "semiconductor",
+   "band-structure",
+   "material-breadth",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> BAND · wurtzite III-V nitride",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {},
+  "scientific_rationale": "Wurtzite GaN is useful for structure and nonmetal checks; numeric gap is diagnostic under current settings.",
+  "primary_reference_metrics": [
+   "self_consistent_run_completed",
+   "band_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "band_path_present",
+   "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-804",
+  "notes": "solver_agnostic adaptation: solver name substituted RESCU -> VASP. | solver_agnostic axes: SCF -> BAND · wurtzite III-V nitride — A second wurtzite SCF -> band handoff on a polar nitride semiconductor.",
+  "expected_files": []
+ },
+ {
+  "case_id": "ge_scf_primitive_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "Primitive-cell SCF for bulk germanium",
+  "prompt": "Build a reusable PBE self-consistent VASP workflow for bulk germanium using the two-atom diamond primitive cell with lattice constant 5.66 A. Save the density so a later property step can reuse it, and keep the setup solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": true,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "tutorials/basic_tutorials/numerical_convergence/numerical_convergence"
+  ],
+  "adaptation_summary": "Uses the standard silicon SCF tutorial pattern but changes the material to germanium and freezes density reuse as the required output.",
+  "why_not_a_copy": "The workflow family comes from the tutorials, but the material, lattice constant, and reusable output requirement are new.",
+  "expected_steps": [
+   "self-consistent"
+  ],
+  "tags": [
+   "germanium",
+   "scf",
+   "density-reuse",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF · simple semiconductor",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "ge_scf_primitive_cell",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    }
+   ]
+  },
+  "scientific_rationale": "Small primitive semiconductor SCF with direct Materials Project lattice/electronic-character reference.",
+  "primary_reference_metrics": [
+   "self_consistent_run_completed",
+   "materials_project_lattice_match",
+   "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-32",
+  "notes": "solver_agnostic adaptation: solver name substituted RESCU -> VASP. | solver_agnostic axes: SCF · simple semiconductor — Baseline single-step ground state; the minimal cross-solver contract.",
+  "expected_files": []
+ },
+ {
+  "case_id": "mgb2_scf_dos",
+  "group": "solver-agnostic (VASP)",
+  "title": "MgB2 SCF plus DOS",
+  "prompt": "Create a two-step PBE workflow for hexagonal MgB2 using space group P6/mmm with a = 3.09 A and c = 3.52 A: first SCF, then DOS using the saved density. Keep the three-atom superconducting-metal cell explicit and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "getting_started/dos/dos_basics"
+  ],
+  "adaptation_summary": "Adds a conventional superconducting material that is small enough for a two-step DOS benchmark.",
+  "why_not_a_copy": "The case uses the standard SCF-to-DOS handoff but changes to a multicomponent hexagonal metal.",
+  "expected_steps": [
+   "self-consistent",
+   "dos"
+  ],
+  "tags": [
+   "magnesium-diboride",
+   "superconductor",
+   "metal",
+   "hexagonal",
+   "dos",
+   "material-breadth",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> DOS · layered metal · two species",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "mgb2_scf_dos",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_dos"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "dos",
+     "calculation_type": "dos",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "dos"
+    }
+   ]
+  },
+  "scientific_rationale": "MgB2 SCF plus DOS adds a light-element metallic compound benchmark.",
+  "primary_reference_metrics": [
+   "self_consistent_run_completed",
+   "dos_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "dos_configuration_present",
+   "materials_project_lattice_match",
+   "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-763",
+  "notes": "solver_agnostic axes: SCF -> DOS · layered metal · two species — AlB2-prototype metal exercises species mapping plus the CHGCAR DOS reuse.",
+  "expected_files": []
+ },
+ {
+  "case_id": "nacl_rocksalt_scf",
+  "group": "solver-agnostic (VASP)",
+  "title": "NaCl rocksalt reference-cell SCF",
+  "prompt": "Build a reusable PBE self-consistent VASP workflow for rocksalt NaCl using the conventional cubic cell with lattice constant 5.64 A. Keep the ionic structure explicit, save the density for later reuse, and keep the setup solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "tutorials/basic_tutorials/numerical_convergence/numerical_convergence"
+  ],
+  "adaptation_summary": "Adds a canonical halide insulator from the TritonDFT material family list while keeping the workflow to a single reusable SCF step.",
+  "why_not_a_copy": "The source tutorials are semiconductor workflows; this case transfers the setup pattern to a two-species rocksalt ionic crystal.",
+  "expected_steps": [
+   "self-consistent"
+  ],
+  "tags": [
+   "sodium-chloride",
+   "halide",
+   "insulator",
+   "rocksalt",
+   "scf",
+   "material-breadth",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF · ionic insulator · two species",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "nacl_rocksalt_scf",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    }
+   ]
+  },
+  "scientific_rationale": "Small rocksalt ionic SCF with direct lattice reference.",
+  "primary_reference_metrics": [
+   "self_consistent_run_completed",
+   "reusable_density_written",
+   "materials_project_lattice_match"
+  ],
+  "mp_reference_id": "mp-22862",
+  "notes": "solver_agnostic adaptation: solver name substituted RESCU -> VASP. | solver_agnostic axes: SCF · ionic insulator · two species — Heteroatomic system: exercises POTCAR ordering / species mapping.",
+  "expected_files": []
+ },
+ {
+  "case_id": "nb_bcc_scf_dos",
+  "group": "solver-agnostic (VASP)",
+  "title": "BCC niobium SCF plus DOS",
+  "prompt": "Create a reusable two-step workflow for bcc niobium using the one-atom primitive cell with lattice constant 3.31 A: first SCF, then DOS using the saved density. Keep the setup small but physically reasonable for a superconducting metal.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "getting_started/dos/dos_basics"
+  ],
+  "adaptation_summary": "Transfers the common SCF-plus-DOS pattern to bcc niobium so the benchmark includes a legacy superconducting-qubit metal whose native oxide is known to matter for coherence.",
+  "why_not_a_copy": "The benchmark changes the material class from semiconductor to superconducting transition metal and requires the workflow to be rebuilt around a different crystal prototype.",
+  "expected_steps": [
+   "self-consistent",
+   "dos"
+  ],
+  "tags": [
+   "niobium",
+   "dos",
+   "metal",
+   "two-step",
+   "superconducting-metal",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> DOS · bcc metal",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "nb_bcc_scf_dos",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_dos"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "dos",
+     "calculation_type": "dos",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "dos"
+    }
+   ]
+  },
+  "scientific_rationale": "Metallic Nb SCF plus DOS tests density reuse and metallic electronic-character extraction.",
+  "primary_reference_metrics": [
+   "dos_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "dos_configuration_present",
+   "materials_project_lattice_match",
+   "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-75",
+  "notes": "solver_agnostic axes: SCF -> DOS · bcc metal — Saved-density DOS handoff on a refractory metal with metallic smearing.",
+  "expected_files": []
+ },
+ {
+  "case_id": "si_scf_dos_fixed_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "Fixed-cell silicon SCF plus DOS",
+  "prompt": "Build a fixed-cell two-step workflow for bulk silicon using the two-atom primitive cell near lattice constant 5.43 A: first SCF with saved density, then DOS using that saved density. Do not include a relaxation step.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "getting_started/relaxation",
+   "getting_started/dos/dos_basics"
+  ],
+  "adaptation_summary": "Simplifies the silicon relax-then-DOS workflow to fixed-cell SCF plus DOS.",
+  "why_not_a_copy": "The active case keeps the DOS density handoff and removes brittle relaxation output parsing.",
+  "expected_steps": [
+   "self-consistent",
+   "dos"
+  ],
+  "tags": [
+   "silicon",
+   "dos",
+   "two-step",
+   "simplified",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> DOS · density handoff",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "si_scf_dos_fixed_cell",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf_plus_dos"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    },
+    {
+     "id": "dos",
+     "calculation_type": "dos",
+     "execution_required": true
+    }
+   ],
+   "required_dependency_edges": [
+    {
+     "from": "scf",
+     "to": "dos"
+    }
+   ]
+  },
+  "simplified_from": "si_relax_then_dos",
+  "simplification_reason": "Removed the brittle relaxation stage and kept the scientifically relevant SCF-to-DOS density reuse objective.",
+  "scientific_rationale": "Fixed-cell Si SCF plus DOS is a clean main-benchmark workflow; relaxation chaining can be validated separately.",
+  "primary_reference_metrics": [
+   "dos_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "dos_configuration_present",
+   "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-149",
+  "recommended_replacement_case_id": "si_scf_then_dos_fixed_cell",
+  "recommended_replacement_summary": "Active simplification: fixed-cell silicon SCF plus DOS, no relaxation handoff.",
+  "notes": "[SIMPLIFIED] Original case requested relaxation, SCF, and DOS. | solver_agnostic adaptation: removed RESCU file-layout directive(s) from the prompt; science text unchanged. | solver_agnostic axes: SCF -> DOS · density handoff — The canonical saved-density handoff (rho.in vs ICHARG=11 + CHGCAR).",
+  "expected_files": []
+ },
+ {
+  "case_id": "ta_bcc_reference_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "BCC tantalum reference-cell SCF",
+  "prompt": "Build a reusable PBE self-consistent VASP workflow for bcc tantalum using the one-atom primitive cell with lattice constant 3.30 A. Save the density so a later property step can reuse it. Keep the setup minimal and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "tutorials/basic_tutorials/numerical_convergence/numerical_convergence"
+  ],
+  "adaptation_summary": "Transfers the simple reusable SCF workflow pattern to bcc tantalum, a superconducting-qubit metal where surface and oxide quality strongly affect coherence.",
+  "why_not_a_copy": "The source tutorials are semiconductor examples; this benchmark changes both the material class and the crystal prototype while preserving the same workflow requirement.",
+  "expected_steps": [
+   "self-consistent"
+  ],
+  "tags": [
+   "tantalum",
+   "scf",
+   "density-reuse",
+   "superconducting-metal",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF · bcc refractory metal · one-atom primitive cell",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {
+   "schema_version": 1,
+   "case_id": "ta_bcc_reference_cell",
+   "contract_kind": "solver_neutral_structure",
+   "template_ids": [
+    "scf"
+   ],
+   "expected_instances": [
+    {
+     "id": "scf",
+     "calculation_type": "self-consistent",
+     "execution_required": true
+    }
+   ]
+  },
+  "scientific_rationale": "Single-cell metallic SCF with lattice and electronic-character checks; useful as a low-cost metal baseline.",
+  "primary_reference_metrics": [
+   "self_consistent_run_completed",
+   "reusable_density_written",
+   "materials_project_lattice_match",
+   "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-50",
+  "notes": "solver_agnostic adaptation: solver name substituted RESCU -> VASP. | solver_agnostic axes: SCF · bcc refractory metal · one-atom primitive cell — Minimal single-atom metallic ground state sourced from the shared crystal-reference layer.",
+  "expected_files": []
+ },
+ {
+  "case_id": "zno_wurtzite_scf_band",
+  "group": "solver-agnostic (VASP)",
+  "title": "Wurtzite ZnO SCF plus band structure",
+  "prompt": "Create a two-step PBE VASP workflow for wurtzite ZnO using space group P63mc with a = 3.25 A and c = 5.20 A: first SCF, then band structure along a standard hexagonal high-symmetry path using the saved density. Keep the setup laptop-feasible and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+   "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+   "getting_started/bandstructure/bs_basics"
+  ],
+  "adaptation_summary": "Adds a wurtzite piezoelectric/oxide semiconductor with a two-step electronic-structure workflow.",
+  "why_not_a_copy": "The benchmark changes the lattice family from cubic semiconductor examples to a polar hexagonal compound.",
+  "expected_steps": [
+   "self-consistent",
+   "band-structure"
+  ],
+  "tags": [
+   "zinc-oxide",
+   "wurtzite",
+   "piezoelectric",
+   "semiconductor",
+   "band-structure",
+   "material-breadth",
+   "solver:vasp",
+   "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+   "mode": "automatic",
+   "automatic_metrics": [],
+   "human_expert_review_required": false,
+   "solver_agnostic": true,
+   "scored_columns": [
+    "validator_pass",
+    "runnable_project",
+    "execution_success"
+   ],
+   "axes": "SCF -> BAND · wurtzite II-VI",
+   "notes": "Solver-agnostic generality case: scored on the harness's solver-neutral execution columns plus parsed physics. VASP-native frozen-reference metrics are a tracked follow-up."
+  },
+  "workflow_contract": {},
+  "scientific_rationale": "Wurtzite ZnO is useful for structure and nonmetal checks; numeric gap is diagnostic under current settings.",
+  "primary_reference_metrics": [
+   "self_consistent_run_completed",
+   "band_run_completed",
+   "all_steps_completed",
+   "rho_dependency_handoff_present",
+   "band_path_present",
+   "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+   "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-2133",
+  "notes": "solver_agnostic adaptation: solver name substituted RESCU -> VASP. | solver_agnostic axes: SCF -> BAND · wurtzite II-VI — Hexagonal four-atom cell exercises the wurtzite k-path plus the band handoff.",
+  "expected_files": []
+ }
+]

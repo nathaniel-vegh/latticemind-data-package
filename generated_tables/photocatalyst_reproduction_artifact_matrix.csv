@@ -1,0 +1,13 @@
+case_id,label,inputs,contract,tokens,rho,potential,dos,pdos,scan,outputs
+photo_core_gan_host_scf,GaN host SCF,pass,pass,pass,na,na,na,na,na,na
+photo_core_gan_slab_scf_potential,GaN potential,pass,pass,pass,pass,pass,na,na,na,na
+photo_core_ingan_host_scf,Ga/In/N host SCF,pass,pass,pass,na,na,na,na,na,na
+photo_core_ingan_slab_scf_potential,InGaN potential,pass,pass,pass,pass,pass,na,na,na,na
+photo_core_region_surface_pdos_pair,A/B surface PDOS,pass,pass,pass,pass,na,pass,pass,na,na
+photo_core_rh6_cluster_scf,Rh6 cluster SCF,pass,pass,pass,na,na,na,na,na,na
+photo_core_rh_ingan_adsorbate_scf_potential,Rh/InGaN potential,pass,pass,pass,pass,pass,na,na,na,na
+photo_core_rh_ingan_pdos_rh_nitride,Rh/nitride PDOS,pass,pass,pass,pass,na,pass,pass,na,na
+photo_core_stage5_clean_pdos_bandi3600,Stage 5 clean PDOS,pass,pass,pass,pass,na,pass,pass,na,na
+photo_core_stage6_lowres_convergence,Stage 6 grid scan,pass,pass,pass,na,na,na,na,pass,pass
+photo_core_stage8_replicate_pdos_unit,Replicate PDOS,pass,pass,pass,pass,na,pass,pass,na,na
+photo_core_stage8_sqs_replicate_unit,Replicate potential,pass,pass,pass,pass,pass,na,na,na,na

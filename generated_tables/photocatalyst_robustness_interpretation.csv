@@ -1,0 +1,7 @@
+claim_area,status,evidence,manuscript_language
+surface gap-window DOS,supported,4/4 compositions robust_positive; global sweep min=0.0962 states/atom,positive covered-minus-uncovered gap-window DOS is robust to the tested post-processing sweep
+Rh d dominance,supported,minimum Rh d fraction over sweep=0.857; 4/4 compositions remain above 0.8,Rh-derived gap-window states remain d-dominated
+CBM band bending,qualified,"0/4 compositions robust_positive; sensitive classes=['sign_sensitive', 'zero_sensitive']",report as a corrected-pipeline descriptor; do not claim robust sign under all post-processing choices
+reference gap trend,qualified,4/4 compositions robust_positive; absolute values vary with onset and reference-layer choices,"composition trend is reported for the fixed corrected pipeline, not as a threshold-independent gap prediction"
+SQS replicate electronic scatter,qualified,"3 alloy compositions summarized from repeated-SQS electronic tables; x=0.25 gap-defined replicas=3/3, Delta_EC=0.487178+/-0.04172955888 eV; x=0.375 gap-defined replicas=1/3","reported composition trends use three SQS electronic summaries for alloyed compositions; gap-window metrics are assigned only to clean-gap replicas, so high-In gap-edge trends are qualified"
+x=0.25 numerical convergence,not_performed,convergence_summary.csv:no; convergence_metrics.png:no; qc_warnings_by_composition.csv:no; pdos_band_coverage_diagnosis.csv:no,no production-level RESCU convergence result is claimed
