@@ -1,0 +1,164 @@
+{
+  "case_id": "catio3_perovskite_scf",
+  "group": "total energy",
+  "title": "CaTiO3 perovskite reference-cell SCF",
+  "prompt": "Build a reusable PBE self-consistent RESCU workflow for cubic perovskite CaTiO3 using space group Pm-3m with a = 3.82 A. Keep the corner-sharing TiO6 perovskite motif explicit, save the density for later reuse, and keep the setup solver-ready.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "tutorials/basic_tutorials/eos_and_geometry_optimization/eos_and_geometry_optimization"
+  ],
+  "expected_steps": [
+    "self-consistent"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input"
+  ],
+  "tags": [
+    "calcium-titanate",
+    "perovskite",
+    "oxide",
+    "scf",
+    "material-breadth",
+    "pseudopotential-retargeted"
+  ],
+  "reference_checks": [
+    {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "perovskite_structure_preserved",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "self_consistent_run_completed",
+    "automatic_metrics": [
+      "self_consistent_run_completed",
+      "perovskite_structure_preserved",
+      "materials_project_lattice_match"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 3,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 3,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "self_consistent_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "perovskite_structure_preserved",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "self_consistent_run_completed",
+      "perovskite_structure_preserved",
+      "materials_project_lattice_match"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "catio3_perovskite_scf",
+    "template_ids": [
+      "scf"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 3,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 3,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "self_consistent_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "perovskite_structure_preserved",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "scientific_rationale": "Small oxide perovskite SCF checks multi-element structure generation.",
+  "primary_reference_metrics": [
+    "self_consistent_run_completed",
+    "perovskite_structure_preserved",
+    "materials_project_lattice_match"
+  ],
+  "mp_reference_id": "mp-5827"
+}

@@ -1,0 +1,60 @@
+{
+  "layered_structure_preserved": {
+    "metric": "structure_motif",
+    "value": {
+      "species_counts": {
+        "In": 2,
+        "Se": 2
+      },
+      "atom_count": 4,
+      "lattice_lengths_angstrom": [
+        4.0,
+        3.9999999999673035,
+        16.64
+      ],
+      "has_2d_vacuum_axis": true,
+      "has_spin_setting": false
+    },
+    "units": "descriptor",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": ""
+  },
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          4.0,
+          3.9999999999673035,
+          16.64
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.9999999977989993,
+          3.999999997766303,
+          16.639999990843837
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.9999999977989993,
+          3.999999997766303,
+          16.639999990843837
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 3
+  }
+}

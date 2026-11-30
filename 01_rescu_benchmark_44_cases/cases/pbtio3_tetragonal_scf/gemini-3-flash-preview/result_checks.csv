@@ -1,0 +1,4 @@
+check,required,outcome,extracted_value,check_detail
+self_consistent_run_completed,yes,pass,,"found completed calc types ['self-consistent']; expected one of ['density', 'self-consistent']"
+polar_structure_preserved,yes,pass,"{""species_counts"": {""Pb"": 1, ""Ti"": 1, ""O"": 3}, ""atom_count"": 5, ""lattice_lengths_angstrom"": [3.9, 3.9, 4.15], ""has_2d_vacuum_axis"": false, ""has_spin_setting"": false}","structure descriptor matched observed species counts {'Pb': 1, 'Ti': 1, 'O': 3}"
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 3.9000, 3.9000, 4.1500 [from scf.input]","project_root/inputs/scf.input: observed 3.9, 3.9, 4.15 A; MP target 3.88, 3.88, 4.286 A; allowed 0.388, 0.388, 0.4286 A"

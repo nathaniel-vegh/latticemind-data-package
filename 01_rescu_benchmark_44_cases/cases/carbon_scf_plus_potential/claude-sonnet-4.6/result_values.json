@@ -1,0 +1,66 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          2.522249888492415,
+          2.522249888492415,
+          2.522249888492415
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          3.567,
+          3.567,
+          3.567
+        ]
+      },
+      {
+        "source": "project_root/results/potential.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5222498871045467,
+          2.5222498871045467,
+          2.5222498871045467
+        ]
+      },
+      {
+        "source": "project_root/results/potential.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5222498871045467,
+          2.5222498871045467,
+          2.5222498871045467
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5222498871045467,
+          2.5222498871045467,
+          2.5222498871045467
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5222498871045467,
+          2.5222498871045467,
+          2.5222498871045467
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 6
+  }
+}

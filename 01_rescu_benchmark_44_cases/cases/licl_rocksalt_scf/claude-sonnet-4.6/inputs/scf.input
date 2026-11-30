@@ -1,0 +1,16 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/licl_scf';
+units.domain.latvec = 'Bohr';
+units.length = 'Bohr';
+domain.latvec = [9.713192280576457 0.0 0.0; 0.0 9.713192280576457 0.0; 0.0 0.0 9.713192280576457];
+domain.lowres = 0.25;
+atom.element = [1,2,1,2,1,2,1,2];
+atom.fracxyz = [0.0 0.0 0.0; 0.5 0.0 0.0; 0.0 0.5 0.5; 0.5 0.5 0.5; 0.5 0.0 0.5; 0.0 0.0 0.5; 0.5 0.5 0.0; 0.0 0.5 0.0];
+element(1).path = 'pseudopotentials/Li_PBE_TM_DZDP.mat';
+element(1).species = 'Li';
+element(2).path = 'pseudopotentials/Cl_PBE_TM_DZP.mat';
+element(2).species = 'Cl';
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [5,5,5];
+kpoint.shift = [0,0,0];
+option.saveDensity = true;

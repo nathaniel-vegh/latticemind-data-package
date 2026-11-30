@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "licl_rocksalt_scf",
+  "title": "LiCl rocksalt reference-cell SCF",
+  "metrics": {
+    "self_consistent_run_completed": {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "extractor": "self_consistent_run_completed",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "reusable_density_written": {
+      "metric": "reusable_density_written",
+      "required": true,
+      "extractor": "reusable_density_written",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-22905",
+      "materials_project_material_id": "mp-22905",
+      "materials_project_url": "https://materialsproject.org/materials/mp-22905",
+      "target_lengths_angstrom": [
+        5.084,
+        5.084,
+        5.084
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    }
+  }
+}

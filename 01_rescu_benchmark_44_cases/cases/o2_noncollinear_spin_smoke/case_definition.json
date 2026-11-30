@@ -1,0 +1,187 @@
+{
+  "case_id": "o2_noncollinear_spin_smoke",
+  "group": "magnetic ground state",
+  "title": "O2 noncollinear spin smoke SCF",
+  "prompt": "Create one laptop-safe PBE self-consistent RESCU input that demonstrates non-collinear spin using an isolated O2 molecule. Use two oxygen atoms at an O-O distance near 1.21 A inside a 10 A cubic vacuum box, Gamma-only kpoint.gridn = [1 1 1], domain.lowres around 0.40, domain.fourierInit = false, explicit spin.type = 'non-collinear', and vector magnetic seeds such as atom.magmomd = [1 90 0; 1 90 120]. Write exactly project_root/inputs/scf.input, use project-local O pseudopotentials, set option.centerMolecule = true, and save the density. Do not use a large 20 A box or any multi-file scan.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "getting_started/spin/spin_noncol"
+  ],
+  "expected_steps": [
+    "self-consistent"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input"
+  ],
+  "tags": [
+    "oxygen",
+    "o2",
+    "spin",
+    "noncollinear",
+    "molecule",
+    "magnetic",
+    "scf",
+    "simplified"
+  ],
+  "reference_checks": [
+    {
+      "metric": "noncollinear_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "noncollinear_setup_present",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "molecular_bond_length_angstrom",
+      "required": true,
+      "target_value": 1.20752,
+      "tolerance_abs": 0.08,
+      "source": "NIST Chemistry WebBook SRD 69, O2 constants of diatomic molecules, X 3Sigma_g^- r_e",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "spin_seed_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "noncollinear_run_completed",
+    "automatic_metrics": [
+      "noncollinear_run_completed",
+      "noncollinear_setup_present",
+      "molecular_bond_length_angstrom",
+      "spin_seed_present"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 4,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 4,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "noncollinear_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "noncollinear_setup_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "molecular_bond_length_angstrom",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "spin_seed_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "noncollinear_run_completed",
+      "noncollinear_setup_present",
+      "molecular_bond_length_angstrom",
+      "spin_seed_present"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "o2_noncollinear_spin_smoke",
+    "template_ids": [
+      "noncollinear_o2_smoke",
+      "noncollinear_scf"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 4,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 4,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "noncollinear_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "noncollinear_setup_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "molecular_bond_length_angstrom",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "spin_seed_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "primary_reference_metrics": [
+    "noncollinear_run_completed",
+    "noncollinear_setup_present",
+    "molecular_bond_length_angstrom",
+    "spin_seed_present"
+  ]
+}

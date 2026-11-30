@@ -1,0 +1,108 @@
+{
+  "magnetic_assumption_documented": {
+    "metric": "structure_motif",
+    "value": {
+      "species_counts": {
+        "Ni": 1,
+        "O": 1
+      },
+      "atom_count": 2,
+      "lattice_lengths_angstrom": [
+        2.960189402352492,
+        2.960189402352492,
+        2.960189402352492
+      ],
+      "has_2d_vacuum_axis": false,
+      "has_spin_setting": true
+    },
+    "units": "descriptor",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": ""
+  },
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          2.960189402352492,
+          2.960189402352492,
+          2.960189402352492
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          4.18634,
+          4.18634,
+          4.18634
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.960189400723647,
+          2.960189400723647,
+          2.960189400723647
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.960189400723647,
+          2.960189400723647,
+          2.960189400723647
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 4
+  },
+  "materials_project_magnetic_character": {
+    "metric": "materials_project_magnetic_character",
+    "value": {
+      "structure_motif": {
+        "metric": "structure_motif",
+        "value": {
+          "species_counts": {
+            "Ni": 1,
+            "O": 1
+          },
+          "atom_count": 2,
+          "lattice_lengths_angstrom": [
+            2.960189402352492,
+            2.960189402352492,
+            2.960189402352492
+          ],
+          "has_2d_vacuum_axis": false,
+          "has_spin_setting": true
+        },
+        "units": "descriptor",
+        "source_file": "project_root/inputs/scf.input",
+        "confidence": 0.85,
+        "failure_reason": ""
+      },
+      "magnetic_moment_muB": {
+        "metric": "magnetic_moment_muB",
+        "value": 1.1951078323984623,
+        "units": "muB",
+        "source_file": "project_root/results/scf.mat",
+        "confidence": 0.7,
+        "failure_reason": "",
+        "dataset": "atom/magmom"
+      }
+    },
+    "units": "magnetic_signature",
+    "source_file": "",
+    "confidence": 0.75,
+    "failure_reason": ""
+  }
+}

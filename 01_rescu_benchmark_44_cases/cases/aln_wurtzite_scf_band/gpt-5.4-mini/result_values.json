@@ -1,0 +1,67 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.11,
+          3.11,
+          4.9790353478541105
+        ]
+      },
+      {
+        "source": "project_root/results/band.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.109999998288722,
+          3.109999998288722,
+          4.979035345114395
+        ]
+      },
+      {
+        "source": "project_root/results/band.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.109999998288722,
+          3.109999998288722,
+          4.979035345114395
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.109999998288722,
+          3.109999998288722,
+          4.979035345114395
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.109999998288722,
+          3.109999998288722,
+          4.979035345114395
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 5
+  },
+  "materials_project_band_gap_ev": {
+    "metric": "materials_project_band_gap_ev",
+    "value": 3.92963269936195,
+    "units": "eV",
+    "source_file": "project_root/results/band.mat",
+    "confidence": 1.0,
+    "failure_reason": "",
+    "dataset": "band/bandGap",
+    "preferred_gap_source": "band_or_scf"
+  }
+}

@@ -1,0 +1,13 @@
+SYSTEM = bcc Fe DOS from SCF charge density
+ENCUT = 520
+PREC = Accurate
+EDIFF = 1E-6
+ISMEAR = -5
+SIGMA = 0.2
+ISPIN = 2
+MAGMOM = 2*3.0
+ICHARG = 11
+NSW = 0
+LCHARG = .FALSE.
+LWAVE = .FALSE.
+NEDOS = 2000

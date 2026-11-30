@@ -1,0 +1,54 @@
+LCAO.status = true;
+info.calculationType = 'self-consistent';
+
+% --- output routing ---
+info.savepath = './results/scf';
+info.outfile  = './results/scf/scf.out';
+
+% --- structure (MACE-relaxed) ---
+atom.xyz = 'xyz/slab_InGaN_x012_110_4x4_sqs_Rh6_mace_relaxed.xyz';
+
+% --- pseudopotentials / NAO basis (TM-DZP) ---
+element(1).species = 'Ga';
+element(1).path    = './Ga_PBE_TM_DZP.mat';
+
+element(2).species = 'In';
+element(2).path    = './In_PBE_TM_DZP.mat';
+
+element(3).species = 'N';
+element(3).path    = './N_PBE_TM_DZP.mat';
+
+element(4).species = 'Rh';
+element(4).path    = './Rh_PBE_TM_DZP.mat';
+
+% --- lattice vectors (Å) ---
+domain.latvec = [
+  20.740000000000, 0.000000000000, 0.000000000000;
+  0.000000000000, 22.094040101349, 0.000000000000;
+  0.000000000000, 0.000000000000, 49.429500000000
+];
+units.domain.latvec = 'Angstrom';
+units.atom.xyz      = 'Angstrom';
+
+% --- slab electrostatics (dipole-correction equivalent) ---
+% periodic in x,y ; Neumann along z (slab normal / vacuum direction)
+domain.boundary = [1, 1, 2];
+
+% --- converged grid + kpoints ---
+domain.lowres = 0.14;
+kpoint.gridn  = [1,1,1];
+
+% --- XC ---
+functional.list = {'XC_GGA_X_PBE','XC_GGA_C_PBE'};
+
+% --- mixing ---
+mixing.method = 'pulay'
+mixing.type = 'density'
+mixing.tol = [1e-4 1e-4]
+mixing.beta = 0.12
+mixing.invJ0 = 'kerker'
+
+% --- misc ---
+eigensolver.emptyBand = 400;
+eigensolver.bandi = [1, 3200];
+smi.lwork = 1000000;

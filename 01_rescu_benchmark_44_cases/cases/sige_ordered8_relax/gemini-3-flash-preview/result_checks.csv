@@ -1,0 +1,5 @@
+check,required,outcome,extracted_value,check_detail
+relaxation_converged,yes,pass,,"force convergence recorded; maximum residual gradient component 7.7097630608e-07 Ha/Bohr, tolerance 0.0002 Ha/Bohr"
+relaxed_structure_output_requested,yes,pass,,relaxed structure output requested in the relaxation input
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 5.4880, 5.4880, 5.4880 [from SiGe_relaxed.xyz]","project_root/SiGe_relaxed.xyz: observed 5.488, 5.488, 5.488 A; MP target 5.488, 5.488, 5.488 A; allowed 0.6586, 0.6586, 0.6586 A"
+materials_project_electronic_character,yes,pass,"band_gap=0.3112812 eV, dos_at_fermi=None",

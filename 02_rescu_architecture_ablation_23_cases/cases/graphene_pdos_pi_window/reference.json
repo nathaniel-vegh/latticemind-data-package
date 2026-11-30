@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "case_id": "graphene_pdos_pi_window",
+  "title": "Graphene SCF plus PDOS near the Fermi level",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "pdos_run_completed": {
+      "metric": "pdos_run_completed",
+      "required": true,
+      "extractor": "pdos_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "dirac_region_feature_present": {
+      "metric": "dirac_region_feature_present",
+      "required": true,
+      "extractor": "dirac_region_feature_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "dos_at_fermi_abs_max": 0.001,
+      "band_gap_abs_max": 0.05,
+      "units": "signature",
+      "signature": "low DOS near Fermi or near-zero band gap"
+    },
+    "all_steps_completed": {
+      "metric": "all_steps_completed",
+      "required": true,
+      "extractor": "all_steps_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "rho_dependency_handoff_present": {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "extractor": "rho_dependency_handoff_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "dos_configuration_present": {
+      "metric": "dos_configuration_present",
+      "required": true,
+      "extractor": "dos_configuration_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "pdos_projection_present": {
+      "metric": "pdos_projection_present",
+      "required": true,
+      "extractor": "pdos_projection_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-48",
+      "materials_project_url": "https://materialsproject.org/materials/mp-48",
+      "materials_project_material_id": "mp-48",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        2.4673,
+        2.4673
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15,
+      "ignore_vacuum_axis": true,
+      "minimum_matched_axes": 2
+    },
+    "materials_project_electronic_character": {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "extractor": "materials_project_electronic_character",
+      "source": "Materials Project summary API, mp-48",
+      "materials_project_url": "https://materialsproject.org/materials/mp-48",
+      "materials_project_material_id": "mp-48",
+      "retrieved": "2026-05-05",
+      "target_value": 0.0,
+      "units": "eV",
+      "is_metal": true,
+      "preferred_gap_source": "dos",
+      "observed_metal_gap_max_ev": 0.5,
+      "dirac_semimetal_note": "Graphene is a Dirac semimetal (true gap 0 at K); RESCU's finite band k-mesh yields a small apparent gap (~0.2-0.35 eV) from not sampling the Dirac point exactly, so the metal-classification gap ceiling is set to 0.5 eV. A botched insulating result (>1 eV) would still fail. DOS@EF vanishes at the node, which is why the gap (not DOS@EF) governs."
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-48",
+    "url": "https://materialsproject.org/materials/mp-48",
+    "retrieved": "2026-05-05",
+    "label": "graphite proxy for graphene semimetal",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-48",
+      "formula_pretty": "C",
+      "band_gap": 0.0,
+      "is_metal": true,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 0.0,
+      "energy_above_hull": 0.003121854999999,
+      "is_stable": false,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3/mmc",
+        "hall": null,
+        "number": 194,
+        "point_group": "6/mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.6.0"
+      },
+      "lattice": {
+        "a": 2.467291,
+        "b": 2.4672915232061654,
+        "c": 7.8030729999999995,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0000063925213,
+        "volume": 41.137426070244764
+      },
+      "conventional_lattice": {
+        "a": 2.4672912616030827,
+        "b": 2.4672912616030827,
+        "c": 7.8030729999999995,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.00000000000001,
+        "volume": 41.137428720124625
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

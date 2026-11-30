@@ -1,0 +1,9 @@
+check,required,outcome,extracted_value,check_detail
+spin_polarized_run_completed,yes,pass,,spin-related input and completed run found
+all_steps_completed,yes,pass,,"executed 2/2 expected step(s); completed calc types ['dos', 'self-consistent']; expected calc coverage ['dos', 'self-consistent']"
+rho_dependency_handoff_present,yes,pass,,1 rho.in-dependent property input(s) reference upstream density
+dos_configuration_present,yes,pass,,1 DOS/PDOS input(s) define documented sampling and energy controls
+spin_seed_present,yes,pass,,project_root/inputs/scf.input defines spin.type='collinear' with magmom keyword
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 2.4820, 2.4820, 2.4820 [from scf.input]","project_root/inputs/scf.input: observed 2.482, 2.482, 2.482 A; MP target 2.48, 2.48, 2.48 A; allowed 0.2976, 0.2976, 0.2976 A"
+materials_project_electronic_character,yes,pass,"band_gap=0 eV, dos_at_fermi=26.3959 states/eV","MP classifies material as metallic; band-preferred gap=0.0 (dos gap=0.0), DOS@EF=26.395860020742617; thresholds gap<=0.25, DOS@EF>=1e-06"
+materials_project_magnetic_character,yes,pass,"structure_motif={'species_counts': {'Fe': 1}, 'atom_count': 1, 'lattice_lengths_angstrom': [2.482028807246201, 2.482028807246201, 2.482028807246201], 'has_2d_vacuum_axis': False, 'has_spin_setting': True} descriptor; magnetic_moment_muB=2.37328 muB","MP magnetic=True (FM); observed spin setting=True, moment=2.373280148812782; required spin setting or moment>=0.05"

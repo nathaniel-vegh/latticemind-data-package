@@ -1,0 +1,7 @@
+info.calculationType = 'band-structure';
+info.savepath = './results/band';
+rho.in = './results/scf/rho';
+kpoint.type = 'line';
+kpoint.gridn = 128;
+kpoint.sympoints = {'L' 'G' 'X' 'U' 'K' 'G'};
+units.length = 'Angstrom';

@@ -1,0 +1,5 @@
+dir,x_In,ref_dataset,gap_defined,alpha_best,Ev_ref_eV,Ec_ref_eV,Eg_ref_eV,Delta_in_gap_weight_surface_AminusB_states_per_atom,Delta_nearEF_weight_pm0p1_AminusB_states_per_atom,Delta_DOS_at_EF_AminusB_states_per_eV_per_atom
+In_0,0.000000,pdos_regionB_mid,Y,0.05000,-1.542542,1.239987,2.782530,4.617922e-01,1.039381e-02,1.260644e-02
+In_0.125,0.125000,pdos_regionB_mid,Y,0.05000,-1.262205,1.480288,2.742493,4.048916e-01,4.036064e-02,3.487594e-01
+In_0.25,0.250000,pdos_regionB_mid,Y,0.05000,-0.896349,1.545872,2.442220,3.775765e-01,-1.288962e-03,-2.846932e-02
+In_0.375,0.375000,pdos_regionB_mid,Y,0.05000,-0.518100,1.603829,2.121929,3.502799e-01,5.089368e-02,3.625107e-01

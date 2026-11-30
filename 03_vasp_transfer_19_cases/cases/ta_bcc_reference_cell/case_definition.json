@@ -1,0 +1,65 @@
+{
+  "case_id": "ta_bcc_reference_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "BCC tantalum reference-cell SCF",
+  "prompt": "Build a reusable PBE self-consistent VASP workflow for bcc tantalum using the one-atom primitive cell with lattice constant 3.30 A. Save the density so a later property step can reuse it. Keep the setup minimal and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "tutorials/basic_tutorials/numerical_convergence/numerical_convergence"
+  ],
+  "expected_steps": [
+    "self-consistent"
+  ],
+  "tags": [
+    "tantalum",
+    "scf",
+    "density-reuse",
+    "superconducting-metal",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF · bcc refractory metal · one-atom primitive cell"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "ta_bcc_reference_cell",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "scf"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      }
+    ]
+  },
+  "scientific_rationale": "Single-cell metallic SCF with lattice and electronic-character checks; useful as a low-cost metal baseline.",
+  "primary_reference_metrics": [
+    "self_consistent_run_completed",
+    "reusable_density_written",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-50",
+  "expected_files": []
+}

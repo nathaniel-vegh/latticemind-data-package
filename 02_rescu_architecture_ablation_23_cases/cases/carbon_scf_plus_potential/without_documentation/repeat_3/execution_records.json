@@ -1,0 +1,9 @@
+[
+  {
+    "inputs": [
+      "scf.input",
+      "potential.input"
+    ],
+    "expected_outputs_present": true
+  }
+]

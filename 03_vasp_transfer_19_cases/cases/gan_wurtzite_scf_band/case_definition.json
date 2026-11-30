@@ -1,0 +1,59 @@
+{
+  "case_id": "gan_wurtzite_scf_band",
+  "group": "solver-agnostic (VASP)",
+  "title": "Wurtzite GaN SCF plus band structure",
+  "prompt": "Create a two-step PBE VASP workflow for wurtzite GaN using space group P63mc with a = 3.19 A and c = 5.19 A: first SCF, then band structure along a standard hexagonal high-symmetry path using the saved density. Keep the nitride structure explicit and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "getting_started/bandstructure/bs_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "band-structure"
+  ],
+  "tags": [
+    "gallium-nitride",
+    "wurtzite",
+    "piezoelectric",
+    "semiconductor",
+    "band-structure",
+    "material-breadth",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF -> BAND · wurtzite III-V nitride"
+  },
+  "workflow_contract": {},
+  "scientific_rationale": "Wurtzite GaN is useful for structure and nonmetal checks; numeric gap is diagnostic under current settings.",
+  "primary_reference_metrics": [
+    "self_consistent_run_completed",
+    "band_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "band_path_present",
+    "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+    "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-804",
+  "expected_files": []
+}

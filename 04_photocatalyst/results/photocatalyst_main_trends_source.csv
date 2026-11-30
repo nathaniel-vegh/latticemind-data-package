@@ -1,0 +1,16 @@
+metric,label,x_In,n,mean,std,values
+Eg_ref_eV,Reference gap (eV),0.125,3,2.8363003333333334,0.17960193073665243,2.742493;2.723026;3.043382
+Eg_ref_eV,Reference gap (eV),0.25,3,2.7095126666666665,0.23914863940514774,2.44222;2.903226;2.783092
+Eg_ref_eV,Reference gap (eV),0.375,1,2.121929,0.0,2.121929
+Delta_EC_A_ref_minus_surface_eV,Conduction response (eV),0.125,3,0.246938,0.19239868577253846,0.040036;0.420467;0.280311
+Delta_EC_A_ref_minus_surface_eV,Conduction response (eV),0.25,3,0.48717799999999994,0.04172955887617312,0.4404;0.500556;0.520578
+Delta_EC_A_ref_minus_surface_eV,Conduction response (eV),0.375,1,0.580528,0.0,0.580528
+Delta_Igap_surface_AminusB_states_perAtom,Gap-state excess (states/atom),0.125,3,0.2810720666666667,0.12084913508239657,0.4048916;0.2748943;0.1634303
+Delta_Igap_surface_AminusB_states_perAtom,Gap-state excess (states/atom),0.25,3,0.2284303666666667,0.11537251159978851,0.3572382;0.1345778;0.1934751
+Delta_Igap_surface_AminusB_states_perAtom,Gap-state excess (states/atom),0.375,1,0.3386981,0.0,0.3386981
+Delta_nearEF_weight_pm0p1_AminusB_states_per_atom,Near-Fermi excess (states/atom),0.125,3,0.022476769999999997,0.01579007823719376,0.04036064;0.01660924;0.01046043
+Delta_nearEF_weight_pm0p1_AminusB_states_per_atom,Near-Fermi excess (states/atom),0.25,3,0.020510296,0.019194735202996367,-0.001288962;0.03487866;0.02794119
+Delta_nearEF_weight_pm0p1_AminusB_states_per_atom,Near-Fermi excess (states/atom),0.375,3,0.03865178666666667,0.044340298847984023,0.05089368;0.07558504;-0.01052336
+Rh_frac_d_in_gap,Rh d fraction,0.125,3,0.8803559544789684,0.01815730569718742,0.89937411;0.86320357;0.87849018
+Rh_frac_d_in_gap,Rh d fraction,0.25,3,0.8894424846727792,0.0048848392648034,0.88627705;0.8869821;0.8950683
+Rh_frac_d_in_gap,Rh d fraction,0.375,1,0.8728437417004333,0.0,0.87284374

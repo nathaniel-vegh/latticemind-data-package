@@ -1,0 +1,5 @@
+check,required,outcome,extracted_value,check_detail
+self_consistent_run_completed,yes,pass,,"found completed calc types ['self-consistent']; expected one of ['density', 'self-consistent']"
+fermi_level_defined,yes,pass,-4.25663653733,Fermi-level value present
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 2.4600, 2.4600, 18.0000 [from scf.input]","project_root/inputs/scf.input: observed 2.46, 2.46 A; MP target 2.467, 2.467 A; allowed 0.2467, 0.2467 A"
+materials_project_electronic_character,yes,pass,"band_gap=0.0008342048 eV, dos_at_fermi=None",MP classifies material as metallic; SCF sampled gap=0.00083420481119 eV; threshold gap<=0.30 eV

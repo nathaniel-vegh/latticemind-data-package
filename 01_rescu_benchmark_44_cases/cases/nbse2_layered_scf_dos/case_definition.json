@@ -1,0 +1,273 @@
+{
+  "case_id": "nbse2_layered_scf_dos",
+  "group": "density of states",
+  "title": "Layered NbSe2 SCF plus DOS",
+  "prompt": "Create a two-step PBE workflow for layered 2H-NbSe2 using a hexagonal cell with a = 3.44 A and c = 12.55 A: first SCF, then DOS using the saved density. Keep the van der Waals layered-metal structure explicit and solver-ready.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "getting_started/dos/dos_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "dos"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input",
+    "project_root/inputs/dos.input"
+  ],
+  "tags": [
+    "niobium-diselenide",
+    "superconductor",
+    "van-der-waals",
+    "layered",
+    "dos",
+    "material-breadth"
+  ],
+  "reference_checks": [
+    {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "dos_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "all_steps_completed",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "dos_configuration_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "self_consistent_run_completed",
+    "automatic_metrics": [
+      "self_consistent_run_completed",
+      "dos_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "dos_configuration_present",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 7,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 7,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "self_consistent_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dos_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dos_configuration_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "self_consistent_run_completed",
+      "dos_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "dos_configuration_present",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "nbse2_layered_scf_dos",
+    "template_ids": [
+      "scf_plus_dos"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      },
+      {
+        "id": "dos",
+        "calculation_type": "dos",
+        "input_path": "project_root/inputs/dos.input",
+        "execution_required": true,
+        "requires": [
+          "rho"
+        ],
+        "produces": [
+          "dos"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/dos/dos_basics.rst",
+          "rst_manual/getting_started/dos/pdos.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "dos",
+        "artifact": "rho",
+        "required": true
+      }
+    ],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 7,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 7,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "self_consistent_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dos_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dos_configuration_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "scientific_rationale": "Layered metallic NbSe2 adds 2D-like transition-metal dichalcogenide coverage.",
+  "primary_reference_metrics": [
+    "self_consistent_run_completed",
+    "dos_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "dos_configuration_present",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-2207"
+}

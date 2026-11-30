@@ -1,0 +1,79 @@
+{
+  "case_id": "gaas_scf_band_structure",
+  "group": "solver-agnostic (VASP)",
+  "title": "Zinc-blende GaAs SCF plus band structure",
+  "prompt": "Create a two-step PBE VASP workflow for zinc-blende GaAs using the two-atom primitive cell with lattice constant 5.65 A. Step 1 should run SCF and save the density. Step 2 should run a band structure along a standard FCC high-symmetry path using the saved density.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "getting_started/bandstructure/bs_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "band-structure"
+  ],
+  "tags": [
+    "gaas",
+    "iii-v-semiconductor",
+    "band-structure",
+    "two-step",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF -> BAND · III-V semiconductor"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "gaas_scf_band_structure",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "scf_plus_band"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "band",
+        "calculation_type": "band-structure",
+        "execution_required": true
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "band"
+      }
+    ]
+  },
+  "scientific_rationale": "Small III-V band-structure workflow with direct MP lattice and gap reference.",
+  "primary_reference_metrics": [
+    "band_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "band_path_present",
+    "materials_project_lattice_match",
+    "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-2534",
+  "expected_files": []
+}

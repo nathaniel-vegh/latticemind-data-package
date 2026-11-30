@@ -1,0 +1,8 @@
+check,required,outcome,extracted_value,check_detail
+self_consistent_run_completed,yes,pass,,"found completed calc types ['dos', 'self-consistent']; expected one of ['density', 'self-consistent']"
+dos_run_completed,yes,pass,,"found completed calc types ['dos', 'self-consistent']; expected one of ['dos']"
+all_steps_completed,yes,pass,,"executed 2/2 expected step(s); completed calc types ['dos', 'self-consistent']; expected calc coverage ['dos', 'self-consistent']"
+rho_dependency_handoff_present,yes,pass,,1 rho.in-dependent property input(s) reference upstream density
+dos_configuration_present,yes,pass,,1 DOS/PDOS input(s) define documented sampling and energy controls
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 3.4990, 3.4990, 13.4137 [from scf.input]","project_root/inputs/scf.input: observed 3.499, 3.499, 13.41 A; MP target 3.499, 3.499, 13.41 A; allowed 0.4199, 0.4199, 1.61 A"
+materials_project_electronic_character,yes,pass,"band_gap=0 eV, dos_at_fermi=177.96 states/eV","MP classifies material as metallic; band-preferred gap=0.0 (dos gap=0.0), DOS@EF=177.9598250875037; thresholds gap<=0.25, DOS@EF>=1e-06"

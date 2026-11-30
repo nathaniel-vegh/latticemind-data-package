@@ -1,0 +1,272 @@
+{
+  "schema_version": 2,
+  "contract_kind": "dft_workflow",
+  "revision": 1,
+  "source": "planner",
+  "request": {
+    "user_goal": "Set up a deterministic three-point equation-of-state study for diamond at fixed cubic lattice constants a = 3.50 A, 3.57 A, and 3.64 A. Write exactly project_root/inputs/eos_1.input, project_root/inputs/eos_2.input, and project_root/inputs/eos_3.input. Each file must be a separate SCF input with a distinct lattice, distinct info.savepath, PBE settings, and enough information to compare energy versus volume.",
+    "response_mode": "tutorial",
+    "target_observables": [
+      "total_energy"
+    ],
+    "required_methods": [
+      "PBE"
+    ],
+    "explicit_exclusions": [],
+    "raw_prompt_summary": "Set up a deterministic three-point equation-of-state study for diamond at fixed cubic lattice constants a = 3.50 A, 3.57 A, and 3.64 A. Write exactly project_root/inputs/eos_1.input, project_root/inputs/eos_2.input, and project_root/inputs/eos_3.input. Each file must be a separate SCF input with a distinct lattice, distinct info.savepath, PBE settings, and enough information to compare energy versus volume."
+  },
+  "system": {
+    "materials": []
+  },
+  "methods": {
+    "xc": "PBE",
+    "spin": {
+      "mode": "unspecified"
+    },
+    "convergence_profile": "unspecified",
+    "cost_profile": "unspecified"
+  },
+  "calculations": [
+    {
+      "id": "scf_1",
+      "role": "ground_state",
+      "calc_family": "scf",
+      "step": "SCF",
+      "calculation_type": "self-consistent",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/eos_1.input",
+      "execute": true,
+      "consumes": [],
+      "produces": [
+        "rho"
+      ],
+      "depends_on": [],
+      "output_path": "./results/eos_1",
+      "parameters_ref": "params.scf_1",
+      "validation_profile": "scf_pbe",
+      "method_profile": {
+        "xc": "PBE",
+        "hybrid": false,
+        "requires_gamma_centered_grid": false,
+        "required": true
+      }
+    },
+    {
+      "id": "scf_2",
+      "role": "ground_state",
+      "calc_family": "scf",
+      "step": "SCF",
+      "calculation_type": "self-consistent",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/eos_2.input",
+      "execute": true,
+      "consumes": [],
+      "produces": [
+        "rho"
+      ],
+      "depends_on": [],
+      "output_path": "./results/eos_1",
+      "parameters_ref": "params.scf_2",
+      "validation_profile": "scf_pbe",
+      "method_profile": {
+        "xc": "PBE",
+        "hybrid": false,
+        "requires_gamma_centered_grid": false,
+        "required": true
+      }
+    },
+    {
+      "id": "scf_3",
+      "role": "ground_state",
+      "calc_family": "scf",
+      "step": "SCF",
+      "calculation_type": "self-consistent",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/eos_3.input",
+      "execute": true,
+      "consumes": [],
+      "produces": [
+        "rho"
+      ],
+      "depends_on": [],
+      "output_path": "./results/eos_1",
+      "parameters_ref": "params.scf_3",
+      "validation_profile": "scf_pbe",
+      "method_profile": {
+        "xc": "PBE",
+        "hybrid": false,
+        "requires_gamma_centered_grid": false,
+        "required": true
+      }
+    }
+  ],
+  "dependencies": [],
+  "scans": [],
+  "artifacts": [
+    {
+      "role": "rho",
+      "owner_calc": "scf_1",
+      "path_template": "./results/eos_1",
+      "required_after": "scf_1"
+    },
+    {
+      "role": "rho",
+      "owner_calc": "scf_2",
+      "path_template": "./results/eos_1",
+      "required_after": "scf_2"
+    },
+    {
+      "role": "rho",
+      "owner_calc": "scf_3",
+      "path_template": "./results/eos_1",
+      "required_after": "scf_3"
+    }
+  ],
+  "validation": {
+    "prelaunch_required": true,
+    "minimum_launch_probability": 0.95,
+    "approval_required_below": 0.98,
+    "confidence_policy_tier": "high",
+    "workflow_confidence_policy_required": true,
+    "required_check_groups": [
+      "intent",
+      "structure",
+      "method",
+      "dependency",
+      "schema",
+      "execution_preflight",
+      "postprocess_readiness"
+    ]
+  },
+  "assumptions": [
+    "The results directory is partitioned by input name to maintain deterministic data separation.",
+    "Lattice vectors and atomic coordinates must be scaled consistently with the target 'a' value.",
+    "Benchmark workflow contract inserted expected input target(s): project_root/inputs/eos_2.input, project_root/inputs/eos_3.input.",
+    "Post-processing scripts were auto-injected from RESCU output specifications so script_helper can extract key values after execution."
+  ],
+  "open_questions": [],
+  "documentation_evidence": [
+    {
+      "source": "getting_started/bandstructure/bs_basics.rst - .. _sec:BSSi:",
+      "url": "https://docs.nanoacademic.com/rescu/getting_started/bandstructure/bs_basics/",
+      "title": "bs_basics.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "getting_started/bandstructure/bs_decomp.rst - .. _sec:bsdecomp:",
+      "url": "https://docs.nanoacademic.com/rescu/getting_started/bandstructure/bs_decomp/",
+      "title": "bs_decomp.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "getting_started/bandunfolding.rst - .. _sec:BU:",
+      "url": "https://docs.nanoacademic.com/rescu/getting_started/bandunfolding/",
+      "title": "bandunfolding.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "getting_started/berry/berry.rst - .. _sec:berry:",
+      "url": "https://docs.nanoacademic.com/rescu/getting_started/berry/berry/",
+      "title": "berry.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    }
+  ],
+  "capability_resolution": {
+    "status": "ready",
+    "calculations": [
+      {
+        "calculation_id": "scf_1",
+        "step": "SCF",
+        "calculation_type": "self-consistent",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "self-consistent SCF RESCU documentation input reference tutorial"
+      },
+      {
+        "calculation_id": "scf_2",
+        "step": "SCF",
+        "calculation_type": "self-consistent",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "self-consistent SCF RESCU documentation input reference tutorial"
+      },
+      {
+        "calculation_id": "scf_3",
+        "step": "SCF",
+        "calculation_type": "self-consistent",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "self-consistent SCF RESCU documentation input reference tutorial"
+      }
+    ],
+    "documentation_queries": [
+      "self-consistent SCF RESCU documentation input reference tutorial"
+    ],
+    "policy": {
+      "unknown_calculations_require_documentation_evidence": true,
+      "unverified_capabilities_block_execution": true,
+      "documented_llm_render_requires_human_review": true
+    }
+  },
+  "confidence_policy": {
+    "schema_version": 1,
+    "base_tier": "high",
+    "effective_tier": "high",
+    "families": [
+      "standard_electronic_structure"
+    ],
+    "reasons": [],
+    "assumptions": [],
+    "open_questions": [],
+    "questions": [],
+    "requires_human_review": false,
+    "clarification_required": false,
+    "autopilot_allowed": true,
+    "launch_policy": {
+      "minimum_launch_probability": 0.95,
+      "approval_required_below": 0.98,
+      "block_launch_until_questions_resolved": false,
+      "manual_review_required": false
+    }
+  },
+  "solver_bindings": {
+    "rescu": {
+      "binding_version": 1,
+      "required_input_keys": [
+        "info.calculationType"
+      ],
+      "method_rules": [],
+      "field_alias_policy": "canonicalize_before_validation",
+      "documentation_queries": [
+        "self-consistent SCF RESCU documentation input reference tutorial"
+      ]
+    }
+  },
+  "enforcement": {
+    "prompt_numeric_scan_inference": false,
+    "scope_changes_require_patch": true,
+    "canonical_or_registered_input_paths": true,
+    "executor_requires_validated_revision": true,
+    "unknown_calculations_require_documentation_evidence": true,
+    "unverified_capabilities_block_execution": true,
+    "workflow_confidence_policy_required": true
+  },
+  "provenance": {
+    "legacy_contract_kind": "",
+    "legacy_schema_version": 1
+  }
+}

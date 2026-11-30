@@ -1,0 +1,4 @@
+info.calculationType = 'potential';
+info.savepath = './results/potential';
+rho.in = './results/scf';
+units.length = 'Angstrom';

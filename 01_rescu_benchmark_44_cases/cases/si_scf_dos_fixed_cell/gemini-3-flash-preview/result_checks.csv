@@ -1,0 +1,7 @@
+check,required,outcome,extracted_value,check_detail
+dos_run_completed,yes,pass,,"found completed calc types ['dos', 'self-consistent']; expected one of ['dos']"
+all_steps_completed,yes,pass,,"executed 2/2 expected step(s); completed calc types ['dos', 'self-consistent']; expected calc coverage ['dos', 'self-consistent']"
+rho_dependency_handoff_present,yes,pass,,1 rho.in-dependent property input(s) reference upstream density
+dos_configuration_present,yes,pass,,1 DOS/PDOS input(s) define documented sampling and energy controls
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 3.8396, 3.8396, 3.8396 [from scf.input]","project_root/inputs/scf.input: observed 3.84, 3.84, 3.84 A; MP target 3.849, 3.849, 3.849 A; allowed 0.3079, 0.3079, 0.3079 A"
+materials_project_band_gap_ev,no,pass,0.6564070925941868,The reference gap is 0.6105 eV. The absolute deviation in eV is 0.0459070925942. The tolerance is 0.30 eV.

@@ -1,0 +1,24 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+units.length = 'Angstrom';
+element(1).species = 'Al';
+element(1).path = './pseudopotentials/Al_PBE_TM_DZP.mat';
+element(2).species = 'N';
+element(2).path = './pseudopotentials/N_PBE_TM_DZP.mat';
+atom.fracxyz = [...
+    0.666667 0.333333 0.499287;
+    0.333333 0.666667 0.999287;
+    0.666667 0.333333 0.880713;
+    0.333333 0.666667 0.380713;
+];
+atom.element = [1 1 2 2];
+domain.latvec = [...
+    1.554698788335972 -2.6935128879488697 0.0;
+    1.554698788335972 2.6935128879488697 0.0;
+    0.0 0.0 4.9790353478541105;
+];
+domain.lowres = 0.5;
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [8 8 6];
+option.maxSCFiteration = 100;

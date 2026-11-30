@@ -1,0 +1,117 @@
+{
+  "energy_order_stable": {
+    "metric": "total_energy_ev_per_atom",
+    "value": -5.705157078899282,
+    "units": "eV/atom",
+    "source_file": "project_root/results/scf_k12121.mat",
+    "confidence": 1.0,
+    "failure_reason": "",
+    "atom_count": 2
+  },
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf_k12121.input",
+        "kind": "input",
+        "lengths_angstrom": [2.46, 2.46, 15]
+      },
+      {
+        "source": "project_root/inputs/scf_k18181.input",
+        "kind": "input",
+        "lengths_angstrom": [2.46, 2.46, 15]
+      },
+      {
+        "source": "project_root/inputs/scf_k24241.input",
+        "kind": "input",
+        "lengths_angstrom": [2.46, 2.46, 15]
+      },
+      {
+        "source": "project_root/results/scf_k12121.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4599999986463845,
+          2.459999995780084,
+          19.999999988994997
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k12121.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4599999986463845,
+          2.459999995780084,
+          19.999999988994997
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k18181.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4599999986463845,
+          2.459999995780084,
+          19.999999988994997
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k18181.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4599999986463845,
+          2.459999995780084,
+          19.999999988994997
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k24241.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4599999986463845,
+          2.459999995780084,
+          19.999999988994997
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k24241.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4599999986463845,
+          2.459999995780084,
+          19.999999988994997
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf_k12121.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 9
+  },
+  "materials_project_electronic_character": {
+    "metric": "materials_project_electronic_character",
+    "value": {
+      "band_gap": {
+        "metric": "materials_project_band_gap_ev",
+        "value": 0.004361013331788554,
+        "units": "eV",
+        "source_file": "project_root/results/scf_k12121.mat",
+        "confidence": 1.0,
+        "failure_reason": "",
+        "dataset": "energy/ksnrg + energy/nocc",
+        "preferred_gap_source": "band_or_scf"
+      },
+      "dos_at_fermi": {
+        "metric": "dos_at_fermi",
+        "value": null,
+        "units": "",
+        "source_file": "",
+        "confidence": 0.0,
+        "failure_reason": "DOS energy and value arrays were not found"
+      }
+    },
+    "units": "electronic_signature",
+    "source_file": "",
+    "confidence": 0.75,
+    "failure_reason": ""
+  }
+}

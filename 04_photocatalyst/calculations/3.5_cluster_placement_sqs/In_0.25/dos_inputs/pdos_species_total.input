@@ -1,0 +1,30 @@
+LCAO.status = true;
+info.calculationType = 'dos';
+
+% --- output routing (prefix, NOT a directory) ---
+info.savepath = 'results/pdos/pdos_species_total';
+info.outfile  = 'results/pdos/pdos_species_total.out';
+
+% --- read converged SCF charge density / eigenvalues ---
+rho.in = 'results/scf';
+
+% --- slab electrostatics (keep consistent with SCF) ---
+domain.boundary = [1, 1, 2];
+
+% --- k-point sampling for DOS ---
+kpoint.sampling = 'gauss';
+kpoint.gridn    = [1,1,1];
+kpoint.sigma    = 0.050000;
+
+% --- IMPORTANT: force band coverage for a wide DOS window ---
+eigensolver.bandi = [1, 3200];
+eigensolver.emptyBand = 400;
+
+% --- energy units + DOS grid ---
+units.energy   = 'eV';
+dos.status     = true;
+dos.range      = [-8.000000,14.000000];
+dos.resolution = 0.020000;
+
+dos.projSpecies = [1,2,3,4];
+dos.projL = [0,1,2];

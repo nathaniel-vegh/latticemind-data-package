@@ -1,0 +1,78 @@
+{
+  "case_id": "diamond_band_compressed_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "Compressed-cell diamond SCF plus band structure",
+  "prompt": "Create a two-step PBE workflow for diamond using a slightly compressed lattice constant of 3.54 A: first SCF, then band structure on a standard high-symmetry path. Reuse the saved density.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/advanced_tutorials/eos/eos",
+    "getting_started/bandstructure/bs_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "band-structure"
+  ],
+  "tags": [
+    "diamond",
+    "band-structure",
+    "two-step",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF -> BAND · compressed insulator cell"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "diamond_band_compressed_cell",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "scf_plus_band"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "band",
+        "calculation_type": "band-structure",
+        "execution_required": true
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "band"
+      }
+    ]
+  },
+  "scientific_rationale": "Fixed compressed diamond band calculation tests SCF-to-band handoff and lattice-aware electronic structure.",
+  "primary_reference_metrics": [
+    "band_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "band_path_present",
+    "materials_project_lattice_match",
+    "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-66",
+  "expected_files": []
+}

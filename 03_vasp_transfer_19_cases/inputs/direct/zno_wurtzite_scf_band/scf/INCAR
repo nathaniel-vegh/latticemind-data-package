@@ -1,0 +1,13 @@
+SYSTEM = ZnO wurtzite SCF
+ENCUT = 520
+PREC = Accurate
+EDIFF = 1E-6
+ISMEAR = 0
+SIGMA = 0.05
+IBRION = -1
+NSW = 0
+ISPIN = 1
+LCHARG = .TRUE.
+LWAVE = .TRUE.
+LREAL = Auto
+ALGO = Normal

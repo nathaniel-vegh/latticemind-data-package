@@ -1,0 +1,14 @@
+SYSTEM = ZnO wurtzite band structure
+ENCUT = 520
+PREC = Accurate
+EDIFF = 1E-6
+ISMEAR = 0
+SIGMA = 0.05
+IBRION = -1
+NSW = 0
+ISPIN = 1
+ICHARG = 11
+LCHARG = .FALSE.
+LWAVE = .FALSE.
+LREAL = .FALSE.
+ALGO = Normal

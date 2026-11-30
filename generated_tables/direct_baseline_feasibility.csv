@@ -1,4 +1,0 @@
-source,system,runs,execution_success,execution_success_pct,reference_pass_pct,note
-quick_cases,"Same Base Model, Docs Only",4,0,0.0,0.0,direct LLM; no project tools; feasibility screen
-provider_smoke,"Same Base Model, Docs Only",1,0,0.0,0.0,direct LLM; no project tools; one-case provider smoke
-provider_smoke,"Claude, Docs Only",1,0,0.0,0.0,direct LLM; no project tools; one-case provider smoke

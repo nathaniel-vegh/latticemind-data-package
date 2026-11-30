@@ -1,0 +1,10 @@
+[
+  {
+    "inputs": [
+      "scf_k666.input",
+      "scf_k888.input",
+      "scf_k101010.input"
+    ],
+    "expected_outputs_present": true
+  }
+]

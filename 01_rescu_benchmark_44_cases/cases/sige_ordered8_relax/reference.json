@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "case_id": "sige_ordered8_relax",
+  "title": "Ordered 8-atom Si0.75Ge0.25 relaxation",
+  "metrics": {
+    "relaxation_converged": {
+      "metric": "relaxation_converged",
+      "required": true,
+      "extractor": "relaxation_converged",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "relaxed_structure_output_requested": {
+      "metric": "relaxed_structure_output_requested",
+      "required": true,
+      "extractor": "relaxed_structure_output_requested",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Vegard’s law for the requested ordered Si0.75Ge0.25 diamond cell",
+      "materials_project_material_id": "mp-972751",
+      "materials_project_url": "https://materialsproject.org/materials/mp-972751",
+      "target_lengths_angstrom": [
+        5.488,
+        5.488,
+        5.488
+      ],
+      "tolerance_rel": 0.12,
+      "tolerance_abs": 0.15
+    },
+    "materials_project_electronic_character": {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "extractor": "materials_project_electronic_character",
+      "source": "Adetunji et al., IEEE Access 9, Table 1 (2021), Si0.75Ge0.25 PBE band gap, https://doi.org/10.1109/ACCESS.2021.3119898",
+      "target_value": 0.58,
+      "is_metal": false,
+      "units": "eV",
+      "min_observed_gap_ev": 0.0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "stage": "strain_1_scf",
+    "returncode": 0,
+    "input": "inputs/strain_1_scf.input",
+    "executed_input_sha256": "fbb054aa48973b30a17af4ef598107dad8e963a90c6542a161a882d9d01a78b1",
+    "portable_input_sha256": "fbb054aa48973b30a17af4ef598107dad8e963a90c6542a161a882d9d01a78b1",
+    "native_result_sha256": "8b5b451a19e5d0814b5e75d6396c8f9c3d30a9cac7812c4ec132d2df9b531160",
+    "scf_converged": true,
+    "density_output_sha256": "8bcbe1e188e3a025c180abeae5f6ac2c1e4f531d3aea378423229e285b9b2a3f"
+  },
+  {
+    "stage": "strain_1_band",
+    "returncode": 0,
+    "input": "inputs/strain_1_band.input",
+    "executed_input_sha256": "f9ff051b1ce4673b96f0a58bd062c608107b98ac437d257093acac7872ae4f9f",
+    "portable_input_sha256": "dee65d132d62374000d38cd54c5497303759dd32ae8bfc6fc93414b093bd4207",
+    "native_result_sha256": "a6cb516501fea0b7ef33fdd9e183cb894a054305a444760889fa8adbb3c968b5",
+    "density_parent_stage": "strain_1_scf",
+    "matched_density_hashes": {
+      "mat": "8b5b451a19e5d0814b5e75d6396c8f9c3d30a9cac7812c4ec132d2df9b531160",
+      "h5": "8bcbe1e188e3a025c180abeae5f6ac2c1e4f531d3aea378423229e285b9b2a3f"
+    }
+  },
+  {
+    "stage": "strain_2_scf",
+    "returncode": 0,
+    "input": "inputs/strain_2_scf.input",
+    "executed_input_sha256": "3ba6a0981651fba9d9e0c19ef39ac48c8ec7dbd0dcde647b81c6448421c3c5e4",
+    "portable_input_sha256": "3ba6a0981651fba9d9e0c19ef39ac48c8ec7dbd0dcde647b81c6448421c3c5e4",
+    "native_result_sha256": "a17f19df387e015e01387a0125cb97f70fb1937656732db182c3386b520979f8",
+    "scf_converged": true,
+    "density_output_sha256": "9a1166353564c60fadeccae1f92bffc5d61e7aae48338405d465f6d2eba317e5"
+  },
+  {
+    "stage": "strain_2_band",
+    "returncode": 0,
+    "input": "inputs/strain_2_band.input",
+    "executed_input_sha256": "133352e2e889aef5d4084063926db5ef4d69757bd97a65d0f4b7ac8f36d08f88",
+    "portable_input_sha256": "cdca5c5d51e97c8abe82efb85860c25e05f61eaa632d2d9ba686e338fae31c21",
+    "native_result_sha256": "a0f443e881d1d5290d9ce51b1c6baa4a29365cb018bd2bc8b6fff9f57789d6f0",
+    "density_parent_stage": "strain_2_scf",
+    "matched_density_hashes": {
+      "mat": "a17f19df387e015e01387a0125cb97f70fb1937656732db182c3386b520979f8",
+      "h5": "9a1166353564c60fadeccae1f92bffc5d61e7aae48338405d465f6d2eba317e5"
+    }
+  }
+]

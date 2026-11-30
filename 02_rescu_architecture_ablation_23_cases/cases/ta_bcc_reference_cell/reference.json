@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "case_id": "ta_bcc_reference_cell",
+  "title": "BCC tantalum reference-cell SCF",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "self_consistent_run_completed": {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "extractor": "self_consistent_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "reusable_density_written": {
+      "metric": "reusable_density_written",
+      "required": true,
+      "extractor": "reusable_density_written",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-50",
+      "materials_project_url": "https://materialsproject.org/materials/mp-50",
+      "materials_project_material_id": "mp-50",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        2.8664,
+        2.8664,
+        2.8664
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    },
+    "materials_project_electronic_character": {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "extractor": "materials_project_electronic_character",
+      "source": "Materials Project summary API, mp-50",
+      "materials_project_url": "https://materialsproject.org/materials/mp-50",
+      "materials_project_material_id": "mp-50",
+      "retrieved": "2026-05-05",
+      "target_value": 0.0,
+      "units": "eV",
+      "is_metal": true
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-50",
+    "url": "https://materialsproject.org/materials/mp-50",
+    "retrieved": "2026-05-05",
+    "label": "bcc Ta",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-50",
+      "formula_pretty": "Ta",
+      "band_gap": 0.0,
+      "is_metal": true,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 2e-07,
+      "energy_above_hull": 0.009149912666664001,
+      "is_stable": false,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Im-3m",
+        "hall": null,
+        "number": 229,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.5.0"
+      },
+      "lattice": {
+        "a": 2.8664184427230914,
+        "b": 2.8664192526739387,
+        "c": 2.86641841,
+        "alpha": 109.4712074002181,
+        "beta": 109.47121312417562,
+        "gamma": 109.47121232658654,
+        "volume": 18.129972738489144
+      },
+      "conventional_lattice": {
+        "a": 3.3098556137669566,
+        "b": 3.3098556137669566,
+        "c": 3.3098556137669566,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 36.25994547698797
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

@@ -1,0 +1,8 @@
+info.calculationType = 'dos';
+info.savepath = './results/dos';
+rho.in = './results/scf';
+kpoint.sampling = 'tetrahedron';
+kpoint.gridn = [24 24 24];
+dos.resolution = 0.01;
+dos.range = [-10,10];
+units.energy = 'eV';

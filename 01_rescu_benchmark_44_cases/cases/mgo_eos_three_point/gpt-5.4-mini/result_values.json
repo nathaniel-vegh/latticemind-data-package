@@ -1,0 +1,136 @@
+{
+  "minimum_energy_point_identified": {
+    "metric": "eos_fit",
+    "value": 3.0168874310007623,
+    "units": "Angstrom",
+    "source_file": "project_root/results/eos_3.mat",
+    "confidence": 0.8,
+    "failure_reason": "",
+    "point_count": 3,
+    "energy_spread_mev_per_atom": 1.3652993439645655,
+    "minimum_index": 2,
+    "lattice_values": [
+      2.9203510046935173,
+      2.976919547157314,
+      3.033488089621111
+    ]
+  },
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/eos_1.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          2.920351006300441,
+          2.920351006300441,
+          2.920351006300441
+        ]
+      },
+      {
+        "source": "project_root/inputs/eos_1.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          4.13,
+          4.13,
+          4.13
+        ]
+      },
+      {
+        "source": "project_root/inputs/eos_2.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          2.9769195487953652,
+          2.9769195487953652,
+          2.9769195487953652
+        ]
+      },
+      {
+        "source": "project_root/inputs/eos_2.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          4.21,
+          4.21,
+          4.21
+        ]
+      },
+      {
+        "source": "project_root/inputs/eos_3.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.033488091290289,
+          3.033488091290289,
+          3.033488091290289
+        ]
+      },
+      {
+        "source": "project_root/inputs/eos_3.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          4.29,
+          4.29,
+          4.29
+        ]
+      },
+      {
+        "source": "project_root/results/eos_1.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.9203510046935177,
+          2.9203510046935177,
+          2.9203510046935177
+        ]
+      },
+      {
+        "source": "project_root/results/eos_1.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.9203510046935177,
+          2.9203510046935177,
+          2.9203510046935177
+        ]
+      },
+      {
+        "source": "project_root/results/eos_2.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.9769195471573147,
+          2.9769195471573147,
+          2.9769195471573147
+        ]
+      },
+      {
+        "source": "project_root/results/eos_2.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.9769195471573147,
+          2.9769195471573147,
+          2.9769195471573147
+        ]
+      },
+      {
+        "source": "project_root/results/eos_3.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.0334880896211116,
+          3.0334880896211116,
+          3.0334880896211116
+        ]
+      },
+      {
+        "source": "project_root/results/eos_3.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.0334880896211116,
+          3.0334880896211116,
+          3.0334880896211116
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/eos_1.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 12
+  }
+}

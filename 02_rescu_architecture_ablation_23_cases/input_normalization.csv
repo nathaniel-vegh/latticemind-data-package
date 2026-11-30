@@ -1,0 +1,553 @@
+arm,case,repeat,schema_valid_as_generated,schema_valid_after_processing,alias_rewrites,unsupported_keywords
+Direct LLM with documentation,al_dfpt_gamma_phonon,1,False,False,0,9
+Direct LLM with documentation,al_dfpt_gamma_phonon,2,False,False,0,9
+Direct LLM with documentation,al_dfpt_gamma_phonon,3,False,False,0,9
+Direct LLM with documentation,al_kmesh_scan,1,False,False,0,0
+Direct LLM with documentation,al_kmesh_scan,2,False,False,0,0
+Direct LLM with documentation,al_kmesh_scan,3,False,False,0,0
+Direct LLM with documentation,aln_wurtzite_scf_band,1,False,False,0,10
+Direct LLM with documentation,aln_wurtzite_scf_band,2,False,False,0,10
+Direct LLM with documentation,aln_wurtzite_scf_band,3,False,False,0,10
+Direct LLM with documentation,carbon_scf_plus_potential,1,False,False,0,8
+Direct LLM with documentation,carbon_scf_plus_potential,2,False,False,0,9
+Direct LLM with documentation,carbon_scf_plus_potential,3,False,False,0,9
+Direct LLM with documentation,catio3_perovskite_scf,1,False,False,0,0
+Direct LLM with documentation,catio3_perovskite_scf,2,False,False,0,0
+Direct LLM with documentation,catio3_perovskite_scf,3,False,False,0,0
+Direct LLM with documentation,diamond_eos_three_point_compact,1,False,False,0,0
+Direct LLM with documentation,diamond_eos_three_point_compact,2,False,False,0,0
+Direct LLM with documentation,diamond_eos_three_point_compact,3,False,False,0,0
+Direct LLM with documentation,diamond_scf_reference_cell,1,False,False,0,0
+Direct LLM with documentation,diamond_scf_reference_cell,2,False,False,0,0
+Direct LLM with documentation,diamond_scf_reference_cell,3,False,False,0,0
+Direct LLM with documentation,fe_spin_dos,1,False,False,0,14
+Direct LLM with documentation,fe_spin_dos,2,False,False,0,17
+Direct LLM with documentation,fe_spin_dos,3,False,False,0,11
+Direct LLM with documentation,gaas_scf_band_structure,1,False,False,0,10
+Direct LLM with documentation,gaas_scf_band_structure,2,False,False,0,10
+Direct LLM with documentation,gaas_scf_band_structure,3,False,False,0,10
+Direct LLM with documentation,ge_scf_primitive_cell,1,False,False,0,0
+Direct LLM with documentation,ge_scf_primitive_cell,2,False,False,0,0
+Direct LLM with documentation,ge_scf_primitive_cell,3,False,False,0,0
+Direct LLM with documentation,graphene_pdos_pi_window,1,False,False,0,13
+Direct LLM with documentation,graphene_pdos_pi_window,2,False,False,0,15
+Direct LLM with documentation,graphene_pdos_pi_window,3,False,False,0,14
+Direct LLM with documentation,hfo2_monoclinic_scf,1,False,False,0,0
+Direct LLM with documentation,hfo2_monoclinic_scf,2,False,False,0,0
+Direct LLM with documentation,hfo2_monoclinic_scf,3,False,False,0,4
+Direct LLM with documentation,inse_layered_scf,1,False,False,0,0
+Direct LLM with documentation,inse_layered_scf,2,False,False,0,0
+Direct LLM with documentation,inse_layered_scf,3,False,False,0,0
+Direct LLM with documentation,mgb2_scf_dos,1,False,False,0,10
+Direct LLM with documentation,mgb2_scf_dos,2,False,False,0,10
+Direct LLM with documentation,mgb2_scf_dos,3,False,False,0,10
+Direct LLM with documentation,nacl_rocksalt_scf,1,False,False,0,0
+Direct LLM with documentation,nacl_rocksalt_scf,2,False,False,0,0
+Direct LLM with documentation,nacl_rocksalt_scf,3,False,False,0,0
+Direct LLM with documentation,nbse2_layered_scf_dos,1,False,False,0,14
+Direct LLM with documentation,nbse2_layered_scf_dos,2,False,False,0,11
+Direct LLM with documentation,nbse2_layered_scf_dos,3,False,False,0,14
+Direct LLM with documentation,nio_magnetic_oxide_scf,1,False,False,0,1
+Direct LLM with documentation,nio_magnetic_oxide_scf,2,False,False,0,1
+Direct LLM with documentation,nio_magnetic_oxide_scf,3,False,False,0,1
+Direct LLM with documentation,si_finite_displacement_phonon,1,False,False,0,10
+Direct LLM with documentation,si_finite_displacement_phonon,2,False,False,0,2
+Direct LLM with documentation,si_finite_displacement_phonon,3,False,False,0,4
+Direct LLM with documentation,si_lcao_scf_primitive,1,False,False,0,0
+Direct LLM with documentation,si_lcao_scf_primitive,2,False,False,0,0
+Direct LLM with documentation,si_lcao_scf_primitive,3,False,False,0,0
+Direct LLM with documentation,si_scf_dos_fixed_cell,1,False,False,0,8
+Direct LLM with documentation,si_scf_dos_fixed_cell,2,False,False,0,8
+Direct LLM with documentation,si_scf_dos_fixed_cell,3,False,False,0,8
+Direct LLM with documentation,sige_ordered8_relax,1,False,False,0,0
+Direct LLM with documentation,sige_ordered8_relax,2,False,False,0,1
+Direct LLM with documentation,sige_ordered8_relax,3,False,False,0,1
+Direct LLM with documentation,sio2_alpha_quartz_scf,1,False,False,0,0
+Direct LLM with documentation,sio2_alpha_quartz_scf,2,False,False,0,0
+Direct LLM with documentation,sio2_alpha_quartz_scf,3,False,False,0,0
+Direct LLM with documentation,ta_bcc_reference_cell,1,False,False,0,0
+Direct LLM with documentation,ta_bcc_reference_cell,2,False,False,0,0
+Direct LLM with documentation,ta_bcc_reference_cell,3,False,False,0,0
+Direct LLM without documentation,al_dfpt_gamma_phonon,1,False,False,0,0
+Direct LLM without documentation,al_dfpt_gamma_phonon,2,False,False,0,0
+Direct LLM without documentation,al_dfpt_gamma_phonon,3,False,False,0,0
+Direct LLM without documentation,al_kmesh_scan,1,False,False,0,0
+Direct LLM without documentation,al_kmesh_scan,2,False,False,0,0
+Direct LLM without documentation,al_kmesh_scan,3,False,False,0,9
+Direct LLM without documentation,aln_wurtzite_scf_band,1,False,False,0,0
+Direct LLM without documentation,aln_wurtzite_scf_band,2,False,False,0,0
+Direct LLM without documentation,aln_wurtzite_scf_band,3,False,False,0,0
+Direct LLM without documentation,carbon_scf_plus_potential,1,False,False,0,0
+Direct LLM without documentation,carbon_scf_plus_potential,2,False,False,0,0
+Direct LLM without documentation,carbon_scf_plus_potential,3,False,False,0,0
+Direct LLM without documentation,catio3_perovskite_scf,1,False,False,0,0
+Direct LLM without documentation,catio3_perovskite_scf,2,False,False,0,0
+Direct LLM without documentation,catio3_perovskite_scf,3,False,False,0,0
+Direct LLM without documentation,diamond_eos_three_point_compact,1,False,False,0,0
+Direct LLM without documentation,diamond_eos_three_point_compact,2,False,False,0,0
+Direct LLM without documentation,diamond_eos_three_point_compact,3,False,False,0,0
+Direct LLM without documentation,diamond_scf_reference_cell,1,False,False,0,0
+Direct LLM without documentation,diamond_scf_reference_cell,2,False,False,0,0
+Direct LLM without documentation,diamond_scf_reference_cell,3,False,False,0,0
+Direct LLM without documentation,fe_spin_dos,1,False,False,0,0
+Direct LLM without documentation,fe_spin_dos,2,False,False,0,0
+Direct LLM without documentation,fe_spin_dos,3,False,False,0,0
+Direct LLM without documentation,gaas_scf_band_structure,1,False,False,0,0
+Direct LLM without documentation,gaas_scf_band_structure,2,False,False,0,0
+Direct LLM without documentation,gaas_scf_band_structure,3,False,False,0,0
+Direct LLM without documentation,ge_scf_primitive_cell,1,False,False,0,0
+Direct LLM without documentation,ge_scf_primitive_cell,2,False,False,0,0
+Direct LLM without documentation,ge_scf_primitive_cell,3,False,False,0,0
+Direct LLM without documentation,graphene_pdos_pi_window,1,False,False,0,0
+Direct LLM without documentation,graphene_pdos_pi_window,2,False,False,0,0
+Direct LLM without documentation,graphene_pdos_pi_window,3,False,False,0,0
+Direct LLM without documentation,hfo2_monoclinic_scf,1,False,False,0,0
+Direct LLM without documentation,hfo2_monoclinic_scf,2,False,False,0,0
+Direct LLM without documentation,hfo2_monoclinic_scf,3,False,False,0,0
+Direct LLM without documentation,inse_layered_scf,1,False,False,0,0
+Direct LLM without documentation,inse_layered_scf,2,False,False,0,0
+Direct LLM without documentation,inse_layered_scf,3,False,False,0,0
+Direct LLM without documentation,mgb2_scf_dos,1,False,False,0,0
+Direct LLM without documentation,mgb2_scf_dos,2,False,False,0,0
+Direct LLM without documentation,mgb2_scf_dos,3,False,False,0,0
+Direct LLM without documentation,nacl_rocksalt_scf,1,False,False,0,0
+Direct LLM without documentation,nacl_rocksalt_scf,2,False,False,0,0
+Direct LLM without documentation,nacl_rocksalt_scf,3,False,False,0,0
+Direct LLM without documentation,nbse2_layered_scf_dos,1,False,False,0,0
+Direct LLM without documentation,nbse2_layered_scf_dos,2,False,False,0,0
+Direct LLM without documentation,nbse2_layered_scf_dos,3,False,False,0,0
+Direct LLM without documentation,nio_magnetic_oxide_scf,1,False,False,0,0
+Direct LLM without documentation,nio_magnetic_oxide_scf,2,False,False,0,0
+Direct LLM without documentation,nio_magnetic_oxide_scf,3,False,False,0,0
+Direct LLM without documentation,si_finite_displacement_phonon,1,False,False,0,0
+Direct LLM without documentation,si_finite_displacement_phonon,2,False,False,0,0
+Direct LLM without documentation,si_finite_displacement_phonon,3,False,False,0,0
+Direct LLM without documentation,si_lcao_scf_primitive,1,False,False,0,0
+Direct LLM without documentation,si_lcao_scf_primitive,2,False,False,0,0
+Direct LLM without documentation,si_lcao_scf_primitive,3,False,False,0,0
+Direct LLM without documentation,si_scf_dos_fixed_cell,1,False,False,0,0
+Direct LLM without documentation,si_scf_dos_fixed_cell,2,False,False,0,0
+Direct LLM without documentation,si_scf_dos_fixed_cell,3,False,False,0,0
+Direct LLM without documentation,sige_ordered8_relax,1,False,False,0,0
+Direct LLM without documentation,sige_ordered8_relax,2,False,False,0,0
+Direct LLM without documentation,sige_ordered8_relax,3,False,False,0,0
+Direct LLM without documentation,sio2_alpha_quartz_scf,1,False,False,0,0
+Direct LLM without documentation,sio2_alpha_quartz_scf,2,False,False,0,0
+Direct LLM without documentation,sio2_alpha_quartz_scf,3,False,False,0,0
+Direct LLM without documentation,ta_bcc_reference_cell,1,False,False,0,0
+Direct LLM without documentation,ta_bcc_reference_cell,2,False,False,0,0
+Direct LLM without documentation,ta_bcc_reference_cell,3,False,False,0,0
+Remove workflow contract,al_dfpt_gamma_phonon,1,False,True,0,0
+Remove workflow contract,al_dfpt_gamma_phonon,2,False,True,0,0
+Remove workflow contract,al_dfpt_gamma_phonon,3,False,True,0,0
+Remove workflow contract,al_kmesh_scan,1,True,True,0,0
+Remove workflow contract,al_kmesh_scan,2,True,True,0,0
+Remove workflow contract,al_kmesh_scan,3,True,True,0,0
+Remove workflow contract,aln_wurtzite_scf_band,1,False,True,0,0
+Remove workflow contract,aln_wurtzite_scf_band,2,False,True,0,0
+Remove workflow contract,aln_wurtzite_scf_band,3,False,True,1,0
+Remove workflow contract,carbon_scf_plus_potential,1,False,True,0,0
+Remove workflow contract,carbon_scf_plus_potential,2,False,True,0,0
+Remove workflow contract,carbon_scf_plus_potential,3,False,True,0,0
+Remove workflow contract,catio3_perovskite_scf,1,True,True,0,0
+Remove workflow contract,catio3_perovskite_scf,2,True,True,0,0
+Remove workflow contract,catio3_perovskite_scf,3,True,True,0,0
+Remove workflow contract,diamond_eos_three_point_compact,1,True,True,0,0
+Remove workflow contract,diamond_eos_three_point_compact,2,True,True,0,0
+Remove workflow contract,diamond_eos_three_point_compact,3,True,True,0,0
+Remove workflow contract,diamond_scf_reference_cell,1,True,True,0,0
+Remove workflow contract,diamond_scf_reference_cell,2,True,True,0,0
+Remove workflow contract,diamond_scf_reference_cell,3,True,True,0,0
+Remove workflow contract,fe_spin_dos,1,False,True,0,0
+Remove workflow contract,fe_spin_dos,2,False,True,0,0
+Remove workflow contract,fe_spin_dos,3,False,True,0,0
+Remove workflow contract,gaas_scf_band_structure,1,False,True,2,0
+Remove workflow contract,gaas_scf_band_structure,2,False,True,0,0
+Remove workflow contract,gaas_scf_band_structure,3,False,True,2,0
+Remove workflow contract,ge_scf_primitive_cell,1,True,True,0,0
+Remove workflow contract,ge_scf_primitive_cell,2,True,True,0,0
+Remove workflow contract,ge_scf_primitive_cell,3,True,True,0,0
+Remove workflow contract,graphene_pdos_pi_window,1,False,True,0,0
+Remove workflow contract,graphene_pdos_pi_window,2,False,True,0,0
+Remove workflow contract,graphene_pdos_pi_window,3,False,True,0,0
+Remove workflow contract,hfo2_monoclinic_scf,1,True,True,0,0
+Remove workflow contract,hfo2_monoclinic_scf,2,False,True,0,0
+Remove workflow contract,hfo2_monoclinic_scf,3,True,True,0,0
+Remove workflow contract,inse_layered_scf,1,True,True,0,0
+Remove workflow contract,inse_layered_scf,2,True,True,2,0
+Remove workflow contract,inse_layered_scf,3,True,True,0,0
+Remove workflow contract,mgb2_scf_dos,1,False,True,0,0
+Remove workflow contract,mgb2_scf_dos,2,False,True,0,0
+Remove workflow contract,mgb2_scf_dos,3,False,True,0,0
+Remove workflow contract,nacl_rocksalt_scf,1,True,True,0,0
+Remove workflow contract,nacl_rocksalt_scf,2,True,True,2,0
+Remove workflow contract,nacl_rocksalt_scf,3,True,True,0,0
+Remove workflow contract,nbse2_layered_scf_dos,1,False,True,1,0
+Remove workflow contract,nbse2_layered_scf_dos,2,False,True,0,0
+Remove workflow contract,nbse2_layered_scf_dos,3,False,True,0,0
+Remove workflow contract,nio_magnetic_oxide_scf,1,True,True,0,0
+Remove workflow contract,nio_magnetic_oxide_scf,2,True,True,0,0
+Remove workflow contract,nio_magnetic_oxide_scf,3,True,True,1,0
+Remove workflow contract,si_finite_displacement_phonon,1,False,False,0,0
+Remove workflow contract,si_finite_displacement_phonon,2,False,False,0,0
+Remove workflow contract,si_finite_displacement_phonon,3,False,False,0,0
+Remove workflow contract,si_lcao_scf_primitive,1,True,True,0,0
+Remove workflow contract,si_lcao_scf_primitive,2,True,True,0,0
+Remove workflow contract,si_lcao_scf_primitive,3,True,True,0,0
+Remove workflow contract,si_scf_dos_fixed_cell,1,False,True,0,0
+Remove workflow contract,si_scf_dos_fixed_cell,2,False,True,1,0
+Remove workflow contract,si_scf_dos_fixed_cell,3,False,True,0,0
+Remove workflow contract,sige_ordered8_relax,1,True,True,1,0
+Remove workflow contract,sige_ordered8_relax,2,False,True,0,0
+Remove workflow contract,sige_ordered8_relax,3,False,True,0,0
+Remove workflow contract,sio2_alpha_quartz_scf,1,True,True,0,0
+Remove workflow contract,sio2_alpha_quartz_scf,2,True,True,0,0
+Remove workflow contract,sio2_alpha_quartz_scf,3,True,True,0,0
+Remove workflow contract,ta_bcc_reference_cell,1,True,True,0,0
+Remove workflow contract,ta_bcc_reference_cell,2,True,True,0,0
+Remove workflow contract,ta_bcc_reference_cell,3,True,True,0,0
+Remove documentation,al_dfpt_gamma_phonon,1,False,True,0,0
+Remove documentation,al_dfpt_gamma_phonon,2,False,True,0,0
+Remove documentation,al_dfpt_gamma_phonon,3,False,True,1,0
+Remove documentation,al_kmesh_scan,1,False,False,0,0
+Remove documentation,al_kmesh_scan,2,False,False,0,0
+Remove documentation,al_kmesh_scan,3,False,False,0,0
+Remove documentation,aln_wurtzite_scf_band,1,False,True,0,0
+Remove documentation,aln_wurtzite_scf_band,2,False,True,0,0
+Remove documentation,aln_wurtzite_scf_band,3,False,True,0,0
+Remove documentation,carbon_scf_plus_potential,1,False,True,0,0
+Remove documentation,carbon_scf_plus_potential,2,False,True,0,0
+Remove documentation,carbon_scf_plus_potential,3,False,True,0,0
+Remove documentation,catio3_perovskite_scf,1,True,True,0,0
+Remove documentation,catio3_perovskite_scf,2,True,True,0,0
+Remove documentation,catio3_perovskite_scf,3,True,True,0,0
+Remove documentation,diamond_eos_three_point_compact,1,False,False,0,0
+Remove documentation,diamond_eos_three_point_compact,2,False,False,0,0
+Remove documentation,diamond_eos_three_point_compact,3,False,False,0,0
+Remove documentation,diamond_scf_reference_cell,1,True,True,0,0
+Remove documentation,diamond_scf_reference_cell,2,True,True,0,0
+Remove documentation,diamond_scf_reference_cell,3,True,True,0,0
+Remove documentation,fe_spin_dos,1,False,True,0,0
+Remove documentation,fe_spin_dos,2,False,True,0,0
+Remove documentation,fe_spin_dos,3,False,True,0,0
+Remove documentation,gaas_scf_band_structure,1,False,True,0,0
+Remove documentation,gaas_scf_band_structure,2,False,True,0,0
+Remove documentation,gaas_scf_band_structure,3,False,True,0,0
+Remove documentation,ge_scf_primitive_cell,1,True,True,0,0
+Remove documentation,ge_scf_primitive_cell,2,True,True,0,0
+Remove documentation,ge_scf_primitive_cell,3,True,True,0,0
+Remove documentation,graphene_pdos_pi_window,1,False,True,0,0
+Remove documentation,graphene_pdos_pi_window,2,False,True,0,0
+Remove documentation,graphene_pdos_pi_window,3,False,True,0,0
+Remove documentation,hfo2_monoclinic_scf,1,False,True,0,0
+Remove documentation,hfo2_monoclinic_scf,2,True,True,0,0
+Remove documentation,hfo2_monoclinic_scf,3,True,True,0,0
+Remove documentation,inse_layered_scf,1,True,True,0,0
+Remove documentation,inse_layered_scf,2,False,True,0,0
+Remove documentation,inse_layered_scf,3,False,True,0,0
+Remove documentation,mgb2_scf_dos,1,False,True,0,0
+Remove documentation,mgb2_scf_dos,2,False,False,0,0
+Remove documentation,mgb2_scf_dos,3,False,True,0,0
+Remove documentation,nacl_rocksalt_scf,1,False,True,0,0
+Remove documentation,nacl_rocksalt_scf,2,True,True,0,0
+Remove documentation,nacl_rocksalt_scf,3,False,True,0,0
+Remove documentation,nbse2_layered_scf_dos,1,False,True,0,0
+Remove documentation,nbse2_layered_scf_dos,2,False,True,0,0
+Remove documentation,nbse2_layered_scf_dos,3,False,True,0,0
+Remove documentation,nio_magnetic_oxide_scf,1,True,True,0,0
+Remove documentation,nio_magnetic_oxide_scf,2,True,True,0,0
+Remove documentation,nio_magnetic_oxide_scf,3,True,True,0,0
+Remove documentation,si_finite_displacement_phonon,1,True,True,0,0
+Remove documentation,si_finite_displacement_phonon,2,True,True,0,0
+Remove documentation,si_finite_displacement_phonon,3,True,True,0,0
+Remove documentation,si_lcao_scf_primitive,1,True,True,0,0
+Remove documentation,si_lcao_scf_primitive,2,True,True,0,0
+Remove documentation,si_lcao_scf_primitive,3,True,True,0,0
+Remove documentation,si_scf_dos_fixed_cell,1,False,True,0,0
+Remove documentation,si_scf_dos_fixed_cell,2,False,True,0,0
+Remove documentation,si_scf_dos_fixed_cell,3,False,True,0,0
+Remove documentation,sige_ordered8_relax,1,False,True,0,0
+Remove documentation,sige_ordered8_relax,2,False,True,0,0
+Remove documentation,sige_ordered8_relax,3,False,True,0,0
+Remove documentation,sio2_alpha_quartz_scf,1,False,True,0,0
+Remove documentation,sio2_alpha_quartz_scf,2,False,True,0,0
+Remove documentation,sio2_alpha_quartz_scf,3,True,True,0,0
+Remove documentation,ta_bcc_reference_cell,1,True,True,0,0
+Remove documentation,ta_bcc_reference_cell,2,False,True,0,0
+Remove documentation,ta_bcc_reference_cell,3,True,True,0,0
+Remove validation recovery,al_dfpt_gamma_phonon,1,False,True,3,0
+Remove validation recovery,al_dfpt_gamma_phonon,2,False,True,0,0
+Remove validation recovery,al_dfpt_gamma_phonon,3,False,True,0,0
+Remove validation recovery,al_kmesh_scan,1,False,False,0,0
+Remove validation recovery,al_kmesh_scan,2,False,False,0,0
+Remove validation recovery,al_kmesh_scan,3,False,False,0,0
+Remove validation recovery,aln_wurtzite_scf_band,1,False,True,2,0
+Remove validation recovery,aln_wurtzite_scf_band,2,False,True,2,0
+Remove validation recovery,aln_wurtzite_scf_band,3,False,True,2,0
+Remove validation recovery,carbon_scf_plus_potential,1,False,True,0,0
+Remove validation recovery,carbon_scf_plus_potential,2,False,True,0,0
+Remove validation recovery,carbon_scf_plus_potential,3,False,True,0,0
+Remove validation recovery,catio3_perovskite_scf,1,True,True,0,0
+Remove validation recovery,catio3_perovskite_scf,2,True,True,0,0
+Remove validation recovery,catio3_perovskite_scf,3,True,True,0,0
+Remove validation recovery,diamond_eos_three_point_compact,1,False,False,0,0
+Remove validation recovery,diamond_eos_three_point_compact,2,False,False,0,0
+Remove validation recovery,diamond_eos_three_point_compact,3,False,False,0,0
+Remove validation recovery,diamond_scf_reference_cell,1,True,True,0,0
+Remove validation recovery,diamond_scf_reference_cell,2,True,True,0,0
+Remove validation recovery,diamond_scf_reference_cell,3,True,True,0,0
+Remove validation recovery,fe_spin_dos,1,False,True,0,0
+Remove validation recovery,fe_spin_dos,2,False,True,0,0
+Remove validation recovery,fe_spin_dos,3,False,True,0,0
+Remove validation recovery,gaas_scf_band_structure,1,False,True,2,0
+Remove validation recovery,gaas_scf_band_structure,2,False,True,2,0
+Remove validation recovery,gaas_scf_band_structure,3,False,True,0,0
+Remove validation recovery,ge_scf_primitive_cell,1,True,True,0,0
+Remove validation recovery,ge_scf_primitive_cell,2,True,True,0,0
+Remove validation recovery,ge_scf_primitive_cell,3,True,True,0,0
+Remove validation recovery,graphene_pdos_pi_window,1,False,True,0,0
+Remove validation recovery,graphene_pdos_pi_window,2,False,True,0,0
+Remove validation recovery,graphene_pdos_pi_window,3,False,True,0,0
+Remove validation recovery,hfo2_monoclinic_scf,1,False,True,0,0
+Remove validation recovery,hfo2_monoclinic_scf,2,True,True,1,0
+Remove validation recovery,hfo2_monoclinic_scf,3,False,True,0,0
+Remove validation recovery,inse_layered_scf,1,True,True,0,0
+Remove validation recovery,inse_layered_scf,2,False,True,0,0
+Remove validation recovery,inse_layered_scf,3,True,True,1,0
+Remove validation recovery,mgb2_scf_dos,1,False,True,0,0
+Remove validation recovery,mgb2_scf_dos,2,False,True,0,0
+Remove validation recovery,mgb2_scf_dos,3,False,True,0,0
+Remove validation recovery,nacl_rocksalt_scf,1,True,True,0,0
+Remove validation recovery,nacl_rocksalt_scf,2,True,True,0,0
+Remove validation recovery,nacl_rocksalt_scf,3,True,True,10,0
+Remove validation recovery,nbse2_layered_scf_dos,1,False,True,1,0
+Remove validation recovery,nbse2_layered_scf_dos,2,False,True,0,0
+Remove validation recovery,nbse2_layered_scf_dos,3,False,True,0,0
+Remove validation recovery,nio_magnetic_oxide_scf,1,True,True,0,0
+Remove validation recovery,nio_magnetic_oxide_scf,2,True,True,0,0
+Remove validation recovery,nio_magnetic_oxide_scf,3,True,True,0,0
+Remove validation recovery,si_finite_displacement_phonon,1,False,False,0,0
+Remove validation recovery,si_finite_displacement_phonon,2,True,True,0,0
+Remove validation recovery,si_finite_displacement_phonon,3,True,True,0,0
+Remove validation recovery,si_lcao_scf_primitive,1,True,True,0,0
+Remove validation recovery,si_lcao_scf_primitive,2,True,True,0,0
+Remove validation recovery,si_lcao_scf_primitive,3,True,True,0,0
+Remove validation recovery,si_scf_dos_fixed_cell,1,False,True,0,0
+Remove validation recovery,si_scf_dos_fixed_cell,2,False,True,0,0
+Remove validation recovery,si_scf_dos_fixed_cell,3,False,True,0,0
+Remove validation recovery,sige_ordered8_relax,1,False,True,0,0
+Remove validation recovery,sige_ordered8_relax,2,True,True,0,0
+Remove validation recovery,sige_ordered8_relax,3,False,True,0,0
+Remove validation recovery,sio2_alpha_quartz_scf,1,True,True,0,0
+Remove validation recovery,sio2_alpha_quartz_scf,2,True,True,0,0
+Remove validation recovery,sio2_alpha_quartz_scf,3,True,True,1,0
+Remove validation recovery,ta_bcc_reference_cell,1,True,True,0,0
+Remove validation recovery,ta_bcc_reference_cell,2,True,True,0,0
+Remove validation recovery,ta_bcc_reference_cell,3,True,True,0,0
+Remove validation gate,al_dfpt_gamma_phonon,1,True,True,0,0
+Remove validation gate,al_dfpt_gamma_phonon,2,False,False,0,0
+Remove validation gate,al_dfpt_gamma_phonon,3,False,False,0,0
+Remove validation gate,al_kmesh_scan,1,False,False,0,0
+Remove validation gate,al_kmesh_scan,2,False,False,0,0
+Remove validation gate,al_kmesh_scan,3,True,True,0,0
+Remove validation gate,aln_wurtzite_scf_band,1,True,True,0,0
+Remove validation gate,aln_wurtzite_scf_band,2,True,True,0,0
+Remove validation gate,aln_wurtzite_scf_band,3,True,True,0,0
+Remove validation gate,carbon_scf_plus_potential,1,True,True,0,0
+Remove validation gate,carbon_scf_plus_potential,2,True,True,0,0
+Remove validation gate,carbon_scf_plus_potential,3,True,True,0,0
+Remove validation gate,catio3_perovskite_scf,1,True,True,0,0
+Remove validation gate,catio3_perovskite_scf,2,True,True,0,0
+Remove validation gate,catio3_perovskite_scf,3,False,False,0,0
+Remove validation gate,diamond_eos_three_point_compact,1,False,False,0,0
+Remove validation gate,diamond_eos_three_point_compact,2,False,False,0,0
+Remove validation gate,diamond_eos_three_point_compact,3,True,True,0,0
+Remove validation gate,diamond_scf_reference_cell,1,True,True,0,0
+Remove validation gate,diamond_scf_reference_cell,2,True,True,0,0
+Remove validation gate,diamond_scf_reference_cell,3,True,True,0,0
+Remove validation gate,fe_spin_dos,1,True,True,0,0
+Remove validation gate,fe_spin_dos,2,True,True,0,0
+Remove validation gate,fe_spin_dos,3,True,True,0,0
+Remove validation gate,gaas_scf_band_structure,1,False,False,0,4
+Remove validation gate,gaas_scf_band_structure,2,True,True,0,0
+Remove validation gate,gaas_scf_band_structure,3,True,True,0,0
+Remove validation gate,ge_scf_primitive_cell,1,True,True,0,0
+Remove validation gate,ge_scf_primitive_cell,2,True,True,0,0
+Remove validation gate,ge_scf_primitive_cell,3,True,True,0,0
+Remove validation gate,graphene_pdos_pi_window,1,True,True,0,0
+Remove validation gate,graphene_pdos_pi_window,2,True,True,0,0
+Remove validation gate,graphene_pdos_pi_window,3,True,True,0,0
+Remove validation gate,hfo2_monoclinic_scf,1,True,True,0,0
+Remove validation gate,hfo2_monoclinic_scf,2,True,True,0,0
+Remove validation gate,hfo2_monoclinic_scf,3,True,True,0,0
+Remove validation gate,inse_layered_scf,1,True,True,0,0
+Remove validation gate,inse_layered_scf,2,True,True,0,0
+Remove validation gate,inse_layered_scf,3,True,True,0,0
+Remove validation gate,mgb2_scf_dos,1,True,True,0,0
+Remove validation gate,mgb2_scf_dos,2,True,True,0,0
+Remove validation gate,mgb2_scf_dos,3,True,True,0,0
+Remove validation gate,nacl_rocksalt_scf,1,True,True,0,0
+Remove validation gate,nacl_rocksalt_scf,2,True,True,0,0
+Remove validation gate,nacl_rocksalt_scf,3,True,True,0,0
+Remove validation gate,nbse2_layered_scf_dos,1,False,False,0,0
+Remove validation gate,nbse2_layered_scf_dos,2,True,True,0,0
+Remove validation gate,nbse2_layered_scf_dos,3,True,True,0,0
+Remove validation gate,nio_magnetic_oxide_scf,1,True,True,0,0
+Remove validation gate,nio_magnetic_oxide_scf,2,True,True,0,0
+Remove validation gate,nio_magnetic_oxide_scf,3,True,True,0,0
+Remove validation gate,si_finite_displacement_phonon,1,False,False,0,0
+Remove validation gate,si_finite_displacement_phonon,2,False,False,0,0
+Remove validation gate,si_finite_displacement_phonon,3,False,False,0,1
+Remove validation gate,si_lcao_scf_primitive,1,True,True,0,0
+Remove validation gate,si_lcao_scf_primitive,2,True,True,0,0
+Remove validation gate,si_lcao_scf_primitive,3,True,True,0,0
+Remove validation gate,si_scf_dos_fixed_cell,1,True,True,0,0
+Remove validation gate,si_scf_dos_fixed_cell,2,True,True,0,0
+Remove validation gate,si_scf_dos_fixed_cell,3,True,True,0,0
+Remove validation gate,sige_ordered8_relax,1,False,False,0,0
+Remove validation gate,sige_ordered8_relax,2,False,False,0,0
+Remove validation gate,sige_ordered8_relax,3,False,False,0,0
+Remove validation gate,sio2_alpha_quartz_scf,1,False,False,0,0
+Remove validation gate,sio2_alpha_quartz_scf,2,True,True,0,0
+Remove validation gate,sio2_alpha_quartz_scf,3,False,False,0,0
+Remove validation gate,ta_bcc_reference_cell,1,True,True,0,0
+Remove validation gate,ta_bcc_reference_cell,2,True,True,0,0
+Remove validation gate,ta_bcc_reference_cell,3,True,True,0,0
+Full LatticeMind,al_dfpt_gamma_phonon,1,False,True,0,0
+Full LatticeMind,al_dfpt_gamma_phonon,2,False,True,0,0
+Full LatticeMind,al_dfpt_gamma_phonon,3,False,True,0,0
+Full LatticeMind,al_kmesh_scan,1,False,False,0,0
+Full LatticeMind,al_kmesh_scan,2,False,False,0,0
+Full LatticeMind,al_kmesh_scan,3,False,False,10,0
+Full LatticeMind,aln_wurtzite_scf_band,1,False,True,0,0
+Full LatticeMind,aln_wurtzite_scf_band,2,False,True,0,0
+Full LatticeMind,aln_wurtzite_scf_band,3,False,True,0,0
+Full LatticeMind,carbon_scf_plus_potential,1,False,True,0,0
+Full LatticeMind,carbon_scf_plus_potential,2,False,True,0,0
+Full LatticeMind,carbon_scf_plus_potential,3,False,True,0,0
+Full LatticeMind,catio3_perovskite_scf,1,True,True,2,0
+Full LatticeMind,catio3_perovskite_scf,2,True,True,2,0
+Full LatticeMind,catio3_perovskite_scf,3,True,True,0,0
+Full LatticeMind,diamond_eos_three_point_compact,1,False,False,0,0
+Full LatticeMind,diamond_eos_three_point_compact,2,False,False,0,0
+Full LatticeMind,diamond_eos_three_point_compact,3,False,False,1,0
+Full LatticeMind,diamond_scf_reference_cell,1,True,True,0,0
+Full LatticeMind,diamond_scf_reference_cell,2,True,True,0,0
+Full LatticeMind,diamond_scf_reference_cell,3,True,True,0,0
+Full LatticeMind,fe_spin_dos,1,False,True,0,0
+Full LatticeMind,fe_spin_dos,2,False,True,0,0
+Full LatticeMind,fe_spin_dos,3,False,True,0,0
+Full LatticeMind,gaas_scf_band_structure,1,False,True,0,0
+Full LatticeMind,gaas_scf_band_structure,2,False,True,2,0
+Full LatticeMind,gaas_scf_band_structure,3,False,True,0,0
+Full LatticeMind,ge_scf_primitive_cell,1,True,True,0,0
+Full LatticeMind,ge_scf_primitive_cell,2,True,True,0,0
+Full LatticeMind,ge_scf_primitive_cell,3,True,True,0,0
+Full LatticeMind,graphene_pdos_pi_window,1,False,True,0,0
+Full LatticeMind,graphene_pdos_pi_window,2,False,True,0,0
+Full LatticeMind,graphene_pdos_pi_window,3,False,True,0,0
+Full LatticeMind,hfo2_monoclinic_scf,1,True,True,0,0
+Full LatticeMind,hfo2_monoclinic_scf,2,True,True,0,0
+Full LatticeMind,hfo2_monoclinic_scf,3,True,True,2,0
+Full LatticeMind,inse_layered_scf,1,False,True,0,0
+Full LatticeMind,inse_layered_scf,2,True,True,0,0
+Full LatticeMind,inse_layered_scf,3,False,True,0,0
+Full LatticeMind,mgb2_scf_dos,1,False,True,0,0
+Full LatticeMind,mgb2_scf_dos,2,False,True,0,0
+Full LatticeMind,mgb2_scf_dos,3,False,True,1,0
+Full LatticeMind,nacl_rocksalt_scf,1,True,True,0,0
+Full LatticeMind,nacl_rocksalt_scf,2,True,True,0,0
+Full LatticeMind,nacl_rocksalt_scf,3,True,True,2,0
+Full LatticeMind,nbse2_layered_scf_dos,1,False,True,2,0
+Full LatticeMind,nbse2_layered_scf_dos,2,False,True,1,0
+Full LatticeMind,nbse2_layered_scf_dos,3,False,True,0,0
+Full LatticeMind,nio_magnetic_oxide_scf,1,False,True,0,0
+Full LatticeMind,nio_magnetic_oxide_scf,2,False,True,0,0
+Full LatticeMind,nio_magnetic_oxide_scf,3,False,True,0,0
+Full LatticeMind,si_finite_displacement_phonon,1,False,False,0,0
+Full LatticeMind,si_finite_displacement_phonon,2,False,False,0,0
+Full LatticeMind,si_finite_displacement_phonon,3,True,True,0,0
+Full LatticeMind,si_lcao_scf_primitive,1,True,True,0,0
+Full LatticeMind,si_lcao_scf_primitive,2,True,True,0,0
+Full LatticeMind,si_lcao_scf_primitive,3,True,True,0,0
+Full LatticeMind,si_scf_dos_fixed_cell,1,False,True,0,0
+Full LatticeMind,si_scf_dos_fixed_cell,2,False,True,0,0
+Full LatticeMind,si_scf_dos_fixed_cell,3,False,True,0,0
+Full LatticeMind,sige_ordered8_relax,1,True,True,0,0
+Full LatticeMind,sige_ordered8_relax,2,True,True,0,0
+Full LatticeMind,sige_ordered8_relax,3,True,True,0,0
+Full LatticeMind,sio2_alpha_quartz_scf,1,True,True,0,0
+Full LatticeMind,sio2_alpha_quartz_scf,2,True,True,0,0
+Full LatticeMind,sio2_alpha_quartz_scf,3,True,True,0,0
+Full LatticeMind,ta_bcc_reference_cell,1,True,True,0,0
+Full LatticeMind,ta_bcc_reference_cell,2,True,True,0,0
+Full LatticeMind,ta_bcc_reference_cell,3,True,True,0,0
+Trial-and-repair baseline,al_dfpt_gamma_phonon,1,True,True,0,0
+Trial-and-repair baseline,al_dfpt_gamma_phonon,2,True,True,0,0
+Trial-and-repair baseline,al_dfpt_gamma_phonon,3,False,False,0,0
+Trial-and-repair baseline,al_kmesh_scan,1,True,True,0,0
+Trial-and-repair baseline,al_kmesh_scan,2,True,True,0,0
+Trial-and-repair baseline,al_kmesh_scan,3,True,True,0,0
+Trial-and-repair baseline,aln_wurtzite_scf_band,1,True,True,0,0
+Trial-and-repair baseline,aln_wurtzite_scf_band,2,False,False,0,4
+Trial-and-repair baseline,aln_wurtzite_scf_band,3,False,False,0,0
+Trial-and-repair baseline,carbon_scf_plus_potential,1,True,True,0,0
+Trial-and-repair baseline,carbon_scf_plus_potential,2,True,True,0,0
+Trial-and-repair baseline,carbon_scf_plus_potential,3,True,True,0,0
+Trial-and-repair baseline,catio3_perovskite_scf,1,True,True,0,0
+Trial-and-repair baseline,catio3_perovskite_scf,2,True,True,0,0
+Trial-and-repair baseline,catio3_perovskite_scf,3,False,False,0,0
+Trial-and-repair baseline,diamond_eos_three_point_compact,1,True,True,0,0
+Trial-and-repair baseline,diamond_eos_three_point_compact,2,True,True,0,0
+Trial-and-repair baseline,diamond_eos_three_point_compact,3,True,True,0,0
+Trial-and-repair baseline,fe_spin_dos,1,True,True,0,0
+Trial-and-repair baseline,fe_spin_dos,2,True,True,0,0
+Trial-and-repair baseline,fe_spin_dos,3,True,True,0,0
+Trial-and-repair baseline,gaas_scf_band_structure,1,True,True,0,0
+Trial-and-repair baseline,gaas_scf_band_structure,2,True,True,0,0
+Trial-and-repair baseline,gaas_scf_band_structure,3,True,True,0,0
+Trial-and-repair baseline,ge_scf_primitive_cell,1,True,True,0,0
+Trial-and-repair baseline,ge_scf_primitive_cell,2,True,True,0,0
+Trial-and-repair baseline,ge_scf_primitive_cell,3,True,True,0,0
+Trial-and-repair baseline,graphene_pdos_pi_window,1,True,True,0,0
+Trial-and-repair baseline,graphene_pdos_pi_window,2,False,False,0,0
+Trial-and-repair baseline,graphene_pdos_pi_window,3,True,True,0,0
+Trial-and-repair baseline,hfo2_monoclinic_scf,1,True,True,0,0
+Trial-and-repair baseline,hfo2_monoclinic_scf,2,False,False,0,0
+Trial-and-repair baseline,hfo2_monoclinic_scf,3,False,False,0,4
+Trial-and-repair baseline,inse_layered_scf,1,True,True,0,0
+Trial-and-repair baseline,inse_layered_scf,2,True,True,0,0
+Trial-and-repair baseline,inse_layered_scf,3,True,True,0,0
+Trial-and-repair baseline,mgb2_scf_dos,1,True,True,0,0
+Trial-and-repair baseline,mgb2_scf_dos,2,True,True,0,0
+Trial-and-repair baseline,mgb2_scf_dos,3,True,True,0,0
+Trial-and-repair baseline,nacl_rocksalt_scf,1,True,True,0,0
+Trial-and-repair baseline,nacl_rocksalt_scf,2,True,True,0,0
+Trial-and-repair baseline,nacl_rocksalt_scf,3,True,True,0,0
+Trial-and-repair baseline,nbse2_layered_scf_dos,1,True,True,0,0
+Trial-and-repair baseline,nbse2_layered_scf_dos,2,True,True,0,0
+Trial-and-repair baseline,nbse2_layered_scf_dos,3,True,True,0,0
+Trial-and-repair baseline,nio_magnetic_oxide_scf,1,True,True,0,0
+Trial-and-repair baseline,nio_magnetic_oxide_scf,2,True,True,0,0
+Trial-and-repair baseline,nio_magnetic_oxide_scf,3,False,False,0,0
+Trial-and-repair baseline,si_finite_displacement_phonon,1,False,False,0,0
+Trial-and-repair baseline,si_finite_displacement_phonon,2,False,False,0,0
+Trial-and-repair baseline,si_finite_displacement_phonon,3,False,False,0,0
+Trial-and-repair baseline,si_scf_dos_fixed_cell,1,True,True,0,0
+Trial-and-repair baseline,si_scf_dos_fixed_cell,2,True,True,0,0
+Trial-and-repair baseline,si_scf_dos_fixed_cell,3,True,True,0,0
+Trial-and-repair baseline,sige_ordered8_relax,1,False,False,0,0
+Trial-and-repair baseline,sige_ordered8_relax,2,False,False,0,0
+Trial-and-repair baseline,sige_ordered8_relax,3,False,False,0,0
+Trial-and-repair baseline,sio2_alpha_quartz_scf,1,True,True,0,0
+Trial-and-repair baseline,sio2_alpha_quartz_scf,2,True,True,0,0
+Trial-and-repair baseline,sio2_alpha_quartz_scf,3,False,False,0,0
+Trial-and-repair baseline,diamond_scf_reference_cell,1,True,True,0,0
+Trial-and-repair baseline,diamond_scf_reference_cell,2,True,True,0,0
+Trial-and-repair baseline,diamond_scf_reference_cell,3,True,True,0,0
+Trial-and-repair baseline,si_lcao_scf_primitive,1,True,True,0,0
+Trial-and-repair baseline,si_lcao_scf_primitive,2,True,True,0,0
+Trial-and-repair baseline,si_lcao_scf_primitive,3,True,True,0,0
+Trial-and-repair baseline,ta_bcc_reference_cell,1,True,True,0,0
+Trial-and-repair baseline,ta_bcc_reference_cell,2,True,True,0,0
+Trial-and-repair baseline,ta_bcc_reference_cell,3,True,True,0,0

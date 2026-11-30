@@ -1,0 +1,12 @@
+LCAO.status = true;
+info.calculationType = 'potential';
+
+% --- output routing ---
+info.savepath = './results/potential';
+info.outfile  = './results/potential/potential.out';
+
+% --- density input from SCF ---
+rho.in = './results/scf';
+
+% --- misc ---
+smi.lwork = 1000000;

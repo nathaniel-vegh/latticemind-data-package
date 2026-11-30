@@ -1,0 +1,6 @@
+info.calculationType = 'band-structure';
+info.savepath = './results/strain_2_band';
+rho.in = './results/strain_2_scf';
+kpoint.type = 'line';
+kpoint.gridn = 80;
+kpoint.sympoints = {'L' 'G' 'X' 'W' 'K'};

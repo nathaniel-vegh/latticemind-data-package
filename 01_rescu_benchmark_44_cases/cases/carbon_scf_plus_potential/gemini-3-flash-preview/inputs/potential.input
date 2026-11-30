@@ -1,0 +1,4 @@
+info.calculationType = 'potential';
+info.savepath = './results/potential/vh.in';
+rho.in = './results/scf';
+units.energy = 'eV';

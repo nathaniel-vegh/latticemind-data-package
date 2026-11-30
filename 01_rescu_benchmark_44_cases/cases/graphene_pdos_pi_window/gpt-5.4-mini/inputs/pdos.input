@@ -1,0 +1,11 @@
+info.calculationType = 'dos';
+info.savepath = './results/graphene_pdos';
+rho.in = './results/graphene_scf';
+LCAO.status = true;
+kpoint.gridn = [45,45,1];
+kpoint.sampling = 'tetrahedron';
+kpoint.shift = [0,0,0];
+dos.projL = [1];
+dos.projSpecies = [1];
+dos.range = [-0.3,0.3];
+dos.resolution = 0.0003674932217565499;

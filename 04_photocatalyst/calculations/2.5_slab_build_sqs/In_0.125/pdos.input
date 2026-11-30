@@ -1,0 +1,30 @@
+LCAO.status = true;
+info.calculationType = 'dos';
+
+% --- output routing ---
+info.savepath = './results/pdos';
+info.outfile  = './results/pdos/pdos.out';
+
+% --- density input from SCF ---
+rho.in = './results/scf';
+
+% --- kpoints / DOS controls ---
+kpoint.gridn    = [1,1,1];
+kpoint.sampling = 'gauss';
+
+% dos.range is relative to EF, default unit: Hartree
+% requested window: [-10.000, 10.000] eV
+units.energy   = 'eV';
+dos.range      = [-10.00000000,10.00000000];
+dos.resolution = 4.0e-02;
+
+% --- PDOS projections (species) ---
+% species indices follow your SCF element() ordering:
+%   element(1)=Ga, element(2)=In, element(3)=N
+dos.projSpecies = [1,2,3];
+dos.projL       = [0,1,2];
+dos.projM       = -2:2;
+
+% --- bands (increase if RESCU complains about missing states in window) ---
+eigensolver.emptyBand = 400;
+eigensolver.bandi = [1, 3200];

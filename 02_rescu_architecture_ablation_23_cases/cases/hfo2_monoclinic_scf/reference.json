@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "case_id": "hfo2_monoclinic_scf",
+  "title": "Monoclinic HfO2 high-k oxide SCF",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "self_consistent_run_completed": {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "extractor": "self_consistent_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "monoclinic_structure_preserved": {
+      "metric": "monoclinic_structure_preserved",
+      "required": true,
+      "extractor": "monoclinic_structure_preserved",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "descriptor": {
+        "species_counts": {
+          "Hf": 1,
+          "O": 2
+        },
+        "min_atom_count": 3,
+        "prototype": "monoclinic HfO2"
+      },
+      "units": "structure_descriptor",
+      "signature": "monoclinic_structure_preserved"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-352",
+      "materials_project_url": "https://materialsproject.org/materials/mp-352",
+      "materials_project_material_id": "mp-352",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        5.0942,
+        5.1506,
+        5.2762
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-352",
+    "url": "https://materialsproject.org/materials/mp-352",
+    "retrieved": "2026-05-05",
+    "label": "monoclinic HfO2",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-352",
+      "formula_pretty": "HfO2",
+      "band_gap": 4.0165,
+      "is_metal": false,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 0.0,
+      "energy_above_hull": 0.0,
+      "is_stable": true,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Monoclinic",
+        "symbol": "P2_1/c",
+        "hall": null,
+        "number": 14,
+        "point_group": "2/m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.5.0"
+      },
+      "lattice": {
+        "a": 5.0941750111755,
+        "b": 5.1506447,
+        "c": 5.27621049270498,
+        "alpha": 90.0,
+        "beta": 99.5588337332641,
+        "gamma": 90.0,
+        "volume": 136.51657937039403
+      },
+      "conventional_lattice": {
+        "a": 5.0941750111755,
+        "b": 5.150644699999999,
+        "c": 5.276210492704979,
+        "alpha": 90.0,
+        "beta": 99.5588337332641,
+        "gamma": 90.0,
+        "volume": 136.51657937039397
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

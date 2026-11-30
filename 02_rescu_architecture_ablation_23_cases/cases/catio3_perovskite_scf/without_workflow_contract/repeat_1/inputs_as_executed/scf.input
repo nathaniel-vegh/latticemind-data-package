@@ -1,0 +1,27 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+units.length = 'Angstrom';
+element(1).species = 'Ca';
+element(1).path = './pseudopotentials/Ca_PBE_TM_DZP.mat';
+element(2).species = 'Ti';
+element(2).path = './pseudopotentials/Ti_PBE_TM_DZP.mat';
+element(3).species = 'O';
+element(3).path = './pseudopotentials/O_PBE_TM_DZP.mat';
+atom.fracxyz = [...
+    0.0 0.0 0.0;
+    0.5 0.5 0.5;
+    0.5 0.5 0.0;
+    0.5 0.0 0.5;
+    0.0 0.5 0.5;
+];
+atom.element = [1 2 3 3 3];
+domain.latvec = [...
+    3.82 0.0 0.0;
+    0.0 3.82 0.0;
+    0.0 0.0 3.82;
+];
+domain.lowres = 0.5;
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [6 6 6];
+option.maxSCFiteration = 100;

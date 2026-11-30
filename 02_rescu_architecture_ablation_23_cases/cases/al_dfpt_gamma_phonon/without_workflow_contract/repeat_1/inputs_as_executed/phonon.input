@@ -1,0 +1,10 @@
+info.calculationType = 'dfpt-phonon';
+info.savepath = './results/phonon';
+rho.in = './results/scf.mat';
+psi.in = './results/scf.h5';
+dfpt.qpointGridn = [1,1,1];
+dfpt.qpointType = 'MonkhorstPack';
+mixing.tol = [1e-05,1e-05];
+symmetry.timereversal = 1;
+symmetry.pointsymmetry = 1;
+symmetry.spacesymmetry = 1;

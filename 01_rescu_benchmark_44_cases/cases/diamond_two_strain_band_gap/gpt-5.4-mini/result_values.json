@@ -1,0 +1,27 @@
+{
+  "strain_points": [
+    {
+      "conventional_lattice_A": 3.54,
+      "primitive_vector_length_A": 2.503158005400378,
+      "species": "C",
+      "band_gap_eV": 4.212721853146546,
+      "vbm_eV": -3.390433319529624,
+      "cbm_eV": 0.8222885336169218,
+      "band_data": "results/strain_1_band.csv",
+      "kpoint_count": 127
+    },
+    {
+      "conventional_lattice_A": 3.6,
+      "primitive_vector_length_A": 2.545584412271571,
+      "species": "C",
+      "band_gap_eV": 4.099985188203448,
+      "vbm_eV": -3.2662624861972813,
+      "cbm_eV": 0.8337227020061668,
+      "band_data": "results/strain_2_band.csv",
+      "kpoint_count": 127
+    }
+  ],
+  "band_gap_reference_eV": 4.1145,
+  "band_gap_tolerance_eV": 0.3,
+  "gap_source": "RESCU band/bandGap verified against the occupied and unoccupied band edges"
+}

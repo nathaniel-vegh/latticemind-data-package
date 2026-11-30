@@ -1,0 +1,229 @@
+{
+  "schema_version": 2,
+  "contract_kind": "dft_workflow",
+  "revision": 1,
+  "source": "planner",
+  "request": {
+    "user_goal": "Set up a single-step collinear-spin PBE SCF calculation for rocksalt NiO using exactly the two-atom fcc primitive cell derived from conventional cubic a = 4.1863 A: domain.latvec = [0 2.09317 2.09317; 2.09317 0 2.09317; 2.09317 2.09317 0] so each primitive vector length is about 2.9602 A. Use those 2.09317 A off-diagonal latvec entries directly; do not halve them to 1.48 A. Put Ni at fractional [0 0 0], O at fractional [0.5 0.5 0.5], and atom.element = [1 2]. Use spin.type = 'collinear', a nonzero initial Ni moment and zero O moment, small kpoint.gridn such as [3 3 3], domain.lowres around 0.30, and exactly project_root/inputs/scf.input. This is a single fixed-cell workflow: do not create a lattice scan, do not cre...",
+    "response_mode": "tutorial",
+    "target_observables": [
+      "total_energy"
+    ],
+    "required_methods": [
+      "PBE"
+    ],
+    "explicit_exclusions": [],
+    "raw_prompt_summary": "Set up a single-step collinear-spin PBE SCF calculation for rocksalt NiO using exactly the two-atom fcc primitive cell derived from conventional cubic a = 4.1863 A: domain.latvec = [0 2.09317 2.09317; 2.09317 0 2.09317; 2.09317 2.09317 0] so each primitive vector length is about 2.9602 A. Use those 2.09317 A off-diagonal latvec entries directly; do not halve them to 1.48 A. Put Ni at fractional [0 0 0], O at fractional [0.5 0.5 0.5], and atom.element = [1 2]. Use spin.type = 'collinear', a nonzero initial Ni moment and zero O moment, small kpoint.gridn such as [3 3 3], domain.lowres around 0.30, and exactly project_root/inputs/scf.input. This is a single fixed-cell workflow: do not create a lattice scan, do not cre..."
+  },
+  "system": {
+    "materials": []
+  },
+  "methods": {
+    "xc": "PBE",
+    "spin": {
+      "mode": "requested",
+      "spin_modes": [
+        "spin_polarized"
+      ]
+    },
+    "convergence_profile": "laptop_safe",
+    "cost_profile": "laptop_safe"
+  },
+  "calculations": [
+    {
+      "id": "scf",
+      "role": "ground_state",
+      "calc_family": "scf",
+      "step": "SCF",
+      "calculation_type": "self-consistent",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/scf.input",
+      "execute": true,
+      "consumes": [],
+      "produces": [
+        "rho"
+      ],
+      "depends_on": [],
+      "output_path": "./results/scf",
+      "parameters_ref": "params.scf",
+      "validation_profile": "scf_pbe_spin_polarized",
+      "method_profile": {
+        "xc": "PBE",
+        "hybrid": false,
+        "requires_gamma_centered_grid": false,
+        "required": true
+      },
+      "spin_profile": {
+        "mode": "spin_polarized",
+        "required": true
+      }
+    }
+  ],
+  "dependencies": [],
+  "scans": [],
+  "artifacts": [
+    {
+      "role": "rho",
+      "owner_calc": "scf",
+      "path_template": "./results/scf",
+      "required_after": "scf"
+    }
+  ],
+  "validation": {
+    "prelaunch_required": true,
+    "minimum_launch_probability": 0.95,
+    "approval_required_below": 0.98,
+    "confidence_policy_tier": "high",
+    "workflow_confidence_policy_required": true,
+    "required_check_groups": [
+      "intent",
+      "structure",
+      "method",
+      "dependency",
+      "schema",
+      "execution_preflight",
+      "postprocess_readiness"
+    ]
+  },
+  "assumptions": [
+    "Lattice vectors and atomic positions are embedded inline in scf.input; no external xyz or structure file is needed or created.",
+    "The results/scf/ directory is created by RESCU at runtime.",
+    "This proxy run replaces the original Cr2O3 magnetic-oxide case with a minimal, deadline-safe NiO collinear SCF.",
+    "Post-processing scripts were auto-injected from RESCU output specifications so script_helper can extract key values after execution.",
+    "Confirm magnetic assumptions are intentional before execution."
+  ],
+  "open_questions": [],
+  "documentation_evidence": [
+    {
+      "source": "RESCU canonical calculationType values",
+      "url": "",
+      "title": "RESCU canonical calculationType values",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "RESCU spin documentation; collinear spin is a supported spin.type value",
+      "url": "",
+      "title": "RESCU spin documentation; collinear spin is a supported spin.type value",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst",
+      "url": "",
+      "title": "tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/band_offset/band_offset.rst - band offset",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/band_offset/band_offset/",
+      "title": "band_offset.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/advanced_tutorials/p_in_si/p_in_si.rst - SCF and impurity state analysis of P-in-Si donor system",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/advanced_tutorials/p_in_si/p_in_si/",
+      "title": "p_in_si.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst - numerical convergence",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/basic_tutorials/numerical_convergence/numerical_convergence/",
+      "title": "numerical_convergence.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/basic_tutorials/eos_and_geometry_optimization/eos_and_geometry_optimization.rst - eos and geometry optimization",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/basic_tutorials/eos_and_geometry_optimization/eos_and_geometry_optimization/",
+      "title": "eos_and_geometry_optimization.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    }
+  ],
+  "capability_resolution": {
+    "status": "ready",
+    "calculations": [
+      {
+        "calculation_id": "scf",
+        "step": "SCF",
+        "calculation_type": "self-consistent",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "self-consistent SCF RESCU documentation input reference tutorial"
+      }
+    ],
+    "documentation_queries": [
+      "self-consistent SCF RESCU documentation input reference tutorial"
+    ],
+    "policy": {
+      "unknown_calculations_require_documentation_evidence": true,
+      "unverified_capabilities_block_execution": true,
+      "documented_llm_render_requires_human_review": true
+    }
+  },
+  "confidence_policy": {
+    "schema_version": 1,
+    "base_tier": "high",
+    "effective_tier": "high",
+    "families": [
+      "standard_electronic_structure",
+      "magnetism"
+    ],
+    "reasons": [
+      "Magnetic workflows require spin-mode and moment-seed review."
+    ],
+    "assumptions": [
+      "Confirm magnetic assumptions are intentional before execution."
+    ],
+    "open_questions": [],
+    "questions": [],
+    "requires_human_review": false,
+    "clarification_required": false,
+    "autopilot_allowed": true,
+    "launch_policy": {
+      "minimum_launch_probability": 0.95,
+      "approval_required_below": 0.98,
+      "block_launch_until_questions_resolved": false,
+      "manual_review_required": false
+    }
+  },
+  "solver_bindings": {
+    "rescu": {
+      "binding_version": 1,
+      "required_input_keys": [
+        "info.calculationType"
+      ],
+      "method_rules": [],
+      "field_alias_policy": "canonicalize_before_validation",
+      "documentation_queries": [
+        "self-consistent SCF RESCU documentation input reference tutorial"
+      ]
+    }
+  },
+  "enforcement": {
+    "prompt_numeric_scan_inference": false,
+    "scope_changes_require_patch": true,
+    "canonical_or_registered_input_paths": true,
+    "executor_requires_validated_revision": true,
+    "unknown_calculations_require_documentation_evidence": true,
+    "unverified_capabilities_block_execution": true,
+    "workflow_confidence_policy_required": true
+  },
+  "provenance": {
+    "legacy_contract_kind": "",
+    "legacy_schema_version": 1
+  }
+}

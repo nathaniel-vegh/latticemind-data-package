@@ -1,0 +1,249 @@
+{
+  "case_id": "diamond_band_compressed_cell",
+  "group": "band structure",
+  "title": "Compressed-cell diamond SCF plus band structure",
+  "prompt": "Create a two-step PBE workflow for diamond using a slightly compressed lattice constant of 3.54 A: first SCF, then band structure on a standard high-symmetry path. Reuse the saved density.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/advanced_tutorials/eos/eos",
+    "getting_started/bandstructure/bs_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "band-structure"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input",
+    "project_root/inputs/band.input"
+  ],
+  "tags": [
+    "diamond",
+    "band-structure",
+    "two-step"
+  ],
+  "reference_checks": [
+    {
+      "metric": "band_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "all_steps_completed",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "band_path_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_band_gap_ev",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "band_run_completed",
+    "automatic_metrics": [
+      "band_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "band_path_present",
+      "materials_project_lattice_match",
+      "materials_project_band_gap_ev"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 6,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 6,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "band_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "band_path_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_band_gap_ev",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "band_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "band_path_present",
+      "materials_project_lattice_match",
+      "materials_project_band_gap_ev"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "diamond_band_compressed_cell",
+    "template_ids": [
+      "scf_plus_band"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      },
+      {
+        "id": "band",
+        "calculation_type": "band-structure",
+        "input_path": "project_root/inputs/band.input",
+        "execution_required": true,
+        "requires": [
+          "rho"
+        ],
+        "produces": [
+          "band_structure"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/bandstructure/bs_basics.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "band",
+        "artifact": "rho",
+        "required": true
+      }
+    ],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 6,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 6,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "band_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "band_path_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_band_gap_ev",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "scientific_rationale": "Fixed compressed diamond band calculation tests SCF-to-band handoff and lattice-aware electronic structure.",
+  "primary_reference_metrics": [
+    "band_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "band_path_present",
+    "materials_project_lattice_match",
+    "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-66"
+}

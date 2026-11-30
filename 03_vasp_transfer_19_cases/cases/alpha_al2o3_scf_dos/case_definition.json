@@ -1,0 +1,81 @@
+{
+  "case_id": "alpha_al2o3_scf_dos",
+  "group": "solver-agnostic (VASP)",
+  "title": "Alpha-Al2O3 (sapphire) SCF plus DOS",
+  "prompt": "Create a reusable two-step PBE workflow for alpha-Al2O3 (sapphire) using the 30-atom corundum conventional hexagonal cell with a = 4.76 A and c = 12.99 A: first an SCF run that saves the density, then a DOS calculation using the saved density. Keep the oxide cell explicit and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "moderate",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "getting_started/dos/dos_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "dos"
+  ],
+  "tags": [
+    "aluminum-oxide",
+    "oxide",
+    "dos",
+    "qubit-dielectric",
+    "two-step",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF -> DOS · corundum oxide insulator"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "alpha_al2o3_scf_dos",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "scf_plus_dos"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "dos",
+        "calculation_type": "dos",
+        "execution_required": true
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "dos"
+      }
+    ]
+  },
+  "primary_reference_metrics": [
+    "dos_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "dos_configuration_present",
+    "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+    "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-1143",
+  "expected_files": []
+}

@@ -1,0 +1,7 @@
+check,required,outcome,extracted_value,check_detail
+potential_run_completed,yes,pass,,"found completed calc types ['potential', 'self-consistent']; expected one of ['potential']"
+potential_outputs_written,yes,pass,,potential-like output artifact present
+all_steps_completed,yes,pass,,"executed 2/2 expected step(s); completed calc types ['potential', 'self-consistent']; expected calc coverage ['potential', 'self-consistent']"
+rho_dependency_handoff_present,yes,pass,,1 rho.in-dependent property input(s) reference upstream density
+potential_dependency_present,yes,pass,,1 potential input(s) define rho.in dependencies
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 2.5222, 2.5222, 2.5222 [from scf.input]","project_root/inputs/scf.input: observed 2.522, 2.522, 2.522 A; MP target 2.524, 2.524, 2.524 A; allowed 0.2524, 0.2524, 0.2524 A"

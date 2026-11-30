@@ -1,0 +1,82 @@
+{
+  "case_id": "bn_zincblende_scf_band",
+  "group": "solver-agnostic (VASP)",
+  "title": "Zincblende BN SCF plus band structure",
+  "prompt": "Create a two-step PBE workflow for cubic zincblende boron nitride, not hexagonal h-BN. Use the two-atom fcc primitive zincblende cell with conventional lattice constant a = 3.626 Å. First run SCF and save the charge density, then reuse that density to calculate the band structure along a short standard FCC path.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "getting_started/bandstructure/bs_basics",
+    "getting_started/dfpt/dfpt_ram"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "band-structure"
+  ],
+  "tags": [
+    "boron-nitride",
+    "band-structure",
+    "two-step",
+    "insulator",
+    "simplified",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF -> BAND · wide-gap III-V"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "bn_zincblende_scf_band",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "scf_plus_band"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "band",
+        "calculation_type": "band-structure",
+        "execution_required": true
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "band"
+      }
+    ]
+  },
+  "primary_reference_metrics": [
+    "band_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "band_path_present",
+    "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+    "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-1639",
+  "expected_files": []
+}

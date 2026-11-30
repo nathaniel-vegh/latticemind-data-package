@@ -1,0 +1,197 @@
+{
+  "schema_version": 2,
+  "contract_kind": "dft_workflow",
+  "revision": 1,
+  "source": "planner",
+  "request": {
+    "user_goal": "Create a finite-displacement (frozen-phonon) workflow for bulk silicon in the two-atom diamond primitive cell with lattice constant 5.43 A. Use PBE, a 2x2x2 phonon supercell, a finite-displacement step of 0.01 A, and compute the phonon band structure along a short Gamma-X q-path. Write exactly project_root/inputs/phonon.input with ph.mode = 'phonon'. This is a single self-contained finite-displacement phonon calculation; do not add a separate SCF step and do not use DFPT.",
+    "response_mode": "tutorial",
+    "target_observables": [
+      "finite_difference_phonons"
+    ],
+    "required_methods": [
+      "PBE"
+    ],
+    "explicit_exclusions": [],
+    "raw_prompt_summary": "Create a finite-displacement (frozen-phonon) workflow for bulk silicon in the two-atom diamond primitive cell with lattice constant 5.43 A. Use PBE, a 2x2x2 phonon supercell, a finite-displacement step of 0.01 A, and compute the phonon band structure along a short Gamma-X q-path. Write exactly project_root/inputs/phonon.input with ph.mode = 'phonon'. This is a single self-contained finite-displacement phonon calculation; do not add a separate SCF step and do not use DFPT."
+  },
+  "system": {
+    "materials": []
+  },
+  "methods": {
+    "xc": "PBE",
+    "spin": {
+      "mode": "unspecified"
+    },
+    "convergence_profile": "unspecified",
+    "cost_profile": "unspecified"
+  },
+  "calculations": [
+    {
+      "id": "phonon",
+      "role": "finite_difference_phonon",
+      "calc_family": "phonon",
+      "step": "PHONON",
+      "calculation_type": "phonon",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/phonon.input",
+      "execute": true,
+      "consumes": [],
+      "produces": [
+        "finite_phonon_data"
+      ],
+      "depends_on": [],
+      "output_path": "./results/phonon",
+      "parameters_ref": "params.phonon",
+      "validation_profile": "phonon"
+    }
+  ],
+  "dependencies": [],
+  "scans": [],
+  "artifacts": [
+    {
+      "role": "finite_phonon_data",
+      "owner_calc": "phonon",
+      "path_template": "./results/phonon",
+      "required_after": "phonon"
+    }
+  ],
+  "validation": {
+    "prelaunch_required": true,
+    "minimum_launch_probability": 0.95,
+    "approval_required_below": 0.98,
+    "confidence_policy_tier": "high",
+    "workflow_confidence_policy_required": true,
+    "required_check_groups": [
+      "intent",
+      "structure",
+      "method",
+      "dependency",
+      "schema",
+      "execution_preflight",
+      "postprocess_readiness"
+    ]
+  },
+  "assumptions": [
+    "The inputs/ directory holds exactly one file: phonon.input. No structure files, scripts, or additional inputs are needed.",
+    "results/phonon/ is created at runtime by RESCU; no manual creation is required.",
+    "The 2-atom Si primitive cell lattice vectors and fractional atomic coordinates are embedded inline in phonon.input.",
+    "The diamond primitive cell has lattice vectors: a1=a/2[0,1,1], a2=a/2[1,0,1], a3=a/2[1,1,0] with a=5.43 Å, and basis atoms at [0,0,0] and [0.25,0.25,0.25] in fractional coordinates.",
+    "Post-processing scripts were auto-injected from RESCU output specifications so script_helper can extract key values after execution.",
+    "Review calculation-specific assumptions before launch.",
+    "Deterministic validators will block launch if required handoffs or specialized parameters are missing."
+  ],
+  "open_questions": [],
+  "documentation_evidence": [
+    {
+      "source": "tutorials/band_offset/band_offset.rst - band offset",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/band_offset/band_offset/",
+      "title": "band_offset.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst - numerical convergence",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/basic_tutorials/numerical_convergence/numerical_convergence/",
+      "title": "numerical_convergence.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/basic_tutorials/eos_and_geometry_optimization/eos_and_geometry_optimization.rst - eos and geometry optimization",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/basic_tutorials/eos_and_geometry_optimization/eos_and_geometry_optimization/",
+      "title": "eos_and_geometry_optimization.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/advanced_tutorials/si_doping_pc/si_doping_pc.rst - DFT on a windows PC phosphorus doping in silicon tutorial",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/advanced_tutorials/si_doping_pc/si_doping_pc/",
+      "title": "si_doping_pc.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    }
+  ],
+  "capability_resolution": {
+    "status": "ready",
+    "calculations": [
+      {
+        "calculation_id": "phonon",
+        "step": "PHONON",
+        "calculation_type": "phonon",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "phonon PHONON RESCU documentation input reference tutorial"
+      }
+    ],
+    "documentation_queries": [
+      "phonon PHONON RESCU documentation input reference tutorial"
+    ],
+    "policy": {
+      "unknown_calculations_require_documentation_evidence": true,
+      "unverified_capabilities_block_execution": true,
+      "documented_llm_render_requires_human_review": true
+    }
+  },
+  "confidence_policy": {
+    "schema_version": 1,
+    "base_tier": "high",
+    "effective_tier": "high",
+    "families": [
+      "standard_electronic_structure",
+      "medium_supported_calculation",
+      "manual_review_workflow"
+    ],
+    "reasons": [
+      "Request names a supported but review-sensitive workflow family.",
+      "Request names an advanced workflow family with deterministic schema and launch gates."
+    ],
+    "assumptions": [
+      "Review calculation-specific assumptions before launch.",
+      "Deterministic validators will block launch if required handoffs or specialized parameters are missing."
+    ],
+    "open_questions": [],
+    "questions": [],
+    "requires_human_review": false,
+    "clarification_required": false,
+    "autopilot_allowed": true,
+    "launch_policy": {
+      "minimum_launch_probability": 0.95,
+      "approval_required_below": 0.98,
+      "block_launch_until_questions_resolved": false,
+      "manual_review_required": false
+    }
+  },
+  "solver_bindings": {
+    "rescu": {
+      "binding_version": 1,
+      "required_input_keys": [
+        "info.calculationType"
+      ],
+      "method_rules": [],
+      "field_alias_policy": "canonicalize_before_validation",
+      "documentation_queries": [
+        "phonon PHONON RESCU documentation input reference tutorial"
+      ]
+    }
+  },
+  "enforcement": {
+    "prompt_numeric_scan_inference": false,
+    "scope_changes_require_patch": true,
+    "canonical_or_registered_input_paths": true,
+    "executor_requires_validated_revision": true,
+    "unknown_calculations_require_documentation_evidence": true,
+    "unverified_capabilities_block_execution": true,
+    "workflow_confidence_policy_required": true
+  },
+  "provenance": {
+    "legacy_contract_kind": "",
+    "legacy_schema_version": 1
+  }
+}

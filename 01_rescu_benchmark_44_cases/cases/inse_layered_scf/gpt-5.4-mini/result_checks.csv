@@ -1,0 +1,4 @@
+check,required,outcome,extracted_value,check_detail
+self_consistent_run_completed,yes,pass,,"found completed calc types ['self-consistent']; expected one of ['density', 'self-consistent']"
+layered_structure_preserved,yes,pass,"{""species_counts"": {""In"": 2, ""Se"": 2}, ""atom_count"": 4, ""lattice_lengths_angstrom"": [4.0, 3.9999999999673035, 16.64], ""has_2d_vacuum_axis"": true, ""has_spin_setting"": false}","structure descriptor matched observed species counts {'In': 2, 'Se': 2}"
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 4.0000, 4.0000, 16.6400 [from scf.input]","project_root/inputs/scf.input: observed 4, 4, 16.64 A; MP target 4.042, 4.042, 17.43 A; allowed 0.485, 0.485, 2.091 A"

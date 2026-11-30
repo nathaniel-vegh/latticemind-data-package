@@ -1,0 +1,8 @@
+check,required,outcome,extracted_value,check_detail
+three_runs_completed,yes,pass,,executed 3/3 required run(s)
+energy_spread_mev_per_atom,yes,pass,0.0594157,"observed 0.059415734; target range [1e-06, None]"
+all_steps_completed,yes,pass,,"executed 3/3 expected step(s); completed calc types ['self-consistent', 'self-consistent', 'self-consistent']; expected calc coverage ['self-consistent', 'self-consistent', 'self-consistent']"
+separate_scan_outputs_present,yes,pass,,unique info.savepath values 3/3
+kpoint_scan_variation_present,yes,pass,,unique kpoint.gridn values 3/3
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 3.8396, 3.8396, 3.8396 [from scf_k444.input]","project_root/inputs/scf_k444.input: observed 3.84, 3.84, 3.84 A; MP target 3.849, 3.849, 3.849 A; allowed 0.3849, 0.3849, 0.3849 A"
+materials_project_electronic_character,yes,pass,"band_gap=0.7087353 eV, dos_at_fermi=None",Electronic-character reference is nonmetallic. Sampled gap=0.708735302922617 eV. The reference gap is 0.6105 eV.

@@ -1,0 +1,16 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+units.domain.latvec = 'Bohr';
+units.length = 'Bohr';
+domain.latvec = [10.370816971946228 0.0 0.0; 0.0 10.370816971946228 0.0; 0.0 0.0 10.370816971946228];
+domain.lowres = 0.25;
+atom.element = [1,1,2,1,1,1,2,1];
+atom.fracxyz = [0.5 0.0 0.5; 0.25 0.25 0.25; 0.0 0.0 0.0; 0.25 0.75 0.75; 0.75 0.25 0.75; 0.0 0.5 0.5; 0.5 0.5 0.0; 0.75 0.75 0.25];
+element(1).path = 'pseudopotentials/Si_PBE_TM_DZP.mat';
+element(1).species = 'Si';
+element(2).path = 'pseudopotentials/Ge_PBE_TM_DZP.mat';
+element(2).species = 'Ge';
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [5,5,5];
+kpoint.shift = [0.0,0.0,0.0];
+option.saveDensity = true;

@@ -1,5 +1,0 @@
-dir,x_In,phase1_Eg_ref_eV,corrected_Eg_ref_eV,delta_Eg_corrected_minus_phase1_eV,phase1_band_bending_CBM_eV,corrected_band_bending_CBM_eV,delta_band_bending_corrected_minus_phase1_eV,phase1_delta_in_gap_weight,corrected_delta_in_gap_weight,delta_in_gap_corrected_minus_phase1,interpretation
-In_0,0.000000,2.782530,2.782530,0.000000,0.400364,0.400364,0.000000,4.617922e-01,4.617922e-01,0.000000e+00,phase-1 was retained as diagnostic; corrected phase-2 final-layer values are used in the manuscript
-In_0.125,0.125000,2.742493,2.742493,0.000000,0.300273,0.300273,0.000000,4.048916e-01,4.048916e-01,0.000000e+00,phase-1 was retained as diagnostic; corrected phase-2 final-layer values are used in the manuscript
-In_0.25,0.250000,2.442220,2.382166,-0.060054,0.460419,0.440400,-0.020019,3.775765e-01,3.572382e-01,-2.033830e-02,phase-1 was retained as diagnostic; corrected phase-2 final-layer values are used in the manuscript
-In_0.375,0.375000,2.121929,2.101911,-0.020018,0.740673,0.580528,-0.160145,3.502799e-01,3.386981e-01,-1.158180e-02,phase-1 was retained as diagnostic; corrected phase-2 final-layer values are used in the manuscript

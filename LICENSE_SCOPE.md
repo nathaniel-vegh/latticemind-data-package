@@ -1,13 +1,5 @@
 # License scope
 
-Unless a file states otherwise, all benchmark data and documentation in this
-repository are licensed under `CC-BY-4.0`, whose full text is in `LICENSE`.
+Unless a file states otherwise, the package authors' data, calculation inputs and outputs, and documentation are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).
 
-The following source file is licensed under `Apache-2.0`, whose full text is in
-`LICENSES/Apache-2.0.txt`:
-
-- `verify_claims.py`
-
-No license is granted to any LatticeMind or NanoAI software not present in this
-repository, proprietary implementation or business logic, third-party assets,
-model checkpoints, or trademarks.
+Third-party material follows its applicable license and attribution notices. Permissions for the LatticeMind software and its implementation, the RESCU and VASP solvers, their pseudopotentials and POTCAR files, model checkpoints, and trademarks come from their respective rights holders.

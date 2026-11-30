@@ -1,0 +1,16 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/beta_inse_scf';
+units.domain.latvec = 'Bohr';
+units.length = 'Bohr';
+domain.latvec = [7.558904498503081 0.0 0.0; -3.7794522492515386 6.546203320484141 0.0; 0.0 0.0 31.445042713772818];
+domain.lowres = 0.25;
+atom.element = [1,1,1,1,2,2,2,2];
+atom.fracxyz = [0.6666666666999999 0.3333333333 0.830389; 0.3333333333 0.6666666667 0.330389; 0.3333333333 0.6666666667 0.169611; 0.6666666666999999 0.3333333333 0.669611; 0.6666666666999999 0.3333333333 0.09679799999999997; 0.3333333333 0.6666666667 0.596798; 0.3333333333 0.6666666667 0.9032019999999997; 0.6666666666999999 0.3333333333 0.4032019999999999];
+element(1).path = 'pseudopotentials/In_PBE_TM_DZP.mat';
+element(1).species = 'In';
+element(2).path = 'pseudopotentials/Se_PBE_TM_DZP.mat';
+element(2).species = 'Se';
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [8,8,2];
+kpoint.shift = [0.5,0.5,0.5];
+option.saveDensity = true;

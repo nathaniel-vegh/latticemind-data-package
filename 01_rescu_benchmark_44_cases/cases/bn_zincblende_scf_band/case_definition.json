@@ -1,0 +1,255 @@
+{
+  "case_id": "bn_zincblende_scf_band",
+  "group": "band structure",
+  "title": "Zincblende BN SCF plus band structure",
+  "prompt": "Create a two-step PBE workflow for cubic zincblende boron nitride, not hexagonal h-BN. Use the two-atom fcc primitive zincblende cell with conventional lattice constant a = 3.626 A: domain.latvec = [0 1.813 1.813; 1.813 0 1.813; 1.813 1.813 0], B at fractional [0 0 0], N at fractional [0.25 0.25 0.25], and atom.element = [1 2]. Use those 1.813 A off-diagonal latvec entries directly; do not divide them by two. First run SCF with saved density, then run band structure along a short standard FCC path using rho.in from the SCF savepath. Use domain.lowres around 0.30, kpoint.gridn no denser than [3 3 3] for SCF, and band line density around 24-32. Write exactly project_root/inputs/scf.input and project_root/inputs/band.input. Do not create a hexagonal cell, h-BN slab, vacuum direction, 15 A lattice vector, DFPT dielectric, phonon, or Raman stage.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "getting_started/bandstructure/bs_basics",
+    "getting_started/dfpt/dfpt_ram"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "band-structure"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input",
+    "project_root/inputs/band.input"
+  ],
+  "tags": [
+    "boron-nitride",
+    "band-structure",
+    "two-step",
+    "insulator",
+    "simplified"
+  ],
+  "reference_checks": [
+    {
+      "metric": "band_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "all_steps_completed",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "band_path_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_band_gap_ev",
+      "required": false,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json",
+      "diagnostic": true
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "band_run_completed",
+    "automatic_metrics": [
+      "band_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "band_path_present",
+      "materials_project_lattice_match",
+      "materials_project_band_gap_ev"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 6,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 6,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "band_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "band_path_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_band_gap_ev",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [
+      "materials_project_band_gap_ev"
+    ],
+    "primary_reference_metrics": [
+      "band_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "band_path_present",
+      "materials_project_lattice_match"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "bn_zincblende_scf_band",
+    "template_ids": [
+      "scf_plus_band"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      },
+      {
+        "id": "band",
+        "calculation_type": "band-structure",
+        "input_path": "project_root/inputs/band.input",
+        "execution_required": true,
+        "requires": [
+          "rho"
+        ],
+        "produces": [
+          "band_structure"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/bandstructure/bs_basics.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "band",
+        "artifact": "rho",
+        "required": true
+      }
+    ],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 6,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 6,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "band_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "band_path_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_band_gap_ev",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "primary_reference_metrics": [
+    "band_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "band_path_present",
+    "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+    "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-1639"
+}

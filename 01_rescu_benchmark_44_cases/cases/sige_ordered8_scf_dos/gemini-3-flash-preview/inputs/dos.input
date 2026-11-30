@@ -1,0 +1,7 @@
+info.calculationType = 'dos';
+info.savepath = './results/dos';
+rho.in = './results/scf';
+kpoint.gridn = [8,8,8];
+kpoint.sampling = 'fermi-dirac';
+kpoint.shift = [0.5,0.5,0.5];
+dos.range = [-0.35,0.35];

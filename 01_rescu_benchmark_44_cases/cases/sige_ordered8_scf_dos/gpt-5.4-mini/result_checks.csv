@@ -1,0 +1,7 @@
+check,required,outcome,extracted_value,check_detail
+dos_run_completed,yes,pass,,"found completed calc types ['dos', 'self-consistent']; expected one of ['dos']"
+all_steps_completed,yes,pass,,"executed 2/2 expected step(s); completed calc types ['dos', 'self-consistent']; expected calc coverage ['dos', 'self-consistent']"
+rho_dependency_handoff_present,yes,pass,,1 rho.in-dependent property input(s) reference upstream density
+dos_configuration_present,yes,pass,,1 DOS/PDOS input(s) define documented sampling and energy controls
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 5.4880, 5.4880, 5.4880 [from dos.mat]","project_root/results/dos.mat: observed 5.4880, 5.4880, 5.4880 A; Vegard target 5.488, 5.488, 5.488 A; allowed 0.65856, 0.65856, 0.65856 A"
+materials_project_electronic_character,yes,pass,"band_gap=0.516119215 eV, dos_at_fermi=None",Electronic-character reference is nonmetallic. Sampled DOS-stage gap=0.516119214793 eV. The PBE literature comparison value is 0.58 eV.

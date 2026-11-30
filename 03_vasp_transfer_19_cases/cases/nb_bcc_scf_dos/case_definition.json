@@ -1,0 +1,80 @@
+{
+  "case_id": "nb_bcc_scf_dos",
+  "group": "solver-agnostic (VASP)",
+  "title": "BCC niobium SCF plus DOS",
+  "prompt": "Create a reusable two-step workflow for bcc niobium using the one-atom primitive cell with lattice constant 3.31 A: first SCF, then DOS using the saved density. Keep the setup small but physically reasonable for a superconducting metal.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "getting_started/dos/dos_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "dos"
+  ],
+  "tags": [
+    "niobium",
+    "dos",
+    "metal",
+    "two-step",
+    "superconducting-metal",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF -> DOS · bcc metal"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "nb_bcc_scf_dos",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "scf_plus_dos"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "dos",
+        "calculation_type": "dos",
+        "execution_required": true
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "dos"
+      }
+    ]
+  },
+  "scientific_rationale": "Metallic Nb SCF plus DOS tests density reuse and metallic electronic-character extraction.",
+  "primary_reference_metrics": [
+    "dos_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "dos_configuration_present",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-75",
+  "expected_files": []
+}

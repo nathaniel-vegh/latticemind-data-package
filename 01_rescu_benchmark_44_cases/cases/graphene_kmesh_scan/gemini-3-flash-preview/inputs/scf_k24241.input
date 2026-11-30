@@ -1,0 +1,14 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf_k24241';
+units.domain.latvec = 'Bohr';
+units.length = 'Bohr';
+domain.latvec = [4.648726266579395 0.0 0.0; -2.3243631332896975 4.025915042097746 0.0; 0.0 -0.0 28.345891869386552];
+domain.lowres = 0.25;
+atom.element = [1,1];
+atom.fracxyz = [0.0 0.0 0.5; 0.6666666666666666 0.3333333333333333 0.5];
+element(1).path = 'pseudopotentials/C_PBE_TM_DZP.mat';
+element(1).species = 'C';
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [24,24,1];
+kpoint.shift = [0.5,0.5,0];
+option.saveDensity = true;

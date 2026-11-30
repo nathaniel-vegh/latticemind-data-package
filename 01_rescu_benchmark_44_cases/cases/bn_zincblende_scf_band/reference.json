@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "case_id": "bn_zincblende_scf_band",
+  "title": "Zincblende BN SCF plus band structure",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "band_run_completed": {
+      "metric": "band_run_completed",
+      "required": true,
+      "extractor": "band_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "all_steps_completed": {
+      "metric": "all_steps_completed",
+      "required": true,
+      "extractor": "all_steps_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "rho_dependency_handoff_present": {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "extractor": "rho_dependency_handoff_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "band_path_present": {
+      "metric": "band_path_present",
+      "required": true,
+      "extractor": "band_path_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-1639",
+      "materials_project_url": "https://materialsproject.org/materials/mp-1639",
+      "materials_project_material_id": "mp-1639",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        3.626,
+        3.626,
+        3.626
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    },
+    "materials_project_band_gap_ev": {
+      "metric": "materials_project_band_gap_ev",
+      "required": false,
+      "extractor": "materials_project_band_gap_ev",
+      "source": "Materials Project summary API, mp-1639",
+      "materials_project_url": "https://materialsproject.org/materials/mp-1639",
+      "materials_project_material_id": "mp-1639",
+      "retrieved": "2026-05-05",
+      "target_value": 4.4506,
+      "units": "eV",
+      "is_metal": false,
+      "preferred_gap_source": "band",
+      "tolerance_abs": 0.30,
+      "min_observed_gap_ev": 0.5
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-1639",
+    "url": "https://materialsproject.org/materials/mp-1639",
+    "retrieved": "2026-05-05",
+    "label": "zinc-blende BN",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-1639",
+      "formula_pretty": "BN",
+      "band_gap": 4.4506,
+      "is_metal": false,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 0.0006125999999990001,
+      "energy_above_hull": 0.07735396750000001,
+      "is_stable": false,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "F-43m",
+        "hall": null,
+        "number": 216,
+        "point_group": "-43m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.5.0"
+      },
+      "lattice": {
+        "a": 2.5639706027959823,
+        "b": 2.5639706027959823,
+        "c": 2.5639706027959823,
+        "alpha": 60.00000000000001,
+        "beta": 60.00000000000001,
+        "gamma": 60.00000000000001,
+        "volume": 11.918569315824858
+      },
+      "conventional_lattice": {
+        "a": 3.626001999999998,
+        "b": 3.626001999999998,
+        "c": 3.626001999999998,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 47.67427726329943
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

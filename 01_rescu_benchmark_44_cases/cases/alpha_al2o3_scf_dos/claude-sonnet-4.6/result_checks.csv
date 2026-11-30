@@ -1,0 +1,7 @@
+check,required,outcome,extracted_value,check_detail
+dos_run_completed,yes,pass,,
+all_steps_completed,yes,pass,,
+rho_dependency_handoff_present,yes,pass,,1 rho.in-dependent property input(s) reference upstream density
+dos_configuration_present,yes,pass,,1 DOS/PDOS input(s) define documented sampling and energy controls
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 4.7600, 4.7600, 12.9900 [from scf.input]","project_root/inputs/scf.input: observed 4.76, 4.76, 12.99 A; MP target 4.807, 4.807, 13.12 A; allowed 0.5768, 0.5768, 1.574 A"
+materials_project_band_gap_ev,no,,,

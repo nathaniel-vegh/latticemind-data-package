@@ -1,0 +1,3 @@
+info.calculationType = 'potential';
+info.savepath = './results/potential';
+rho.in = './results/scf';

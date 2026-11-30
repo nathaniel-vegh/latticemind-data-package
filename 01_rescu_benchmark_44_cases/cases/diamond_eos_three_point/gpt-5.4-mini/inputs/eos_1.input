@@ -1,0 +1,15 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/eos_1';
+units.domain.latvec = 'Bohr';
+units.length = 'Bohr';
+domain.latvec = [6.614041436190195 0.0 0.0; 0.0 6.614041436190195 0.0; 0.0 0.0 6.614041436190195];
+domain.lowres = 0.25;
+atom.element = [1,1,1,1,1,1,1,1];
+atom.fracxyz = [0.0 0.0 0.0; 0.25 0.25 0.25; 0.0 0.5 0.5; 0.25 0.75 0.75; 0.5 0.0 0.5; 0.75 0.25 0.75; 0.5 0.5 0.0; 0.75 0.75 0.25];
+element(1).path = 'pseudopotentials/C_PBE_TM_DZP.mat';
+element(1).species = 'C';
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [6,6,6];
+kpoint.shift = [0.5,0.5,0.5];
+option.precision = 'real-high';
+option.saveDensity = true;

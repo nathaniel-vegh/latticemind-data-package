@@ -1,0 +1,21 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+element(1).species = 'Ta';
+element(1).path = './pseudopotentials/Ta_PBE_TM_DZP.mat';
+atom.fracxyz = [...
+    0.0 0.0 0.0;
+];
+atom.element = [1];
+domain.latvec = [...
+    -1.65 1.65 1.65;
+    1.65 -1.65 1.65;
+    1.65 1.65 -1.65;
+];
+domain.lowres = 0.5;
+units.length = 'Angstrom';
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [12 12 12];
+kpoint.sampling = 'tetrahedron+blochl';
+option.savedensity = true;
+option.maxSCFiteration = 100;

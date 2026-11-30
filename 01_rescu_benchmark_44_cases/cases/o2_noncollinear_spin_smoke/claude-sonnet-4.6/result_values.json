@@ -1,0 +1,11 @@
+{
+  "molecular_bond_length_angstrom": {
+    "metric": "molecular_bond_length_angstrom",
+    "value": 1.21,
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.9,
+    "failure_reason": "",
+    "atom_count": 2
+  }
+}

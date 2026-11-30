@@ -1,0 +1,6 @@
+info.calculationType = 'band-structure';
+info.savepath = './results/sic_bs';
+rho.in = './results/sic_scf';
+kpoint.type = 'line';
+kpoint.gridn = 64;
+kpoint.sympoints = {'L' 'G' 'X' 'W' 'K'};

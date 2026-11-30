@@ -1,0 +1,11 @@
+SYSTEM = diamond EOS a=3.57
+EDIFF = 1E-06
+ENCUT = 520
+IBRION = -1
+ISMEAR = 0
+LCHARG = .TRUE.
+LREAL = Auto
+LWAVE = .FALSE.
+NSW = 0
+PREC = Accurate
+SIGMA = 0.05

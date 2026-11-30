@@ -1,0 +1,33 @@
+info.calculationType = 'relaxation';
+info.savepath = './results/relaxation';
+sr.method = 'qn-bfgs';
+sr.tol = 0.0001;
+sr.relaxedstructure = './results/relaxedstructure.xyz';
+sr.relaxationprocess = './results/relaxationprocess.txt';
+eigensolver.emptyBand = 1;
+element(1).species = 'Si';
+element(1).path = './pseudopotentials/Si_PBE_TM_DZP.mat';
+element(2).species = 'Ge';
+element(2).path = './pseudopotentials/Ge_PBE_TM_DZP.mat';
+domain.latvec = [...
+    5.4875 0.0 0.0;
+    0.0 5.4875 0.0;
+    0.0 0.0 5.4875;
+];
+domain.lowres = 0.2;
+atom.element = [2 2 1 1 1 1 1 1];
+atom.fracxyz = [...
+    0.0 0.0 0.0;
+    0.0 0.5 0.5;
+    0.5 0.0 0.5;
+    0.5 0.5 0.0;
+    0.25 0.25 0.25;
+    0.25 0.75 0.75;
+    0.75 0.25 0.75;
+    0.75 0.75 0.25;
+];
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+option.maxSCFiteration = 100;
+units.length = 'Angstrom';
+kpoint.gridn = [4 4 4];

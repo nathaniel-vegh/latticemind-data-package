@@ -1,0 +1,78 @@
+{
+  "case_id": "al_kmesh_scan",
+  "group": "solver-agnostic (VASP)",
+  "title": "Three-point aluminum k-mesh scan",
+  "prompt": "Set up a compact convergence study for fcc aluminum that compares 8x8x8, 12x12x12, and 16x16x16 k-point meshes at fixed geometry. Keep the three SCF runs separate and solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "multi_point_scan",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "getting_started/bandstructure/bs_basics",
+    "getting_started/dos/dos_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "self-consistent",
+    "self-consistent"
+  ],
+  "tags": [
+    "aluminum",
+    "metal",
+    "k-point",
+    "scan",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF x3 · metal · k-mesh scan"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "al_kmesh_scan",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "kmesh_scan"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf_1",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "scf_2",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "scf_3",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      }
+    ]
+  },
+  "primary_reference_metrics": [
+    "three_runs_completed",
+    "all_steps_completed",
+    "separate_scan_outputs_present",
+    "kpoint_scan_variation_present",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-134",
+  "expected_files": []
+}

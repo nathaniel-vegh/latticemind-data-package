@@ -1,0 +1,16 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/aln_scf';
+units.domain.latvec = 'Bohr';
+units.length = 'Bohr';
+domain.latvec = [5.877048247586145 0.0 0.0; -2.938524123793071 5.089673081676419 0.0; 0.0 0.0 9.410836100636336];
+domain.lowres = 0.25;
+atom.element = [1,1,2,2];
+atom.fracxyz = [0.333333333333 0.666666666667 0.0; 0.666666666667 0.3333333333329999 0.49999999999999994; 0.333333333333 0.666666666667 0.382; 0.666666666667 0.3333333333329999 0.8819999999999999];
+element(1).path = 'pseudopotentials/Al_PBE_TM_DZP.mat';
+element(1).species = 'Al';
+element(2).path = 'pseudopotentials/N_PBE_TM_DZP.mat';
+element(2).species = 'N';
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [10,10,6];
+kpoint.shift = [0.5,0.5,0.5];
+option.saveDensity = true;

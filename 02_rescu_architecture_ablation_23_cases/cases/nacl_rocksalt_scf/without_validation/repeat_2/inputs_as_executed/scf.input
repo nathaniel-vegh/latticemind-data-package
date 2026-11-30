@@ -1,0 +1,15 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+units.length = 'Angstrom';
+atom.fracxyz = [0.0 0.0 0.0; 0.0 0.5 0.5; 0.5 0.0 0.5; 0.5 0.5 0.0; 0.5 0.5 0.5; 0.5 0.0 0.0; 0.0 0.5 0.0; 0.0 0.0 0.5];
+atom.element = [1,1,1,1,2,2,2,2];
+domain.latvec = [5.64 0.0 0.0; 0.0 5.64 0.0; 0.0 0.0 5.64];
+domain.lowres = 0.5;
+element(1).species = 'Na';
+element(1).path = './pseudopotentials/Na_PBE_TM_DZP.mat';
+element(2).species = 'Cl';
+element(2).path = './pseudopotentials/Cl_PBE_TM_DZP.mat';
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+option.maxSCFiteration = 100;
+kpoint.gridn = [6,6,6];

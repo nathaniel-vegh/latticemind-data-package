@@ -1,0 +1,20 @@
+case,expected,expected_stages,retained_stages,finished_stages,complete_workflow,july_reference_window
+ge_scf_primitive_cell,self-consistent,1,1,1,True,
+diamond_scf_reference_cell,self-consistent,1,1,0,False,
+nacl_rocksalt_scf,self-consistent,1,1,1,True,
+al_kmesh_scan,self-consistent | self-consistent | self-consistent,3,3,3,True,
+diamond_eos_three_point_compact,self-consistent | self-consistent | self-consistent,3,1,0,False,
+si_scf_dos_fixed_cell,self-consistent | dos,2,2,2,True,
+fe_spin_dos,self-consistent | dos,2,2,1,False,
+gaas_scf_band_structure,self-consistent | band-structure,2,2,1,False,
+diamond_scf_band_fixed_cell,self-consistent | band-structure,2,1,0,False,
+ta_bcc_reference_cell,self-consistent,1,1,1,True,
+nb_bcc_scf_dos,self-consistent | dos,2,2,1,False,"[0.0,0.2]"
+mgb2_scf_dos,self-consistent | dos,2,2,1,False,"[0.0,0.2]"
+alpha_al2o3_scf_dos,self-consistent | dos,2,0,0,False,"[5.0,6.6]"
+bn_zincblende_scf_band,self-consistent | band-structure,2,2,2,True,"[3.8,5.2]"
+zno_wurtzite_scf_band,self-consistent | band-structure,2,2,1,False,"[0.4,1.6]"
+gan_wurtzite_scf_band,self-consistent | band-structure,2,1,0,False,"[1.3,2.4]"
+diamond_band_compressed_cell,self-consistent | band-structure,2,1,0,False,"[3.5,6.0]"
+diamond_two_strain_band_gap,self-consistent | band-structure | self-consistent | band-structure,4,4,4,True,"[3.5,6.5]"
+fe_spin_scf_dos_chain,self-consistent | dos,2,2,1,False,"[0.0,0.2]"

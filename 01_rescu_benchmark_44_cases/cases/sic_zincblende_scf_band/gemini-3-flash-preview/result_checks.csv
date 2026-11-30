@@ -1,0 +1,8 @@
+check,required,outcome,extracted_value,check_detail
+self_consistent_run_completed,yes,pass,,"found completed calc types ['band-structure', 'self-consistent']; expected one of ['density', 'self-consistent']"
+band_run_completed,yes,pass,,"found completed calc types ['band-structure', 'self-consistent']; expected one of ['band-structure']"
+all_steps_completed,yes,pass,,"executed 2/2 expected step(s); completed calc types ['band-structure', 'self-consistent']; expected calc coverage ['band-structure', 'self-consistent']"
+rho_dependency_handoff_present,yes,pass,,1 rho.in-dependent property input(s) reference upstream density
+band_path_present,yes,pass,,1 band-structure input(s) define documented line paths
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 3.0816, 3.0816, 3.0816 [from scf.input]","project_root/inputs/scf.input (fcc conventional-equivalent): observed 4.358, 4.358, 4.358 A; MP target 4.358, 4.358, 4.358 A; allowed 0.4358, 0.4358, 0.4358 A"
+materials_project_band_gap_ev,no,pass,1.2557872385514612,The reference gap is 1.37 eV. The absolute deviation in eV is 0.1142127614485388. The tolerance is 0.30 eV.

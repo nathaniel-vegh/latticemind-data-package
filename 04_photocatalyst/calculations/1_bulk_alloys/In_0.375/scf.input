@@ -1,0 +1,39 @@
+LCAO.status = true;
+info.calculationType = 'self-consistent';
+
+% --- output routing ---
+info.savepath = './results/scf';
+info.outfile  = './results/scf/scf.out';
+
+% --- structure (MACE-relaxed) ---
+atom.xyz = 'xyz/bulk_InGaN_x038_4x4x4_mace_relaxed.xyz';
+
+% --- pseudopotentials / NAO basis (TM-DZP) ---
+element(1).species = 'Ga';
+element(1).path    = './Ga_PBE_TM_DZP.mat';
+
+element(2).species = 'In';
+element(2).path    = './In_PBE_TM_DZP.mat';
+
+element(3).species = 'N';
+element(3).path    = './N_PBE_TM_DZP.mat';
+
+% --- lattice vectors (Å) ---
+domain.latvec = [
+  13.290000000000, 0.000000000000, 0.000000000000;
+  6.645000000000, 11.509477616295, 0.000000000000;
+  0.000000000000, 0.000000000000, 21.517000000000
+];
+units.domain.latvec = 'Angstrom';
+units.atom.xyz      = 'Angstrom';
+
+% --- converged grid + kpoints ---
+domain.lowres = 0.16;
+kpoint.gridn  = [1,1,1];
+
+% --- XC ---
+functional.list = {'XC_GGA_X_PBE','XC_GGA_C_PBE'};
+
+% --- misc ---
+eigensolver.emptyBand = 2;
+smi.lwork = 1000000;

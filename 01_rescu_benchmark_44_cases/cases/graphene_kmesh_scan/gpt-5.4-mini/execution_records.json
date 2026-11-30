@@ -1,0 +1,18 @@
+[
+  {
+    "inputs": [
+      "scf_k12121.input",
+      "scf_k18181.input",
+      "scf_k24241.input"
+    ],
+    "expected_outputs_present": false
+  },
+  {
+    "inputs": [
+      "scf_k12121.input",
+      "scf_k18181.input",
+      "scf_k24241.input"
+    ],
+    "expected_outputs_present": true
+  }
+]

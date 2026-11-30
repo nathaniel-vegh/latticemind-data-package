@@ -1,4 +1,0 @@
-system,runs_with_validator_findings,resolved_before_execution_rate,repaired_success_rate,failed_after_repair_rate,prevented_unsafe_execution_rate
-latticemind_full_claude_sonnet_4_6,8,0.0,100.0,0.0,0.0
-latticemind_full_gemini_3_flash_preview,8,0.0,100.0,0.0,0.0
-latticemind_full_gpt_5_4_mini,7,0.0,100.0,0.0,0.0

@@ -1,0 +1,13 @@
+SYSTEM = bcc Nb DOS
+ENCUT = 400
+PREC = Accurate
+EDIFF = 1E-6
+ISMEAR = -5
+SIGMA = 0.05
+IBRION = -1
+NSW = 0
+ISPIN = 1
+ICHARG = 11
+LCHARG = .FALSE.
+LWAVE = .FALSE.
+NEDOS = 2000

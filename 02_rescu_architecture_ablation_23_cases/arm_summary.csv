@@ -1,0 +1,9 @@
+arm,runs,passed,pass_rate_percent,mean_tokens_per_run,total_tokens_divided_by_passes,note
+Full LatticeMind,69,69,100.0,48938,48938,
+Remove documentation,69,58,84.1,20946,24918,
+Remove workflow contract,69,60,87.0,61630,70874,
+Remove validation gate,69,40,58.0,47569,82057,
+Remove validation recovery,69,55,79.7,46177,57931,
+Trial-and-repair baseline,69,49,71.0,72238,101723,includes post-execution repair calls
+Direct LLM with documentation,69,1,1.4,8318,573937,
+Direct LLM without documentation,69,0,0.0,1394,,

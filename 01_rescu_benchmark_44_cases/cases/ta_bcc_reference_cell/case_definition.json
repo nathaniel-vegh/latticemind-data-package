@@ -1,0 +1,183 @@
+{
+  "case_id": "ta_bcc_reference_cell",
+  "group": "total energy",
+  "title": "BCC tantalum reference-cell SCF",
+  "prompt": "Build a reusable PBE self-consistent RESCU workflow for bcc tantalum using the one-atom primitive cell with lattice constant 3.30 A. Save the density so a later property step can reuse it. Keep the setup minimal and solver-ready.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "tutorials/basic_tutorials/numerical_convergence/numerical_convergence"
+  ],
+  "expected_steps": [
+    "self-consistent"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input"
+  ],
+  "tags": [
+    "tantalum",
+    "scf",
+    "density-reuse",
+    "superconducting-metal"
+  ],
+  "reference_checks": [
+    {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "reusable_density_written",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "self_consistent_run_completed",
+    "automatic_metrics": [
+      "self_consistent_run_completed",
+      "reusable_density_written",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 4,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 4,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "self_consistent_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "reusable_density_written",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "self_consistent_run_completed",
+      "reusable_density_written",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "ta_bcc_reference_cell",
+    "template_ids": [
+      "scf"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 4,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 4,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "self_consistent_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "reusable_density_written",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "scientific_rationale": "Single-cell metallic SCF with lattice and electronic-character checks; useful as a low-cost metal baseline.",
+  "primary_reference_metrics": [
+    "self_consistent_run_completed",
+    "reusable_density_written",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-50"
+}

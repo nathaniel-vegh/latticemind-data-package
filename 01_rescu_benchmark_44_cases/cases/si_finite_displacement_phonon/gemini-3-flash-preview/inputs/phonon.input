@@ -1,0 +1,28 @@
+info.calculationType = 'phonon';
+info.savepath = './results/phonon';
+ph.mode = 'phonon';
+ph.supercellDimension = [2 2 2];
+ph.dr = 0.01;
+ph.qpointSympoints = {'G' 'X' 'W' 'K' 'G' 'L' 'U' 'W' 'L' 'K' 'U' 'X'};
+ph.qpointGridn = 96;
+ph.ASR = true;
+ph.plot = true;
+ph.wUnit = 'THz';
+atom.fracxyz = [...
+    0.0 0.0 0.0;
+    0.25 0.25 0.25;
+];
+atom.element = [1 1];
+domain.latvec = [...
+    0.0 2.715 2.715;
+    2.715 0.0 2.715;
+    2.715 2.715 0.0;
+];
+domain.lowres = 0.5;
+units.length = 'Angstrom';
+element(1).species = 'Si';
+element(1).path = './pseudopotentials/Si_PBE_TM_DZP.mat';
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [6 6 6];
+option.maxSCFiteration = 100;

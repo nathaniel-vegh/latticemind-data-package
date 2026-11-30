@@ -1,0 +1,13 @@
+info.calculationType = 'dos';
+info.savepath = './results/graphene_pdos';
+units.dos.range = 'eV';
+units.dos.resolution = 'eV';
+rho.in = './results/graphene_scf';
+kpoint.gridn = [30,30,1];
+kpoint.sampling = 'tetrahedron';
+kpoint.shift = [0.5,0.5,0];
+dos.projl = 1;
+dos.projspecies = 1;
+dos.range = [-5,5];
+dos.resolution = 0.05;
+dos.status = true;

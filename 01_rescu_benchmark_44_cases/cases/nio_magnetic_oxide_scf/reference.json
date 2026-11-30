@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "case_id": "nio_magnetic_oxide_scf",
+  "title": "NiO magnetic-oxide proxy SCF",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "spin_polarized_run_completed": {
+      "metric": "spin_polarized_run_completed",
+      "required": true,
+      "extractor": "spin_polarized_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "magnetic_assumption_documented": {
+      "metric": "magnetic_assumption_documented",
+      "required": true,
+      "extractor": "magnetic_assumption_documented",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "descriptor": {
+        "species_counts": {
+          "Ni": 1,
+          "O": 1
+        },
+        "min_atom_count": 2,
+        "requires_spin_setting": true,
+        "prototype": "rocksalt NiO magnetic oxide proxy"
+      },
+      "units": "structure_descriptor",
+      "signature": "magnetic_assumption_documented"
+    },
+    "spin_seed_present": {
+      "metric": "spin_seed_present",
+      "required": true,
+      "extractor": "spin_seed_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-19009",
+      "materials_project_url": "https://materialsproject.org/materials/mp-19009",
+      "materials_project_material_id": "mp-19009",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        4.1863,
+        4.1863,
+        4.1863
+      ],
+      "tolerance_rel": 0.12,
+      "tolerance_abs": 0.15
+    },
+    "materials_project_magnetic_character": {
+      "metric": "materials_project_magnetic_character",
+      "required": true,
+      "extractor": "materials_project_magnetic_character",
+      "source": "Materials Project summary API, mp-19009",
+      "materials_project_url": "https://materialsproject.org/materials/mp-19009",
+      "materials_project_material_id": "mp-19009",
+      "retrieved": "2026-05-05",
+      "is_magnetic": true,
+      "ordering": "FM"
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-19009",
+    "url": "https://materialsproject.org/materials/mp-19009",
+    "retrieved": "2026-05-05",
+    "label": "rocksalt NiO proxy for original Cr2O3 magnetic oxide",
+    "comparability": "proxy_material_for_execution_hardening",
+    "fields": {
+      "material_id": "mp-19009",
+      "formula_pretty": "NiO",
+      "band_gap": 2.300899999999999,
+      "is_metal": false,
+      "is_magnetic": true,
+      "ordering": "FM",
+      "total_magnetization": 2.0000001,
+      "energy_above_hull": 0.0,
+      "is_stable": true,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": null,
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.5.0"
+      },
+      "lattice": {
+        "a": 2.9601883503857622,
+        "b": 2.9601871416285945,
+        "c": 2.96018743,
+        "alpha": 59.99999688923313,
+        "beta": 60.000010396943715,
+        "gamma": 60.000000186924105,
+        "volume": 18.34183362776642
+      },
+      "conventional_lattice": {
+        "a": 4.1863375874188264,
+        "b": 4.1863375874188264,
+        "c": 4.1863375874188264,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 73.36733451107861
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

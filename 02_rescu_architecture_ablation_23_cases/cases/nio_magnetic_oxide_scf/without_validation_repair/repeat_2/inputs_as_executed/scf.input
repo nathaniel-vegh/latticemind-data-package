@@ -1,0 +1,33 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+units.length = 'Angstrom';
+units.element.CoulombEnergyU = 'ev';
+domain.latvec = [...
+    4.1705 2.08525 2.08525;
+    2.08525 4.1705 2.08525;
+    2.08525 2.08525 4.1705;
+];
+domain.lowres = 0.3;
+atom.fracxyz = [...
+    0.0 0.0 0.0;
+    0.25 0.25 0.25;
+    0.5 0.5 0.5;
+    0.75 0.75 0.75;
+];
+atom.element = [1 2 1 2];
+atom.magmom = [2.0,0.0,-2.0,0.0];
+element(1).species = 'Ni';
+element(1).path = './pseudopotentials/Ni_PBE_TM_DZP.mat';
+element(1).CoulombEnergyUd = 6.2;
+element(2).species = 'O';
+element(2).path = './pseudopotentials/O_PBE_TM_DZP.mat';
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+functional.includeU = 1;
+spin.type = 'collinear';
+kpoint.gridn = [3 3 3];
+LCAO.status = true;
+symmetry.spacesymmetry = false;
+symmetry.pointsymmetry = false;
+symmetry.timereversal = false;
+option.maxSCFiteration = 100;

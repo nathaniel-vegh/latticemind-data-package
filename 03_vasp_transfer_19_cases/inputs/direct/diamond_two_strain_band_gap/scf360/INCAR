@@ -1,0 +1,4 @@
+ISPIN = 1
+ICHARG = 2
+GGA = PE
+LCHARG = .TRUE.

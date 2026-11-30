@@ -1,0 +1,60 @@
+{
+  "monoclinic_structure_preserved": {
+    "metric": "structure_motif",
+    "value": {
+      "species_counts": {
+        "Hf": 4,
+        "O": 8
+      },
+      "atom_count": 12,
+      "lattice_lengths_angstrom": [
+        5.12,
+        5.18,
+        5.289827365283294
+      ],
+      "has_2d_vacuum_axis": false,
+      "has_spin_setting": false
+    },
+    "units": "descriptor",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": ""
+  },
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          5.12,
+          5.18,
+          5.289827365283294
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          5.1199999971827195,
+          5.179999997149704,
+          5.289827362372566
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          5.1199999971827195,
+          5.179999997149704,
+          5.289827362372566
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 3
+  }
+}

@@ -1,0 +1,11 @@
+info.calculationType = 'self-consistent'
+info.savepath = './results/scf'
+functional.list = {'XC_GGA_X_PBE','XC_GGA_C_PBE'}
+encut = 520
+prec = Accurate
+ediff = 1E-6
+ismear = 0
+sigma = 0.05
+ispin = 1
+lcharg = .TRUE.
+lwave = .FALSE.

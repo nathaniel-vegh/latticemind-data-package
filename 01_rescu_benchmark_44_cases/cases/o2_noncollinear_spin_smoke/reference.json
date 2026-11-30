@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "case_id": "o2_noncollinear_spin_smoke",
+  "title": "O2 noncollinear spin smoke SCF",
+  "created": "2026-05-05",
+  "reference_status": "literature_backed_objective_policy",
+  "source": "NIST Chemistry WebBook SRD 69 diatomic constants for O2 plus local workflow-oracle checks; no Materials Project molecular target is used.",
+  "metrics": {
+    "noncollinear_run_completed": {
+      "metric": "noncollinear_run_completed",
+      "required": true,
+      "extractor": "noncollinear_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "spin_seed_present": {
+      "metric": "spin_seed_present",
+      "required": true,
+      "extractor": "spin_seed_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "noncollinear_setup_present": {
+      "metric": "noncollinear_setup_present",
+      "required": true,
+      "extractor": "noncollinear_setup_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "molecular_bond_length_angstrom": {
+      "metric": "molecular_bond_length_angstrom",
+      "required": true,
+      "extractor": "molecular_bond_length_angstrom",
+      "source": "NIST Chemistry WebBook SRD 69, constants of diatomic molecules for oxygen, O2 X 3Sigma_g^- equilibrium distance r_e",
+      "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Units=SI&Mask=1000#Diatomic",
+      "target_value": 1.20752,
+      "target_bond_length_angstrom": 1.20752,
+      "tolerance_abs": 0.08,
+      "units": "Angstrom",
+      "signature": "shortest O-O distance parsed from generated RESCU atom.xyz/atom.fracxyz coordinates"
+    }
+  },
+  "updated": "2026-05-05",
+  "molecular_reference": {
+    "label": "isolated O2 noncollinear spin smoke test",
+    "comparability": "workflow_oracle_no_materials_project_target",
+    "formula": "O2",
+    "target_bond_length_angstrom": 1.20752,
+    "target_bond_length_source": "NIST Chemistry WebBook SRD 69 reports O2 X 3Sigma_g^- r_e = 1.20752 Angstrom.",
+    "spin_state": "X 3Sigma_g^- triplet ground state",
+    "spin_context": "O2 is a magnetic triplet molecule; this benchmark checks RESCU non-collinear vector-spin setup and execution plus a literature-backed bond-length target, not high-accuracy molecular spectroscopy."
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

@@ -1,0 +1,8 @@
+check,required,outcome,extracted_value,check_detail
+three_runs_completed,yes,pass,,executed 3/3 required run(s)
+energy_order_stable,yes,pass,-3.39519,"observed 0.33440543; target range [0.0, 250.0]"
+all_steps_completed,yes,pass,,"executed 3/3 expected step(s); completed calc types ['self-consistent', 'self-consistent', 'self-consistent']; expected calc coverage ['self-consistent', 'self-consistent', 'self-consistent']"
+separate_scan_outputs_present,yes,pass,,unique info.savepath values 3/3
+kpoint_scan_variation_present,yes,pass,,unique kpoint.gridn values 3/3
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 2.4600, 2.4600, 20.0000 [from scf_k12121.input]","project_root/inputs/scf_k12121.input: observed 2.46, 2.46 A; MP target 2.467, 2.467 A; allowed 0.2467, 0.2467 A"
+materials_project_electronic_character,yes,pass,"band_gap=0 eV, dos_at_fermi=None","MP classifies material as metallic; band-preferred gap=0.0 (dos gap=0.0), DOS@EF=None; thresholds gap<=0.30, DOS@EF>=1e-06"

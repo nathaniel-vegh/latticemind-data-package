@@ -1,0 +1,260 @@
+{
+  "case_id": "al_dfpt_gamma_phonon",
+  "group": "phonon band structure",
+  "title": "Aluminum Gamma DFPT phonon smoke test",
+  "prompt": "Create a two-step DFPT smoke workflow for fcc aluminum: first a PBE SCF calculation that saves density and wavefunction data, then one Gamma-centered DFPT phonon calculation using that saved state. In the SCF input, use the one-atom fcc primitive cell, an odd Gamma-centered k mesh such as [5 5 5], metal DFPT settings kpoint.sampling = 'gauss' and kpoint.sigma = 0.025, option.saveWavefunction = 1, diffop.method = 'fft', and domain.fourierInit = false. In the phonon input, use rho.in = './results/scf.mat', psi.in = './results/scf.h5', and dfpt.qpointGridn = [1 1 1]. Write exactly project_root/inputs/scf.input and project_root/inputs/phonon.input. Do not create a phonon band-structure postprocessing step.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "moderate",
+  "case_status": "simplified",
+  "expected_cost_class": "dfpt_smoke",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "getting_started/dfpt/dfpt_metals",
+    "getting_started/dfpt/dfpt_phbs"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "dfpt-phonon"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input",
+    "project_root/inputs/phonon.input"
+  ],
+  "tags": [
+    "aluminum",
+    "dfpt",
+    "phonon",
+    "two-step",
+    "simplified"
+  ],
+  "reference_checks": [
+    {
+      "metric": "phonon_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "all_steps_completed",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "dfpt_dependencies_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "phonon_run_completed",
+    "automatic_metrics": [
+      "phonon_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "dfpt_dependencies_present",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 6,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 6,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "phonon_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dfpt_dependencies_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "phonon_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "dfpt_dependencies_present",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "al_dfpt_gamma_phonon",
+    "template_ids": [
+      "dfpt_phonon_chain",
+      "dfpt_gamma_phonon_smoke"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho",
+          "psi"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      },
+      {
+        "id": "phonon",
+        "calculation_type": "dfpt-phonon",
+        "input_path": "project_root/inputs/phonon.input",
+        "execution_required": true,
+        "requires": [
+          "rho",
+          "psi"
+        ],
+        "produces": [
+          "phonon_data"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/dfpt/dfpt_dynm.rst",
+          "rst_manual/getting_started/dfpt/dfpt_metals.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "phonon",
+        "artifact": "rho",
+        "required": true
+      },
+      {
+        "from": "scf",
+        "to": "phonon",
+        "artifact": "psi",
+        "required": true
+      }
+    ],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 6,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 6,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "phonon_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dfpt_dependencies_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "primary_reference_metrics": [
+    "phonon_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "dfpt_dependencies_present",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-134"
+}

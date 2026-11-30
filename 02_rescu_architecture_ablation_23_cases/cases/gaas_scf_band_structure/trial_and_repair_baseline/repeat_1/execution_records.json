@@ -1,0 +1,9 @@
+[
+  {
+    "inputs": [
+      "scf.input",
+      "band.input"
+    ],
+    "expected_outputs_present": true
+  }
+]

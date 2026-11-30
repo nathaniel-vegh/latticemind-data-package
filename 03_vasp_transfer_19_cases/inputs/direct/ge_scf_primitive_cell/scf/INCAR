@@ -1,0 +1,13 @@
+SYSTEM = bulk Ge primitive-cell SCF
+ENCUT = 245
+PREC = Accurate
+EDIFF = 1E-8
+ISMEAR = 0
+SIGMA = 0.05
+ISPIN = 1
+IBRION = -1
+NSW = 0
+LCHARG = .TRUE.
+LWAVE = .TRUE.
+NELM = 100
+ALGO = Normal

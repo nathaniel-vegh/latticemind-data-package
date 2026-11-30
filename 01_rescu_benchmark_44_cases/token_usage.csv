@@ -1,0 +1,133 @@
+model,case_id,agent_tokens
+GPT-5.4-mini,al_dfpt_gamma_phonon,61865
+GPT-5.4-mini,al_kmesh_scan,133178
+GPT-5.4-mini,alpha_al2o3_primitive_scf,40499
+GPT-5.4-mini,alpha_al2o3_scf_dos,53293
+GPT-5.4-mini,bn_zincblende_scf_band,54399
+GPT-5.4-mini,carbon_scf_plus_potential,49901
+GPT-5.4-mini,catio3_perovskite_scf,37944
+GPT-5.4-mini,cdse_zincblende_scf_dos,51096
+GPT-5.4-mini,diamond_band_compressed_cell,50902
+GPT-5.4-mini,diamond_eos_three_point,102549
+GPT-5.4-mini,diamond_eos_three_point_compact,108867
+GPT-5.4-mini,diamond_scf_band_fixed_cell,50693
+GPT-5.4-mini,diamond_scf_reference_cell,38498
+GPT-5.4-mini,diamond_two_strain_band_gap,146092
+GPT-5.4-mini,fe_spin_dos,51011
+GPT-5.4-mini,fe_spin_scf_dos_chain,51049
+GPT-5.4-mini,gaas_scf_band_structure,51161
+GPT-5.4-mini,gan_wurtzite_scf_band,51914
+GPT-5.4-mini,ge_scf_primitive_cell,38588
+GPT-5.4-mini,graphene_band_dos_chain,64151
+GPT-5.4-mini,graphene_kmesh_scan,39740
+GPT-5.4-mini,graphene_pdos_pi_window,50169
+GPT-5.4-mini,graphene_scf_vacuum_cell,38535
+GPT-5.4-mini,hfo2_monoclinic_scf,38126
+GPT-5.4-mini,inse_layered_scf,38616
+GPT-5.4-mini,licl_rocksalt_scf,37977
+GPT-5.4-mini,mgb2_scf_dos,51867
+GPT-5.4-mini,mgo_eos_three_point,104242
+GPT-5.4-mini,nacl_rocksalt_scf,52310
+GPT-5.4-mini,nb_bcc_scf_dos,76592
+GPT-5.4-mini,nbse2_layered_scf_dos,51691
+GPT-5.4-mini,nio_magnetic_oxide_scf,63093
+GPT-5.4-mini,o2_noncollinear_spin_smoke,47542
+GPT-5.4-mini,pbse_rocksalt_scf_dos,50627
+GPT-5.4-mini,pbtio3_tetragonal_scf,51637
+GPT-5.4-mini,si_finite_displacement_phonon,59805
+GPT-5.4-mini,si_kmesh_scan,100849
+GPT-5.4-mini,si_lcao_scf_primitive,37747
+GPT-5.4-mini,si_scf_dos_fixed_cell,50643
+GPT-5.4-mini,sige_ordered8_relax,44958
+GPT-5.4-mini,sige_ordered8_scf_dos,98457
+GPT-5.4-mini,sio2_alpha_quartz_scf,51940
+GPT-5.4-mini,ta_bcc_reference_cell,38367
+GPT-5.4-mini,zno_wurtzite_scf_band,50925
+Gemini 3 Flash Preview,al_dfpt_gamma_phonon,349435
+Gemini 3 Flash Preview,al_kmesh_scan,239245
+Gemini 3 Flash Preview,alpha_al2o3_primitive_scf,100763
+Gemini 3 Flash Preview,alpha_al2o3_scf_dos,179352
+Gemini 3 Flash Preview,bn_zincblende_scf_band,177700
+Gemini 3 Flash Preview,carbon_scf_plus_potential,120622
+Gemini 3 Flash Preview,catio3_perovskite_scf,37907
+Gemini 3 Flash Preview,cdse_zincblende_scf_dos,113830
+Gemini 3 Flash Preview,diamond_band_compressed_cell,68728
+Gemini 3 Flash Preview,diamond_eos_three_point,405567
+Gemini 3 Flash Preview,diamond_eos_three_point_compact,252872
+Gemini 3 Flash Preview,diamond_scf_band_fixed_cell,54274
+Gemini 3 Flash Preview,diamond_scf_reference_cell,37973
+Gemini 3 Flash Preview,diamond_two_strain_band_gap,418869
+Gemini 3 Flash Preview,fe_spin_dos,73047
+Gemini 3 Flash Preview,fe_spin_scf_dos_chain,187949
+Gemini 3 Flash Preview,gaas_scf_band_structure,115928
+Gemini 3 Flash Preview,gan_wurtzite_scf_band,190356
+Gemini 3 Flash Preview,ge_scf_primitive_cell,98627
+Gemini 3 Flash Preview,graphene_band_dos_chain,192029
+Gemini 3 Flash Preview,graphene_kmesh_scan,306416
+Gemini 3 Flash Preview,graphene_pdos_pi_window,175291
+Gemini 3 Flash Preview,graphene_scf_vacuum_cell,98608
+Gemini 3 Flash Preview,hfo2_monoclinic_scf,107586
+Gemini 3 Flash Preview,inse_layered_scf,188417
+Gemini 3 Flash Preview,licl_rocksalt_scf,37819
+Gemini 3 Flash Preview,mgb2_scf_dos,176902
+Gemini 3 Flash Preview,mgo_eos_three_point,369977
+Gemini 3 Flash Preview,nacl_rocksalt_scf,39029
+Gemini 3 Flash Preview,nb_bcc_scf_dos,62716
+Gemini 3 Flash Preview,nbse2_layered_scf_dos,69193
+Gemini 3 Flash Preview,nio_magnetic_oxide_scf,158577
+Gemini 3 Flash Preview,o2_noncollinear_spin_smoke,109461
+Gemini 3 Flash Preview,pbse_rocksalt_scf_dos,55484
+Gemini 3 Flash Preview,pbtio3_tetragonal_scf,108743
+Gemini 3 Flash Preview,si_finite_displacement_phonon,139174
+Gemini 3 Flash Preview,si_kmesh_scan,409785
+Gemini 3 Flash Preview,si_lcao_scf_primitive,39623
+Gemini 3 Flash Preview,si_scf_dos_fixed_cell,144662
+Gemini 3 Flash Preview,sige_ordered8_relax,155160
+Gemini 3 Flash Preview,sige_ordered8_scf_dos,103657
+Gemini 3 Flash Preview,sio2_alpha_quartz_scf,129817
+Gemini 3 Flash Preview,ta_bcc_reference_cell,98630
+Gemini 3 Flash Preview,zno_wurtzite_scf_band,126834
+Claude Sonnet 4.6,al_dfpt_gamma_phonon,66713
+Claude Sonnet 4.6,al_kmesh_scan,128040
+Claude Sonnet 4.6,alpha_al2o3_primitive_scf,40942
+Claude Sonnet 4.6,alpha_al2o3_scf_dos,0
+Claude Sonnet 4.6,bn_zincblende_scf_band,55892
+Claude Sonnet 4.6,carbon_scf_plus_potential,59824
+Claude Sonnet 4.6,catio3_perovskite_scf,48125
+Claude Sonnet 4.6,cdse_zincblende_scf_dos,63752
+Claude Sonnet 4.6,diamond_band_compressed_cell,54476
+Claude Sonnet 4.6,diamond_eos_three_point,147001
+Claude Sonnet 4.6,diamond_eos_three_point_compact,104811
+Claude Sonnet 4.6,diamond_scf_band_fixed_cell,54819
+Claude Sonnet 4.6,diamond_scf_reference_cell,39085
+Claude Sonnet 4.6,diamond_two_strain_band_gap,187775
+Claude Sonnet 4.6,fe_spin_dos,54674
+Claude Sonnet 4.6,fe_spin_scf_dos_chain,0
+Claude Sonnet 4.6,gaas_scf_band_structure,55701
+Claude Sonnet 4.6,gan_wurtzite_scf_band,0
+Claude Sonnet 4.6,ge_scf_primitive_cell,39783
+Claude Sonnet 4.6,graphene_band_dos_chain,69837
+Claude Sonnet 4.6,graphene_kmesh_scan,174574
+Claude Sonnet 4.6,graphene_pdos_pi_window,55278
+Claude Sonnet 4.6,graphene_scf_vacuum_cell,39421
+Claude Sonnet 4.6,hfo2_monoclinic_scf,59724
+Claude Sonnet 4.6,inse_layered_scf,89444
+Claude Sonnet 4.6,licl_rocksalt_scf,48600
+Claude Sonnet 4.6,mgb2_scf_dos,0
+Claude Sonnet 4.6,mgo_eos_three_point,213148
+Claude Sonnet 4.6,nacl_rocksalt_scf,0
+Claude Sonnet 4.6,nb_bcc_scf_dos,54097
+Claude Sonnet 4.6,nbse2_layered_scf_dos,0
+Claude Sonnet 4.6,nio_magnetic_oxide_scf,77461
+Claude Sonnet 4.6,o2_noncollinear_spin_smoke,51062
+Claude Sonnet 4.6,pbse_rocksalt_scf_dos,64109
+Claude Sonnet 4.6,pbtio3_tetragonal_scf,48734
+Claude Sonnet 4.6,si_finite_displacement_phonon,74127
+Claude Sonnet 4.6,si_kmesh_scan,129254
+Claude Sonnet 4.6,si_lcao_scf_primitive,39067
+Claude Sonnet 4.6,si_scf_dos_fixed_cell,54203
+Claude Sonnet 4.6,sige_ordered8_relax,74748
+Claude Sonnet 4.6,sige_ordered8_scf_dos,118920
+Claude Sonnet 4.6,sio2_alpha_quartz_scf,84328
+Claude Sonnet 4.6,ta_bcc_reference_cell,38921
+Claude Sonnet 4.6,zno_wurtzite_scf_band,0

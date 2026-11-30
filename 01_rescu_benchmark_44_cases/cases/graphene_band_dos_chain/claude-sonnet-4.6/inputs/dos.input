@@ -1,0 +1,9 @@
+info.calculationType = 'dos';
+info.savepath = './results/dos';
+units.energy = 'eV';
+rho.in = 'parents/run_e32f7ccc2ae674d2bce6365e/density';
+kpoint.gridn = [24,24,1];
+kpoint.sampling = 'tetrahedron';
+kpoint.shift = [0.5,0.5,0];
+dos.range = [-10,10];
+dos.resolution = 0.01;

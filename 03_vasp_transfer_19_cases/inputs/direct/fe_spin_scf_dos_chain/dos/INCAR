@@ -1,0 +1,16 @@
+# DOS using charge density from SCF
+SYSTEM = bcc Fe DOS
+ENCUT = 520
+PREC = Accurate
+EDIFF = 1E-6
+ISMEAR = -5
+SIGMA = 0.05
+NSW = 0
+IBRION = -1
+ISPIN = 2
+ICHARG = 11
+LCHARG = .FALSE.
+LWAVE = .FALSE.
+NEDOS = 2000
+LORBIT = 11
+ALGO = Normal

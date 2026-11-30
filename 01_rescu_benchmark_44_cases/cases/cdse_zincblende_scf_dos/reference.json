@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "case_id": "cdse_zincblende_scf_dos",
+  "title": "Zinc-blende CdSe SCF plus DOS",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "self_consistent_run_completed": {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "extractor": "self_consistent_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "dos_run_completed": {
+      "metric": "dos_run_completed",
+      "required": true,
+      "extractor": "dos_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "all_steps_completed": {
+      "metric": "all_steps_completed",
+      "required": true,
+      "extractor": "all_steps_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "rho_dependency_handoff_present": {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "extractor": "rho_dependency_handoff_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "dos_configuration_present": {
+      "metric": "dos_configuration_present",
+      "required": true,
+      "extractor": "dos_configuration_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-2691",
+      "materials_project_url": "https://materialsproject.org/materials/mp-2691",
+      "materials_project_material_id": "mp-2691",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        4.342,
+        4.342,
+        4.342
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    },
+    "materials_project_band_gap_ev": {
+      "metric": "materials_project_band_gap_ev",
+      "required": false,
+      "extractor": "materials_project_band_gap_ev",
+      "source": "Materials Project summary API, mp-2691",
+      "materials_project_url": "https://materialsproject.org/materials/mp-2691",
+      "materials_project_material_id": "mp-2691",
+      "retrieved": "2026-05-05",
+      "target_value": 0.5096,
+      "units": "eV",
+      "is_metal": false,
+      "preferred_gap_source": "dos",
+      "tolerance_abs": 0.30
+    }
+  },
+  "updated": "2026-05-08",
+  "materials_project": {
+    "material_id": "mp-2691",
+    "url": "https://materialsproject.org/materials/mp-2691",
+    "retrieved": "2026-05-05",
+    "label": "zinc-blende CdSe",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-2691",
+      "formula_pretty": "CdSe",
+      "band_gap": 0.5096,
+      "is_metal": false,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 0.0,
+      "energy_above_hull": 0.000553682500001,
+      "is_stable": false,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "F-43m",
+        "hall": null,
+        "number": 216,
+        "point_group": "-43m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.5.0"
+      },
+      "lattice": {
+        "a": 4.342020118267332,
+        "b": 4.342019108842718,
+        "c": 4.34201861,
+        "alpha": 59.999996061755425,
+        "beta": 60.000003664099175,
+        "gamma": 59.999990229456074,
+        "volume": 57.88422347057727
+      },
+      "conventional_lattice": {
+        "a": 6.14054239711744,
+        "b": 6.14054239711744,
+        "c": 6.14054239711744,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 231.53689388233067
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

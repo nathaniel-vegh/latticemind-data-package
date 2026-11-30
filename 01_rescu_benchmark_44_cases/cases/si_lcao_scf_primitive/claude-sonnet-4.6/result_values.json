@@ -1,0 +1,48 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.839589821842953,
+          3.839589821842953,
+          3.839589821842953
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          5.43,
+          5.43,
+          5.43
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.8395898197302176,
+          3.8395898197302176,
+          3.8395898197302176
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.8395898197302176,
+          3.8395898197302176,
+          3.8395898197302176
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 4
+  }
+}

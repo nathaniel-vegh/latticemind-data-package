@@ -1,0 +1,8 @@
+check,required,outcome,extracted_value,check_detail
+dirac_region_feature_present,yes,pass,dos_at_fermi=0 states/eV; band_gap=0.2167 eV,"DOS@EF=0.0; band_gap=0.21667081640211916; thresholds DOS<=0.001, gap<=0.05"
+all_steps_completed,yes,pass,,"executed 3/3 expected step(s); completed calc types ['band-structure', 'dos', 'self-consistent']; expected calc coverage ['band-structure', 'dos', 'self-consistent']"
+rho_dependency_handoff_present,yes,pass,,2 rho.in-dependent property input(s) reference upstream density
+band_path_present,yes,pass,,1 band-structure input(s) define documented line paths
+dos_configuration_present,yes,pass,,1 DOS/PDOS input(s) define documented sampling and energy controls
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 2.4600, 2.4600, 20.0000 [from scf.input]","project_root/inputs/scf.input: observed 2.46, 2.46 A; MP target 2.467, 2.467 A; allowed 0.2467, 0.2467 A"
+materials_project_electronic_character,yes,pass,"band_gap=0.216671 eV, dos_at_fermi=0 states/eV","MP classifies material as metallic; band-preferred gap=0.21667081640211916 (dos gap=0.43021510802563334), DOS@EF=0.0; thresholds gap<=0.30, DOS@EF>=1e-06"

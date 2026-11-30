@@ -1,0 +1,4 @@
+check,required,outcome,extracted_value,check_detail
+self_consistent_run_completed,yes,pass,,"found completed calc types ['self-consistent']; expected one of ['density', 'self-consistent']"
+reusable_density_written,yes,pass,,density-like output artifact present
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 5.1400, 5.1400, 5.1400 [from scf.input]","project_root/inputs/scf.input: observed 5.14, 5.14, 5.14 A; MP target 5.084, 5.084, 5.084 A; allowed 0.5084, 0.5084, 0.5084 A"

@@ -1,0 +1,33 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+units.length = 'Angstrom';
+atom.xyz = [...
+    0.0 0.0 0.0;
+    1.569 2.7178 1.8;
+    0.0 0.0 2.7;
+    1.569 2.7178 0.0;
+    0.0 1.5524 1.8;
+    1.569 4.2702 2.7;
+    0.0 1.5524 0.0;
+    1.569 4.2702 1.8;
+    0.0 1.5524 2.7;
+];
+atom.element = [1 2 2 1 2 1 2 1 2];
+element(1).species = 'Si';
+element(1).path = './pseudopotentials/Si_PBE_TM_DZP.mat';
+element(2).species = 'O';
+element(2).path = './pseudopotentials/O_PBE_TM_DZP.mat';
+domain.latvec = [...
+    4.91 0.0 0.0;
+    -2.455 4.252719 0.0;
+    0.0 0.0 5.4;
+];
+domain.lowres = 0.25;
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [6 6 6];
+diffop.method = 'fft';
+symmetry.spacesymmetry = true;
+symmetry.timereversal = true;
+option.savedensity = true;
+option.maxSCFiteration = 100;

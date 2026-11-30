@@ -1,0 +1,97 @@
+{
+  "case_id": "diamond_two_strain_band_gap",
+  "group": "solver-agnostic (VASP)",
+  "title": "Two-strain diamond SCF plus band comparison",
+  "prompt": "Set up two fixed diamond strain points for band-gap comparison. For a = 3.54 A and a = 3.60 A, write one SCF input and one band-structure input using the saved density from that point. Use distinct savepaths and a standard diamond/FCC band path.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/advanced_tutorials/vbm/vbm"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "band-structure",
+    "self-consistent",
+    "band-structure"
+  ],
+  "tags": [
+    "diamond",
+    "band-structure",
+    "strain",
+    "two-step",
+    "simplified",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF -> BAND x2 · multi-instance band study"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "diamond_two_strain_band_gap",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "vbm_strain_scan"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf_1",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "band_1",
+        "calculation_type": "band-structure",
+        "execution_required": true
+      },
+      {
+        "id": "scf_2",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "band_2",
+        "calculation_type": "band-structure",
+        "execution_required": true
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf_1",
+        "to": "band_1"
+      },
+      {
+        "from": "scf_2",
+        "to": "band_2"
+      }
+    ]
+  },
+  "scientific_rationale": "Two fixed strain points still test structure-property sensitivity and band-path handoff without requiring VBM trend postprocessing.",
+  "primary_reference_metrics": [
+    "band_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "band_path_present",
+    "materials_project_lattice_match"
+  ],
+  "diagnostic_reference_metrics": [
+    "materials_project_band_gap_ev"
+  ],
+  "mp_reference_id": "mp-66",
+  "expected_files": []
+}

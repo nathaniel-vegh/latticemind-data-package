@@ -1,0 +1,82 @@
+{
+  "case_id": "fe_spin_scf_dos_chain",
+  "group": "solver-agnostic (VASP)",
+  "title": "Spin-polarized iron SCF plus DOS",
+  "prompt": "Create a two-step collinear spin workflow for bcc iron: first a spin-polarized SCF calculation with explicit Fe magnetic moments and saved density, then a DOS calculation using that saved density. Do not create a band-structure input.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "getting_started/spin/spin_col",
+    "getting_started/dos/dos_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "dos"
+  ],
+  "tags": [
+    "iron",
+    "spin",
+    "dos",
+    "two-step",
+    "simplified",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF -> DOS · spin-polarized chain"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "fe_spin_scf_dos_chain",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "scf_plus_dos"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "dos",
+        "calculation_type": "dos",
+        "execution_required": true
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "dos"
+      }
+    ]
+  },
+  "primary_reference_metrics": [
+    "spin_polarized_run_completed",
+    "dos_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "dos_configuration_present",
+    "spin_seed_present",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character",
+    "materials_project_magnetic_character"
+  ],
+  "mp_reference_id": "mp-13",
+  "expected_files": []
+}

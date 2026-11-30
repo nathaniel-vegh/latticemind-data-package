@@ -1,0 +1,105 @@
+{
+  "case_id": "si_finite_displacement_phonon",
+  "group": "phonon band structure",
+  "title": "Silicon finite-displacement phonon dispersion",
+  "prompt": "Create a finite-displacement (frozen-phonon) workflow for bulk silicon in the two-atom diamond primitive cell with lattice constant 5.43 A. Use PBE, a 2x2x2 phonon supercell, a finite-displacement step of 0.01 A, and compute the phonon band structure along a short Gamma-X q-path. Write exactly project_root/inputs/phonon.input with ph.mode = 'phonon'. This is a single self-contained finite-displacement phonon calculation; do not add a separate SCF step and do not use DFPT.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "moderate",
+  "case_status": "keep",
+  "expected_cost_class": "fd_phonon_smoke",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "getting_started/phonon/phonon_bands",
+    "getting_started/phonon/phonon_basics"
+  ],
+  "expected_steps": [
+    "phonon"
+  ],
+  "expected_files": [
+    "project_root/inputs/phonon.input"
+  ],
+  "tags": [
+    "silicon",
+    "phonon",
+    "finite-displacement",
+    "frozen-phonon",
+    "dispersion"
+  ],
+  "reference_checks": [
+    {
+      "metric": "phonon_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "all_steps_completed",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "phonon_run_completed",
+    "automatic_metrics": [
+      "phonon_run_completed",
+      "all_steps_completed",
+      "materials_project_lattice_match"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "phonon_run_completed",
+      "all_steps_completed",
+      "materials_project_lattice_match"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "si_finite_displacement_phonon",
+    "template_ids": [
+      "finite_displacement_phonon"
+    ],
+    "expected_instances": [
+      {
+        "id": "phonon",
+        "calculation_type": "phonon",
+        "input_path": "project_root/inputs/phonon.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "phonon_data"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/getting_started/phonon/phonon.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [],
+    "allowed_continuation_artifacts": [],
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    }
+  },
+  "scientific_rationale": "A finite-displacement silicon phonon dispersion complements the DFPT phonon case, covering both phonon methods the framework supports.",
+  "primary_reference_metrics": [
+    "phonon_run_completed",
+    "all_steps_completed",
+    "materials_project_lattice_match"
+  ],
+  "mp_reference_id": "mp-149"
+}

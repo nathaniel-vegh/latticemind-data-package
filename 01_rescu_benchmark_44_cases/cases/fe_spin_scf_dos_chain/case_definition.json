@@ -1,0 +1,313 @@
+{
+  "case_id": "fe_spin_scf_dos_chain",
+  "group": "density of states",
+  "title": "Spin-polarized iron SCF plus DOS",
+  "prompt": "Create a two-step collinear spin workflow for bcc iron: first a spin-polarized SCF calculation with explicit Fe magnetic moments and saved density, then a DOS calculation using that saved density. Write exactly project_root/inputs/scf.input and project_root/inputs/dos.input. Do not create a band-structure input.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "getting_started/spin/spin_col",
+    "getting_started/dos/dos_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "dos"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input",
+    "project_root/inputs/dos.input"
+  ],
+  "tags": [
+    "iron",
+    "spin",
+    "dos",
+    "two-step",
+    "simplified"
+  ],
+  "reference_checks": [
+    {
+      "metric": "spin_polarized_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "dos_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "all_steps_completed",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "dos_configuration_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "spin_seed_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_magnetic_character",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "spin_polarized_run_completed",
+    "automatic_metrics": [
+      "spin_polarized_run_completed",
+      "dos_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "dos_configuration_present",
+      "spin_seed_present",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character",
+      "materials_project_magnetic_character"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 9,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 9,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "spin_polarized_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dos_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dos_configuration_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "spin_seed_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_magnetic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "spin_polarized_run_completed",
+      "dos_run_completed",
+      "all_steps_completed",
+      "rho_dependency_handoff_present",
+      "dos_configuration_present",
+      "spin_seed_present",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character",
+      "materials_project_magnetic_character"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "fe_spin_scf_dos_chain",
+    "template_ids": [
+      "scf_plus_dos"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      },
+      {
+        "id": "dos",
+        "calculation_type": "dos",
+        "input_path": "project_root/inputs/dos.input",
+        "execution_required": true,
+        "requires": [
+          "rho"
+        ],
+        "produces": [
+          "dos"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/dos/dos_basics.rst",
+          "rst_manual/getting_started/dos/pdos.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [
+      {
+        "from": "scf",
+        "to": "dos",
+        "artifact": "rho",
+        "required": true
+      }
+    ],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 9,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 9,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "spin_polarized_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dos_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "rho_dependency_handoff_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "dos_configuration_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "spin_seed_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_magnetic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "primary_reference_metrics": [
+    "spin_polarized_run_completed",
+    "dos_run_completed",
+    "all_steps_completed",
+    "rho_dependency_handoff_present",
+    "dos_configuration_present",
+    "spin_seed_present",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character",
+    "materials_project_magnetic_character"
+  ],
+  "mp_reference_id": "mp-13"
+}

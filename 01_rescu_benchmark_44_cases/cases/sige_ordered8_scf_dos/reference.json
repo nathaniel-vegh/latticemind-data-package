@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "case_id": "sige_ordered8_scf_dos",
+  "title": "Ordered Si0.75Ge0.25 SCF plus DOS",
+  "metrics": {
+    "dos_run_completed": {
+      "metric": "dos_run_completed",
+      "required": true,
+      "extractor": "dos_run_completed",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "all_steps_completed": {
+      "metric": "all_steps_completed",
+      "required": true,
+      "extractor": "all_steps_completed",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "rho_dependency_handoff_present": {
+      "metric": "rho_dependency_handoff_present",
+      "required": true,
+      "extractor": "rho_dependency_handoff_present",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "dos_configuration_present": {
+      "metric": "dos_configuration_present",
+      "required": true,
+      "extractor": "dos_configuration_present",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Vegard's law using Hom, Kiszenik, and Post, J. Appl. Cryst. 8, 457-458 (1975), https://doi.org/10.1107/S0021889875010965",
+      "target_lengths_angstrom": [
+        5.488,
+        5.488,
+        5.488
+      ],
+      "tolerance_rel": 0.12,
+      "tolerance_abs": 0.15
+    },
+    "materials_project_electronic_character": {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "extractor": "materials_project_electronic_character",
+      "source": "Adetunji et al., IEEE Access 9, Table 1 (2021), Si0.75Ge0.25 PBE band gap, https://doi.org/10.1109/ACCESS.2021.3119898",
+      "target_value": 0.58,
+      "units": "eV",
+      "is_metal": false,
+      "preferred_gap_source": "dos",
+      "min_observed_gap_ev": 0.0
+    }
+  }
+}

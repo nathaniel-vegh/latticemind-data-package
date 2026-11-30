@@ -1,0 +1,205 @@
+{
+  "case_id": "nio_magnetic_oxide_scf",
+  "group": "magnetic ground state",
+  "title": "NiO magnetic-oxide proxy SCF",
+  "prompt": "Set up a single-step collinear-spin PBE SCF calculation for rocksalt NiO using exactly the two-atom fcc primitive cell derived from conventional cubic a = 4.1863 A: domain.latvec = [0 2.09317 2.09317; 2.09317 0 2.09317; 2.09317 2.09317 0] so each primitive vector length is about 2.9602 A. Use those 2.09317 A off-diagonal latvec entries directly; do not halve them to 1.48 A. Put Ni at fractional [0 0 0], O at fractional [0.5 0.5 0.5], and atom.element = [1 2]. Use spin.type = 'collinear', a nonzero initial Ni moment and zero O moment, small kpoint.gridn such as [3 3 3], domain.lowres around 0.30, and exactly project_root/inputs/scf.input. This is a single fixed-cell workflow: do not create a lattice scan, do not create a2.96.input or any a*.input files, do not include DFT+U, DOS, or an antiferromagnetic supercell search.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "getting_started/spin/spin_col",
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax"
+  ],
+  "expected_steps": [
+    "self-consistent"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf.input"
+  ],
+  "tags": [
+    "nickel-oxide",
+    "nio",
+    "magnetic-oxide",
+    "spin",
+    "scf",
+    "simplified"
+  ],
+  "reference_checks": [
+    {
+      "metric": "spin_polarized_run_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "magnetic_assumption_documented",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "spin_seed_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_magnetic_character",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "spin_polarized_run_completed",
+    "automatic_metrics": [
+      "spin_polarized_run_completed",
+      "magnetic_assumption_documented",
+      "spin_seed_present",
+      "materials_project_lattice_match",
+      "materials_project_magnetic_character"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 5,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 5,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "spin_polarized_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "magnetic_assumption_documented",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "spin_seed_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_magnetic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "spin_polarized_run_completed",
+      "magnetic_assumption_documented",
+      "spin_seed_present",
+      "materials_project_lattice_match",
+      "materials_project_magnetic_character"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "nio_magnetic_oxide_scf",
+    "template_ids": [
+      "scf"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 5,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 5,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "spin_polarized_run_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "magnetic_assumption_documented",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "spin_seed_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_magnetic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "primary_reference_metrics": [
+    "spin_polarized_run_completed",
+    "magnetic_assumption_documented",
+    "spin_seed_present",
+    "materials_project_lattice_match",
+    "materials_project_magnetic_character"
+  ],
+  "mp_reference_id": "mp-19009"
+}

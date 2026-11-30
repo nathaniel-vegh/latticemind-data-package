@@ -1,0 +1,22 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+atom.fracxyz = [...
+    0 0 0;
+];
+atom.element = [1];
+atom.magmom = [2.2];
+domain.latvec = [...
+    -1.433 1.433 1.433;
+    1.433 -1.433 1.433;
+    1.433 1.433 -1.433;
+];
+domain.lowres = 0.3;
+element(1).species = 'Fe';
+element(1).path = './pseudopotentials/Fe_PBE_TM_DZP.mat';
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [12 12 12];
+kpoint.sampling = 'tetrahedron+blochl';
+spin.type = 'collinear';
+units.length = 'Angstrom';
+option.maxSCFiteration = 100;

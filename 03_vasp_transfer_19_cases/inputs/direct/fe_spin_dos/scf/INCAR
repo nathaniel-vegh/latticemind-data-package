@@ -1,0 +1,12 @@
+SYSTEM = bcc Fe spin-polarized SCF
+ENCUT = 520
+PREC = Accurate
+EDIFF = 1E-6
+ISMEAR = 1
+SIGMA = 0.2
+ISPIN = 2
+MAGMOM = 2*3.0
+IBRION = -1
+NSW = 0
+LCHARG = .TRUE.
+LWAVE = .TRUE.

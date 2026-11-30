@@ -1,0 +1,8 @@
+info.calculationType = 'dos';
+info.savepath = './results/dos';
+rho.in = './results/scf';
+kpoint.gridn = [12,12,12];
+kpoint.sampling = 'tetrahedron';
+kpoint.shift = [0.5,0.5,0.5];
+dos.range = [-0.3674932217565499,0.3674932217565499];
+dos.resolution = 0.0003674932217565499;

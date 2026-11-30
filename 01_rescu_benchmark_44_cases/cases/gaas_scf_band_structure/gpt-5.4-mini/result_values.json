@@ -1,0 +1,76 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.9951533137039936,
+          3.9951533137039936,
+          3.9951533137039936
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          5.6499999999999995,
+          5.6499999999999995,
+          5.6499999999999995
+        ]
+      },
+      {
+        "source": "project_root/results/band.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.9951533115056597,
+          3.9951533115056597,
+          3.9951533115056597
+        ]
+      },
+      {
+        "source": "project_root/results/band.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.9951533115056597,
+          3.9951533115056597,
+          3.9951533115056597
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.9951533115056597,
+          3.9951533115056597,
+          3.9951533115056597
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.9951533115056597,
+          3.9951533115056597,
+          3.9951533115056597
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 6
+  },
+  "materials_project_band_gap_ev": {
+    "metric": "materials_project_band_gap_ev",
+    "value": 0.2999893253798689,
+    "units": "eV",
+    "source_file": "project_root/results/band.mat",
+    "confidence": 1.0,
+    "failure_reason": "",
+    "dataset": "band/bandGap",
+    "preferred_gap_source": "band_or_scf"
+  }
+}

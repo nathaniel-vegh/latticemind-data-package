@@ -1,0 +1,5 @@
+info.calculationType = 'band-structure';
+info.savepath = './results/strain_1_band';
+rho.in = './results/strain_1_scf';
+kpoint.gridn = 128;
+kpoint.type = 'line';

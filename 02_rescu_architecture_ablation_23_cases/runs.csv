@@ -1,0 +1,553 @@
+arm,case_id,repeat,outcome,execution_success,generated_inputs,executed_inputs,validation_repair_cycles,harness_edits_before_execution,agent_tokens_input,agent_tokens_output,agent_tokens_total
+Full LatticeMind,al_dfpt_gamma_phonon,1,pass,yes,2,2,0,4,57981,3895,61876
+Full LatticeMind,al_dfpt_gamma_phonon,2,pass,yes,2,2,0,3,50500,2885,53385
+Full LatticeMind,al_dfpt_gamma_phonon,3,pass,yes,2,2,0,3,50843,2697,53540
+Full LatticeMind,al_kmesh_scan,1,pass,yes,3,3,0,3,36398,3534,39932
+Full LatticeMind,al_kmesh_scan,2,pass,yes,3,3,0,3,29294,2671,31965
+Full LatticeMind,al_kmesh_scan,3,pass,yes,3,3,0,3,36421,3300,39721
+Full LatticeMind,aln_wurtzite_scf_band,1,pass,yes,2,2,0,0,48305,3662,51967
+Full LatticeMind,aln_wurtzite_scf_band,2,pass,yes,2,2,0,0,40987,3145,44132
+Full LatticeMind,aln_wurtzite_scf_band,3,pass,yes,2,2,0,0,40954,3364,44318
+Full LatticeMind,carbon_scf_plus_potential,1,pass,yes,2,2,0,0,46934,3003,49937
+Full LatticeMind,carbon_scf_plus_potential,2,pass,yes,2,2,0,0,40484,2652,43136
+Full LatticeMind,carbon_scf_plus_potential,3,pass,yes,2,2,0,0,40537,2579,43116
+Full LatticeMind,catio3_perovskite_scf,1,pass,yes,1,1,0,0,59913,3906,63819
+Full LatticeMind,catio3_perovskite_scf,2,pass,yes,1,1,0,0,28510,2336,30846
+Full LatticeMind,catio3_perovskite_scf,3,pass,yes,1,1,0,0,28556,2340,30896
+Full LatticeMind,diamond_eos_three_point_compact,1,pass,yes,3,3,0,3,98727,8107,106834
+Full LatticeMind,diamond_eos_three_point_compact,2,pass,yes,3,3,0,3,92885,7884,100769
+Full LatticeMind,diamond_eos_three_point_compact,3,pass,yes,3,3,0,3,97178,9147,106325
+Full LatticeMind,diamond_scf_reference_cell,1,pass,yes,1,1,0,0,35944,2337,38281
+Full LatticeMind,diamond_scf_reference_cell,2,pass,yes,1,1,0,0,28924,2014,30938
+Full LatticeMind,diamond_scf_reference_cell,3,pass,yes,1,1,0,0,28927,2153,31080
+Full LatticeMind,fe_spin_dos,1,pass,yes,2,2,0,0,47303,2838,50141
+Full LatticeMind,fe_spin_dos,2,pass,yes,2,2,0,0,41016,2984,44000
+Full LatticeMind,fe_spin_dos,3,pass,yes,2,2,0,0,40898,2783,43681
+Full LatticeMind,gaas_scf_band_structure,1,pass,yes,2,2,0,0,47780,3715,51495
+Full LatticeMind,gaas_scf_band_structure,2,pass,yes,2,2,0,0,41168,3161,44329
+Full LatticeMind,gaas_scf_band_structure,3,pass,yes,2,2,0,0,66219,4108,70327
+Full LatticeMind,ge_scf_primitive_cell,1,pass,yes,1,1,0,0,36129,2592,38721
+Full LatticeMind,ge_scf_primitive_cell,2,pass,yes,1,1,0,0,29075,2130,31205
+Full LatticeMind,ge_scf_primitive_cell,3,pass,yes,1,1,0,0,29135,2390,31525
+Full LatticeMind,graphene_pdos_pi_window,1,pass,yes,2,2,0,0,47457,3309,50766
+Full LatticeMind,graphene_pdos_pi_window,2,pass,yes,2,2,0,0,41077,3024,44101
+Full LatticeMind,graphene_pdos_pi_window,3,pass,yes,2,2,0,0,41027,3070,44097
+Full LatticeMind,hfo2_monoclinic_scf,1,pass,yes,1,1,0,0,47511,3584,51095
+Full LatticeMind,hfo2_monoclinic_scf,2,pass,yes,1,1,0,0,28587,2351,30938
+Full LatticeMind,hfo2_monoclinic_scf,3,pass,yes,1,1,0,0,40744,2950,43694
+Full LatticeMind,inse_layered_scf,1,pass,yes,1,1,0,0,35963,2806,38769
+Full LatticeMind,inse_layered_scf,2,pass,yes,1,1,0,0,35961,2704,38665
+Full LatticeMind,inse_layered_scf,3,pass,yes,1,1,0,0,35869,2810,38679
+Full LatticeMind,mgb2_scf_dos,1,pass,yes,2,2,0,0,48172,3449,51621
+Full LatticeMind,mgb2_scf_dos,2,pass,yes,2,2,0,0,40954,3038,43992
+Full LatticeMind,mgb2_scf_dos,3,pass,yes,2,2,0,0,40963,3070,44033
+Full LatticeMind,nacl_rocksalt_scf,1,pass,yes,1,1,0,0,36467,2594,39061
+Full LatticeMind,nacl_rocksalt_scf,2,pass,yes,1,1,0,0,29184,2242,31426
+Full LatticeMind,nacl_rocksalt_scf,3,pass,yes,1,1,0,0,29277,2404,31681
+Full LatticeMind,nbse2_layered_scf_dos,1,pass,yes,2,2,0,0,48341,3484,51825
+Full LatticeMind,nbse2_layered_scf_dos,2,pass,yes,2,2,0,0,41086,3012,44098
+Full LatticeMind,nbse2_layered_scf_dos,3,pass,yes,2,2,0,0,41115,3277,44392
+Full LatticeMind,nio_magnetic_oxide_scf,1,pass,yes,1,1,1,0,59016,3914,62930
+Full LatticeMind,nio_magnetic_oxide_scf,2,pass,yes,1,1,1,0,58990,4136,63126
+Full LatticeMind,nio_magnetic_oxide_scf,3,pass,yes,1,1,1,0,72785,4318,77103
+Full LatticeMind,si_finite_displacement_phonon,1,pass,yes,1,1,1,1,96846,7739,104585
+Full LatticeMind,si_finite_displacement_phonon,2,pass,yes,1,1,1,1,79260,6656,85916
+Full LatticeMind,si_finite_displacement_phonon,3,pass,yes,1,1,1,0,48714,3483,52197
+Full LatticeMind,si_lcao_scf_primitive,1,pass,yes,1,1,0,0,35385,2546,37931
+Full LatticeMind,si_lcao_scf_primitive,2,pass,yes,1,1,0,0,29088,2235,31323
+Full LatticeMind,si_lcao_scf_primitive,3,pass,yes,1,1,0,0,29071,2196,31267
+Full LatticeMind,si_scf_dos_fixed_cell,1,pass,yes,2,2,0,0,47601,3036,50637
+Full LatticeMind,si_scf_dos_fixed_cell,2,pass,yes,2,2,0,0,40729,2553,43282
+Full LatticeMind,si_scf_dos_fixed_cell,3,pass,yes,2,2,0,0,40899,2786,43685
+Full LatticeMind,sige_ordered8_relax,1,pass,yes,1,1,0,0,51404,4475,55879
+Full LatticeMind,sige_ordered8_relax,2,pass,yes,1,1,0,0,33886,3354,37240
+Full LatticeMind,sige_ordered8_relax,3,pass,yes,1,1,0,0,56461,4136,60597
+Full LatticeMind,sio2_alpha_quartz_scf,1,pass,yes,1,1,1,0,67044,5102,72146
+Full LatticeMind,sio2_alpha_quartz_scf,2,pass,yes,1,1,0,0,53099,3895,56994
+Full LatticeMind,sio2_alpha_quartz_scf,3,pass,yes,1,1,0,0,40810,3422,44232
+Full LatticeMind,ta_bcc_reference_cell,1,pass,yes,1,1,0,0,36198,2222,38420
+Full LatticeMind,ta_bcc_reference_cell,2,pass,yes,1,1,0,0,28920,2085,31005
+Full LatticeMind,ta_bcc_reference_cell,3,pass,yes,1,1,0,0,28898,2155,31053
+Remove documentation,al_dfpt_gamma_phonon,1,pass,yes,2,2,0,4,19229,2911,22140
+Remove documentation,al_dfpt_gamma_phonon,2,pass,yes,2,2,0,3,18923,2922,21845
+Remove documentation,al_dfpt_gamma_phonon,3,pass,yes,2,2,0,3,19139,2939,22078
+Remove documentation,al_kmesh_scan,1,pass,yes,3,3,0,3,50387,8397,58784
+Remove documentation,al_kmesh_scan,2,pass,yes,3,3,0,3,41126,8069,49195
+Remove documentation,al_kmesh_scan,3,pass,yes,3,3,0,3,40642,7664,48306
+Remove documentation,aln_wurtzite_scf_band,1,pass,yes,2,2,0,0,16189,3304,19493
+Remove documentation,aln_wurtzite_scf_band,2,pass,yes,2,2,0,0,16201,3002,19203
+Remove documentation,aln_wurtzite_scf_band,3,pass,yes,2,2,0,0,16204,3131,19335
+Remove documentation,carbon_scf_plus_potential,1,pass,yes,2,2,0,0,15669,2476,18145
+Remove documentation,carbon_scf_plus_potential,2,pass,yes,2,2,0,0,15593,2489,18082
+Remove documentation,carbon_scf_plus_potential,3,pass,yes,2,2,0,0,15670,2253,17923
+Remove documentation,catio3_perovskite_scf,1,pass,yes,1,1,0,0,10469,2154,12623
+Remove documentation,catio3_perovskite_scf,2,pass,yes,1,1,0,0,10449,2106,12555
+Remove documentation,catio3_perovskite_scf,3,pass,yes,1,1,0,0,10534,2276,12810
+Remove documentation,diamond_eos_three_point_compact,1,pass,yes,3,3,0,3,40868,7330,48198
+Remove documentation,diamond_eos_three_point_compact,2,pass,yes,3,3,0,3,43100,7607,50707
+Remove documentation,diamond_eos_three_point_compact,3,pass,yes,3,3,0,3,57717,7387,65104
+Remove documentation,diamond_scf_reference_cell,1,pass,yes,1,1,0,0,11324,1751,13075
+Remove documentation,diamond_scf_reference_cell,2,pass,yes,1,1,0,0,11361,1814,13175
+Remove documentation,diamond_scf_reference_cell,3,pass,yes,1,1,0,0,11344,1912,13256
+Remove documentation,fe_spin_dos,1,pass,yes,2,2,0,0,16191,2743,18934
+Remove documentation,fe_spin_dos,2,pass,yes,2,2,0,0,16125,2611,18736
+Remove documentation,fe_spin_dos,3,pass,yes,2,2,0,0,16281,2974,19255
+Remove documentation,gaas_scf_band_structure,1,pass,yes,2,2,0,0,16253,3078,19331
+Remove documentation,gaas_scf_band_structure,2,pass,yes,2,2,0,0,16291,3144,19435
+Remove documentation,gaas_scf_band_structure,3,pass,yes,2,2,0,0,16367,2820,19187
+Remove documentation,ge_scf_primitive_cell,1,pass,yes,1,1,0,0,10970,1805,12775
+Remove documentation,ge_scf_primitive_cell,2,pass,yes,1,1,0,0,11003,1944,12947
+Remove documentation,ge_scf_primitive_cell,3,pass,yes,1,1,0,0,10994,2030,13024
+Remove documentation,graphene_pdos_pi_window,1,pass,yes,2,2,0,0,16230,2796,19026
+Remove documentation,graphene_pdos_pi_window,2,pass,yes,2,2,0,0,16230,2742,18972
+Remove documentation,graphene_pdos_pi_window,3,pass,yes,2,2,0,0,16121,2778,18899
+Remove documentation,hfo2_monoclinic_scf,1,pass,yes,1,1,0,0,17250,3360,20610
+Remove documentation,hfo2_monoclinic_scf,2,pass,yes,1,1,0,0,15811,2793,18604
+Remove documentation,hfo2_monoclinic_scf,3,pass,yes,1,1,0,0,11327,2693,14020
+Remove documentation,inse_layered_scf,1,pass,yes,1,1,0,0,10393,2086,12479
+Remove documentation,inse_layered_scf,2,pass,yes,1,1,0,0,10415,2174,12589
+Remove documentation,inse_layered_scf,3,fail,no,1,0,0,0,31948,5166,37114
+Remove documentation,mgb2_scf_dos,1,pass,yes,2,2,0,0,16118,2859,18977
+Remove documentation,mgb2_scf_dos,2,fail,no,2,0,0,0,16096,2909,19005
+Remove documentation,mgb2_scf_dos,3,pass,yes,2,2,0,0,4920,314,5234
+Remove documentation,nacl_rocksalt_scf,1,pass,yes,1,1,0,0,10996,2076,13072
+Remove documentation,nacl_rocksalt_scf,2,pass,yes,1,1,0,0,10976,2005,12981
+Remove documentation,nacl_rocksalt_scf,3,pass,yes,1,1,0,0,10994,2054,13048
+Remove documentation,nbse2_layered_scf_dos,1,fail,no,2,0,0,0,54464,6865,61329
+Remove documentation,nbse2_layered_scf_dos,2,pass,yes,2,2,0,0,16327,2955,19282
+Remove documentation,nbse2_layered_scf_dos,3,pass,yes,2,2,0,0,16296,2722,19018
+Remove documentation,nio_magnetic_oxide_scf,1,fail,yes,1,1,1,0,14251,3064,17315
+Remove documentation,nio_magnetic_oxide_scf,2,fail,yes,1,1,1,0,14386,3514,17900
+Remove documentation,nio_magnetic_oxide_scf,3,fail,yes,1,1,1,0,14382,3122,17504
+Remove documentation,si_finite_displacement_phonon,1,pass,yes,1,1,1,0,16024,3560,19584
+Remove documentation,si_finite_displacement_phonon,2,fail,no,1,0,1,0,16100,3780,19880
+Remove documentation,si_finite_displacement_phonon,3,pass,yes,1,1,1,0,15967,3166,19133
+Remove documentation,si_lcao_scf_primitive,1,pass,yes,1,1,0,0,16845,2145,18990
+Remove documentation,si_lcao_scf_primitive,2,pass,yes,1,1,0,0,10986,1799,12785
+Remove documentation,si_lcao_scf_primitive,3,pass,yes,1,1,0,0,10987,1702,12689
+Remove documentation,si_scf_dos_fixed_cell,1,pass,yes,2,2,0,0,16063,2253,18316
+Remove documentation,si_scf_dos_fixed_cell,2,pass,yes,2,2,0,0,16036,2399,18435
+Remove documentation,si_scf_dos_fixed_cell,3,fail,no,2,0,0,0,16124,2391,18515
+Remove documentation,sige_ordered8_relax,1,fail,no,1,0,0,0,8545,2734,11279
+Remove documentation,sige_ordered8_relax,2,fail,no,1,0,0,0,9540,3380,12920
+Remove documentation,sige_ordered8_relax,3,fail,no,1,0,0,0,13126,3485,16611
+Remove documentation,sio2_alpha_quartz_scf,1,pass,yes,1,1,0,0,21458,3741,25199
+Remove documentation,sio2_alpha_quartz_scf,2,pass,yes,1,1,0,0,10434,2409,12843
+Remove documentation,sio2_alpha_quartz_scf,3,pass,yes,1,1,0,0,21774,3874,25648
+Remove documentation,ta_bcc_reference_cell,1,pass,yes,1,1,0,0,11329,1857,13186
+Remove documentation,ta_bcc_reference_cell,2,pass,yes,1,1,0,0,17321,2118,19439
+Remove documentation,ta_bcc_reference_cell,3,pass,yes,1,1,0,0,11342,1814,13156
+Remove workflow contract,al_dfpt_gamma_phonon,1,pass,yes,2,2,0,8,75410,6596,82006
+Remove workflow contract,al_dfpt_gamma_phonon,2,pass,yes,2,2,0,7,76589,6223,82812
+Remove workflow contract,al_dfpt_gamma_phonon,3,pass,yes,2,2,0,7,76495,6046,82541
+Remove workflow contract,al_kmesh_scan,1,pass,yes,3,3,0,4,78096,7341,85437
+Remove workflow contract,al_kmesh_scan,2,pass,yes,3,3,0,4,79895,8560,88455
+Remove workflow contract,al_kmesh_scan,3,pass,yes,3,3,0,4,71124,6650,77774
+Remove workflow contract,aln_wurtzite_scf_band,1,pass,yes,2,2,0,0,58332,6392,64724
+Remove workflow contract,aln_wurtzite_scf_band,2,pass,yes,2,2,0,0,58314,6596,64910
+Remove workflow contract,aln_wurtzite_scf_band,3,pass,yes,2,2,0,0,58347,6499,64846
+Remove workflow contract,carbon_scf_plus_potential,1,pass,yes,2,2,0,0,62944,5507,68451
+Remove workflow contract,carbon_scf_plus_potential,2,pass,yes,2,2,0,0,56520,5009,61529
+Remove workflow contract,carbon_scf_plus_potential,3,pass,yes,2,2,0,0,56621,4659,61280
+Remove workflow contract,catio3_perovskite_scf,1,pass,yes,1,1,0,0,49379,5474,54853
+Remove workflow contract,catio3_perovskite_scf,2,pass,yes,1,1,0,0,42242,4903,47145
+Remove workflow contract,catio3_perovskite_scf,3,pass,yes,1,1,0,0,42243,4996,47239
+Remove workflow contract,diamond_eos_three_point_compact,1,pass,yes,3,3,0,4,82656,6674,89330
+Remove workflow contract,diamond_eos_three_point_compact,2,pass,yes,3,3,0,4,76627,6693,83320
+Remove workflow contract,diamond_eos_three_point_compact,3,pass,yes,3,3,0,4,75540,6338,81878
+Remove workflow contract,diamond_scf_reference_cell,1,pass,yes,1,1,0,0,42451,4324,46775
+Remove workflow contract,diamond_scf_reference_cell,2,pass,yes,1,1,0,0,42519,3582,46101
+Remove workflow contract,diamond_scf_reference_cell,3,pass,yes,1,1,0,0,42748,4065,46813
+Remove workflow contract,fe_spin_dos,1,pass,yes,2,2,0,0,63821,5934,69755
+Remove workflow contract,fe_spin_dos,2,pass,yes,2,2,0,0,57991,5470,63461
+Remove workflow contract,fe_spin_dos,3,pass,yes,2,2,0,0,57528,5642,63170
+Remove workflow contract,gaas_scf_band_structure,1,pass,yes,2,2,0,0,64835,6462,71297
+Remove workflow contract,gaas_scf_band_structure,2,pass,yes,2,2,0,0,58080,5397,63477
+Remove workflow contract,gaas_scf_band_structure,3,pass,yes,2,2,0,0,58215,6210,64425
+Remove workflow contract,ge_scf_primitive_cell,1,pass,yes,1,1,0,0,50013,4656,54669
+Remove workflow contract,ge_scf_primitive_cell,2,pass,yes,1,1,0,0,42943,4464,47407
+Remove workflow contract,ge_scf_primitive_cell,3,pass,yes,1,1,0,0,42801,4277,47078
+Remove workflow contract,graphene_pdos_pi_window,1,pass,yes,2,2,0,0,64567,5835,70402
+Remove workflow contract,graphene_pdos_pi_window,2,pass,yes,2,2,0,0,58142,5531,63673
+Remove workflow contract,graphene_pdos_pi_window,3,pass,yes,2,2,0,0,57922,6127,64049
+Remove workflow contract,hfo2_monoclinic_scf,1,pass,yes,1,1,0,0,49424,4868,54292
+Remove workflow contract,hfo2_monoclinic_scf,2,pass,yes,1,1,0,0,42119,3876,45995
+Remove workflow contract,hfo2_monoclinic_scf,3,pass,yes,1,1,0,0,42285,5016,47301
+Remove workflow contract,inse_layered_scf,1,pass,yes,1,1,0,0,49335,5213,54548
+Remove workflow contract,inse_layered_scf,2,pass,yes,1,1,0,0,54564,4681,59245
+Remove workflow contract,inse_layered_scf,3,pass,yes,1,1,0,0,54064,5645,59709
+Remove workflow contract,mgb2_scf_dos,1,pass,yes,2,2,0,0,65217,6584,71801
+Remove workflow contract,mgb2_scf_dos,2,pass,yes,2,2,0,0,57807,5812,63619
+Remove workflow contract,mgb2_scf_dos,3,pass,yes,2,2,0,0,82937,6024,88961
+Remove workflow contract,nacl_rocksalt_scf,1,pass,yes,1,1,0,0,50639,4512,55151
+Remove workflow contract,nacl_rocksalt_scf,2,pass,yes,1,1,0,0,43564,5077,48641
+Remove workflow contract,nacl_rocksalt_scf,3,pass,yes,1,1,0,0,43584,4728,48312
+Remove workflow contract,nbse2_layered_scf_dos,1,pass,yes,2,2,0,0,66091,6818,72909
+Remove workflow contract,nbse2_layered_scf_dos,2,pass,yes,2,2,0,0,58894,6465,65359
+Remove workflow contract,nbse2_layered_scf_dos,3,pass,yes,2,2,0,0,58574,6222,64796
+Remove workflow contract,nio_magnetic_oxide_scf,1,fail,yes,1,1,1,0,75103,6984,82087
+Remove workflow contract,nio_magnetic_oxide_scf,2,fail,yes,1,1,1,0,68131,6023,74154
+Remove workflow contract,nio_magnetic_oxide_scf,3,fail,yes,1,1,1,0,68285,6356,74641
+Remove workflow contract,si_finite_displacement_phonon,1,fail,no,0,0,1,0,31282,2997,34279
+Remove workflow contract,si_finite_displacement_phonon,2,fail,no,0,0,1,0,24358,2624,26982
+Remove workflow contract,si_finite_displacement_phonon,3,fail,no,0,0,1,0,24358,2670,27028
+Remove workflow contract,si_lcao_scf_primitive,1,pass,yes,1,1,0,0,42821,4392,47213
+Remove workflow contract,si_lcao_scf_primitive,2,pass,yes,1,1,0,0,42844,4601,47445
+Remove workflow contract,si_lcao_scf_primitive,3,pass,yes,1,1,0,0,42954,4578,47532
+Remove workflow contract,si_scf_dos_fixed_cell,1,pass,yes,2,2,0,0,63945,4677,68622
+Remove workflow contract,si_scf_dos_fixed_cell,2,pass,yes,2,2,0,0,57140,4236,61376
+Remove workflow contract,si_scf_dos_fixed_cell,3,pass,yes,2,2,0,0,57459,4742,62201
+Remove workflow contract,sige_ordered8_relax,1,fail,no,1,0,0,1,55494,6153,61647
+Remove workflow contract,sige_ordered8_relax,2,fail,no,1,0,0,1,48291,6046,54337
+Remove workflow contract,sige_ordered8_relax,3,fail,no,1,0,0,1,59754,6057,65811
+Remove workflow contract,sio2_alpha_quartz_scf,1,pass,yes,1,1,0,0,74246,7098,81344
+Remove workflow contract,sio2_alpha_quartz_scf,2,pass,yes,1,1,0,0,55129,6602,61731
+Remove workflow contract,sio2_alpha_quartz_scf,3,pass,yes,1,1,0,0,55744,6006,61750
+Remove workflow contract,ta_bcc_reference_cell,1,pass,yes,1,1,0,0,42389,4603,46992
+Remove workflow contract,ta_bcc_reference_cell,2,pass,yes,1,1,0,0,42460,4276,46736
+Remove workflow contract,ta_bcc_reference_cell,3,pass,yes,1,1,0,0,42481,4340,46821
+Remove validation gate,al_dfpt_gamma_phonon,1,pass,yes,2,2,0,5,58160,3873,62033
+Remove validation gate,al_dfpt_gamma_phonon,2,fail,no,2,0,0,7,50803,2716,53519
+Remove validation gate,al_dfpt_gamma_phonon,3,fail,no,2,0,0,7,50655,3334,53989
+Remove validation gate,al_kmesh_scan,1,pass,yes,3,3,0,7,36628,3420,40048
+Remove validation gate,al_kmesh_scan,2,fail,no,3,0,0,7,29673,3183,32856
+Remove validation gate,al_kmesh_scan,3,fail,no,0,0,0,0,47364,6548,53912
+Remove validation gate,aln_wurtzite_scf_band,1,pass,yes,2,2,0,1,41221,3018,44239
+Remove validation gate,aln_wurtzite_scf_band,2,fail,yes,2,2,0,1,41189,3239,44428
+Remove validation gate,aln_wurtzite_scf_band,3,pass,yes,2,2,0,1,41086,3247,44333
+Remove validation gate,carbon_scf_plus_potential,1,pass,yes,2,2,0,1,47189,2918,50107
+Remove validation gate,carbon_scf_plus_potential,2,pass,yes,2,2,0,1,40685,2467,43152
+Remove validation gate,carbon_scf_plus_potential,3,pass,yes,2,2,0,1,40715,2657,43372
+Remove validation gate,catio3_perovskite_scf,1,pass,yes,1,1,0,1,35826,2634,38460
+Remove validation gate,catio3_perovskite_scf,2,pass,yes,1,1,0,3,45355,5701,51056
+Remove validation gate,catio3_perovskite_scf,3,fail,no,1,0,0,1,28823,2277,31100
+Remove validation gate,diamond_eos_three_point_compact,1,pass,yes,3,3,0,10,72972,7423,80395
+Remove validation gate,diamond_eos_three_point_compact,2,pass,yes,3,3,0,10,56235,7237,63472
+Remove validation gate,diamond_eos_three_point_compact,3,pass,yes,3,3,0,10,55020,7036,62056
+Remove validation gate,diamond_scf_reference_cell,1,pass,yes,1,1,0,1,29141,2039,31180
+Remove validation gate,diamond_scf_reference_cell,2,pass,yes,1,1,0,1,29158,2410,31568
+Remove validation gate,diamond_scf_reference_cell,3,pass,yes,1,1,0,1,29185,2162,31347
+Remove validation gate,fe_spin_dos,1,pass,yes,2,2,0,1,47649,3770,51419
+Remove validation gate,fe_spin_dos,2,pass,yes,2,2,0,1,41221,3132,44353
+Remove validation gate,fe_spin_dos,3,pass,yes,2,2,0,0,41180,3161,44341
+Remove validation gate,gaas_scf_band_structure,1,fail,no,2,0,0,1,48111,3540,51651
+Remove validation gate,gaas_scf_band_structure,2,pass,yes,2,2,0,1,41456,2885,44341
+Remove validation gate,gaas_scf_band_structure,3,fail,no,1,0,0,0,60982,5414,66396
+Remove validation gate,ge_scf_primitive_cell,1,pass,yes,1,1,0,1,36418,2984,39402
+Remove validation gate,ge_scf_primitive_cell,2,pass,yes,1,1,0,1,29425,2524,31949
+Remove validation gate,ge_scf_primitive_cell,3,pass,yes,1,1,0,1,29335,2066,31401
+Remove validation gate,graphene_pdos_pi_window,1,pass,yes,2,2,0,1,47505,3271,50776
+Remove validation gate,graphene_pdos_pi_window,2,fail,no,2,0,0,1,41449,3088,44537
+Remove validation gate,graphene_pdos_pi_window,3,fail,no,2,0,0,1,41315,3092,44407
+Remove validation gate,hfo2_monoclinic_scf,1,fail,no,1,0,0,1,35676,2807,38483
+Remove validation gate,hfo2_monoclinic_scf,2,pass,yes,1,1,0,1,28842,2497,31339
+Remove validation gate,hfo2_monoclinic_scf,3,pass,yes,1,1,0,1,29014,2884,31898
+Remove validation gate,inse_layered_scf,1,pass,yes,1,1,0,1,36212,2937,39149
+Remove validation gate,inse_layered_scf,2,pass,yes,1,1,0,1,28784,2202,30986
+Remove validation gate,inse_layered_scf,3,fail,yes,1,1,0,1,28892,2425,31317
+Remove validation gate,mgb2_scf_dos,1,fail,yes,2,2,0,1,48473,3588,52061
+Remove validation gate,mgb2_scf_dos,2,fail,no,1,0,0,0,60123,5096,65219
+Remove validation gate,mgb2_scf_dos,3,fail,yes,2,2,0,1,41152,2954,44106
+Remove validation gate,nacl_rocksalt_scf,1,pass,yes,1,1,0,1,36739,2974,39713
+Remove validation gate,nacl_rocksalt_scf,2,pass,yes,1,1,0,1,29410,2315,31725
+Remove validation gate,nacl_rocksalt_scf,3,pass,yes,1,1,0,2,46668,5338,52006
+Remove validation gate,nbse2_layered_scf_dos,1,fail,no,2,0,0,1,48622,3512,52134
+Remove validation gate,nbse2_layered_scf_dos,2,fail,no,2,0,0,1,41127,3194,44321
+Remove validation gate,nbse2_layered_scf_dos,3,fail,no,2,0,0,1,41378,3378,44756
+Remove validation gate,nio_magnetic_oxide_scf,1,fail,no,1,0,0,1,59013,3797,62810
+Remove validation gate,nio_magnetic_oxide_scf,2,pass,yes,1,1,0,1,52088,3476,55564
+Remove validation gate,nio_magnetic_oxide_scf,3,pass,yes,1,1,0,1,52234,3681,55915
+Remove validation gate,si_finite_displacement_phonon,1,pass,yes,1,1,0,1,63856,6201,70057
+Remove validation gate,si_finite_displacement_phonon,2,pass,yes,1,1,0,1,56668,5566,62234
+Remove validation gate,si_finite_displacement_phonon,3,fail,no,1,0,0,1,56748,6000,62748
+Remove validation gate,si_lcao_scf_primitive,1,pass,yes,1,1,0,1,29364,2462,31826
+Remove validation gate,si_lcao_scf_primitive,2,pass,yes,1,1,0,1,29367,2420,31787
+Remove validation gate,si_lcao_scf_primitive,3,pass,yes,1,1,0,1,29378,2454,31832
+Remove validation gate,si_scf_dos_fixed_cell,1,fail,no,1,0,0,0,66858,5014,71872
+Remove validation gate,si_scf_dos_fixed_cell,2,fail,no,2,0,0,1,40864,2698,43562
+Remove validation gate,si_scf_dos_fixed_cell,3,fail,no,1,0,0,0,60349,5070,65419
+Remove validation gate,sige_ordered8_relax,1,fail,no,1,0,0,1,65367,7231,72598
+Remove validation gate,sige_ordered8_relax,2,fail,no,1,0,0,1,48491,3989,52480
+Remove validation gate,sige_ordered8_relax,3,fail,no,0,0,0,0,64228,6475,70703
+Remove validation gate,sio2_alpha_quartz_scf,1,fail,no,1,0,0,2,60417,6360,66777
+Remove validation gate,sio2_alpha_quartz_scf,2,fail,no,1,0,0,1,53608,5726,59334
+Remove validation gate,sio2_alpha_quartz_scf,3,fail,no,1,0,0,1,53528,6480,60008
+Remove validation gate,ta_bcc_reference_cell,1,pass,yes,1,1,0,1,29136,2112,31248
+Remove validation gate,ta_bcc_reference_cell,2,pass,yes,1,1,0,1,29288,1911,31199
+Remove validation gate,ta_bcc_reference_cell,3,pass,yes,1,1,0,1,29189,2305,31494
+Remove validation recovery,al_dfpt_gamma_phonon,1,pass,yes,2,2,0,3,57993,3722,61715
+Remove validation recovery,al_dfpt_gamma_phonon,2,pass,yes,2,2,0,3,50979,3816,54795
+Remove validation recovery,al_dfpt_gamma_phonon,3,pass,yes,2,2,0,4,50544,3020,53564
+Remove validation recovery,al_kmesh_scan,1,pass,yes,3,3,0,3,67357,7402,74759
+Remove validation recovery,al_kmesh_scan,2,pass,yes,3,3,0,3,50427,7742,58169
+Remove validation recovery,al_kmesh_scan,3,pass,yes,3,3,0,3,60357,6690,67047
+Remove validation recovery,aln_wurtzite_scf_band,1,pass,yes,2,2,0,0,41037,3194,44231
+Remove validation recovery,aln_wurtzite_scf_band,2,pass,yes,2,2,0,0,41035,2992,44027
+Remove validation recovery,aln_wurtzite_scf_band,3,pass,yes,2,2,0,0,41112,3313,44425
+Remove validation recovery,carbon_scf_plus_potential,1,pass,yes,2,2,0,0,46999,2937,49936
+Remove validation recovery,carbon_scf_plus_potential,2,pass,yes,2,2,0,0,40453,2691,43144
+Remove validation recovery,carbon_scf_plus_potential,3,pass,yes,2,2,0,0,40449,2524,42973
+Remove validation recovery,catio3_perovskite_scf,1,pass,yes,1,1,0,0,35558,2747,38305
+Remove validation recovery,catio3_perovskite_scf,2,pass,yes,1,1,0,0,28529,2263,30792
+Remove validation recovery,catio3_perovskite_scf,3,pass,yes,1,1,0,0,28562,2498,31060
+Remove validation recovery,diamond_eos_three_point_compact,1,pass,yes,3,3,0,3,72908,6882,79790
+Remove validation recovery,diamond_eos_three_point_compact,2,pass,yes,3,3,0,3,67261,7027,74288
+Remove validation recovery,diamond_eos_three_point_compact,3,pass,yes,3,3,0,3,66483,6351,72834
+Remove validation recovery,diamond_scf_reference_cell,1,pass,yes,1,1,0,0,28921,1639,30560
+Remove validation recovery,diamond_scf_reference_cell,2,pass,yes,1,1,0,0,28934,2174,31108
+Remove validation recovery,diamond_scf_reference_cell,3,pass,yes,1,1,0,0,28934,2005,30939
+Remove validation recovery,fe_spin_dos,1,pass,yes,2,2,0,0,47357,3246,50603
+Remove validation recovery,fe_spin_dos,2,pass,yes,2,2,0,0,40996,2887,43883
+Remove validation recovery,fe_spin_dos,3,pass,yes,2,2,0,0,40949,2807,43756
+Remove validation recovery,gaas_scf_band_structure,1,pass,yes,2,2,0,0,47786,3255,51041
+Remove validation recovery,gaas_scf_band_structure,2,pass,yes,2,2,0,0,41161,3344,44505
+Remove validation recovery,gaas_scf_band_structure,3,pass,yes,2,2,0,0,41052,2868,43920
+Remove validation recovery,ge_scf_primitive_cell,1,pass,yes,1,1,0,0,36128,2474,38602
+Remove validation recovery,ge_scf_primitive_cell,2,pass,yes,1,1,0,0,29111,2194,31305
+Remove validation recovery,ge_scf_primitive_cell,3,pass,yes,1,1,0,0,29054,2232,31286
+Remove validation recovery,graphene_pdos_pi_window,1,pass,yes,2,2,0,0,47492,3432,50924
+Remove validation recovery,graphene_pdos_pi_window,2,pass,yes,2,2,0,0,40992,2912,43904
+Remove validation recovery,graphene_pdos_pi_window,3,pass,yes,2,2,0,0,41136,3104,44240
+Remove validation recovery,hfo2_monoclinic_scf,1,pass,yes,1,1,0,0,35435,3246,38681
+Remove validation recovery,hfo2_monoclinic_scf,2,pass,yes,1,1,0,0,28639,2300,30939
+Remove validation recovery,hfo2_monoclinic_scf,3,pass,yes,1,1,0,0,28606,2245,30851
+Remove validation recovery,inse_layered_scf,1,fail,no,1,0,0,0,52340,5414,57754
+Remove validation recovery,inse_layered_scf,2,fail,no,1,0,0,0,45078,4835,49913
+Remove validation recovery,inse_layered_scf,3,fail,no,1,0,0,0,45023,5151,50174
+Remove validation recovery,mgb2_scf_dos,1,pass,yes,2,2,0,0,48110,3304,51414
+Remove validation recovery,mgb2_scf_dos,2,pass,yes,2,2,0,0,40986,3132,44118
+Remove validation recovery,mgb2_scf_dos,3,pass,yes,2,2,0,0,40921,2976,43897
+Remove validation recovery,nacl_rocksalt_scf,1,pass,yes,1,1,0,0,36461,2504,38965
+Remove validation recovery,nacl_rocksalt_scf,2,pass,yes,1,1,0,0,29191,2120,31311
+Remove validation recovery,nacl_rocksalt_scf,3,pass,yes,1,1,0,0,29282,1964,31246
+Remove validation recovery,nbse2_layered_scf_dos,1,fail,no,2,0,0,0,48361,3200,51561
+Remove validation recovery,nbse2_layered_scf_dos,2,pass,yes,2,2,0,0,23866,858,24724
+Remove validation recovery,nbse2_layered_scf_dos,3,pass,yes,2,2,0,0,41178,3076,44254
+Remove validation recovery,nio_magnetic_oxide_scf,1,fail,yes,1,1,0,0,59032,4359,63391
+Remove validation recovery,nio_magnetic_oxide_scf,2,fail,yes,1,1,0,0,52109,3698,55807
+Remove validation recovery,nio_magnetic_oxide_scf,3,fail,yes,1,1,0,0,52054,3571,55625
+Remove validation recovery,si_finite_displacement_phonon,1,pass,yes,1,1,0,1,74774,8068,82842
+Remove validation recovery,si_finite_displacement_phonon,2,pass,yes,1,1,0,0,48632,2920,51552
+Remove validation recovery,si_finite_displacement_phonon,3,pass,yes,1,1,0,0,48639,3598,52237
+Remove validation recovery,si_lcao_scf_primitive,1,pass,yes,1,1,0,0,29067,2151,31218
+Remove validation recovery,si_lcao_scf_primitive,2,pass,yes,1,1,0,0,29072,2219,31291
+Remove validation recovery,si_lcao_scf_primitive,3,pass,yes,1,1,0,0,29079,2186,31265
+Remove validation recovery,si_scf_dos_fixed_cell,1,fail,no,2,0,0,0,47502,3090,50592
+Remove validation recovery,si_scf_dos_fixed_cell,2,fail,no,2,0,0,0,40727,2367,43094
+Remove validation recovery,si_scf_dos_fixed_cell,3,pass,yes,2,2,0,0,40851,2494,43345
+Remove validation recovery,sige_ordered8_relax,1,fail,no,1,0,0,0,58551,6941,65492
+Remove validation recovery,sige_ordered8_relax,2,fail,no,1,0,0,0,48298,3386,51684
+Remove validation recovery,sige_ordered8_relax,3,pass,yes,1,1,0,0,26981,1142,28123
+Remove validation recovery,sio2_alpha_quartz_scf,1,fail,no,1,0,0,0,52761,6054,58815
+Remove validation recovery,sio2_alpha_quartz_scf,2,fail,no,1,0,0,0,45205,5670,50875
+Remove validation recovery,sio2_alpha_quartz_scf,3,fail,no,1,0,0,0,45201,4748,49949
+Remove validation recovery,ta_bcc_reference_cell,1,pass,yes,1,1,0,0,28947,2044,30991
+Remove validation recovery,ta_bcc_reference_cell,2,pass,yes,1,1,0,0,28911,2065,30976
+Remove validation recovery,ta_bcc_reference_cell,3,pass,yes,1,1,0,0,28898,1894,30792
+Trial-and-repair baseline,al_dfpt_gamma_phonon,1,pass,yes,2,2,0,8,75322,6678,82000
+Trial-and-repair baseline,al_dfpt_gamma_phonon,2,pass,yes,2,2,0,8,76992,6349,83341
+Trial-and-repair baseline,al_dfpt_gamma_phonon,3,pass,yes,2,2,0,9,77031,6389,83420
+Trial-and-repair baseline,al_kmesh_scan,1,pass,yes,3,3,0,7,51951,6600,58551
+Trial-and-repair baseline,al_kmesh_scan,2,fail,no,0,0,0,0,52810,8781,61591
+Trial-and-repair baseline,al_kmesh_scan,3,pass,yes,3,3,0,7,44381,5213,49594
+Trial-and-repair baseline,aln_wurtzite_scf_band,1,fail,yes,2,2,0,2,75351,7514,82865
+Trial-and-repair baseline,aln_wurtzite_scf_band,2,pass,yes,2,2,0,1,74970,7100,82070
+Trial-and-repair baseline,aln_wurtzite_scf_band,3,pass,yes,2,2,0,3,59302,6673,65975
+Trial-and-repair baseline,carbon_scf_plus_potential,1,pass,yes,2,2,0,1,63538,5864,69402
+Trial-and-repair baseline,carbon_scf_plus_potential,2,pass,yes,2,2,0,1,57365,5888,63253
+Trial-and-repair baseline,carbon_scf_plus_potential,3,pass,yes,2,2,0,1,57055,5505,62560
+Trial-and-repair baseline,catio3_perovskite_scf,1,pass,yes,1,1,0,1,49977,5613,55590
+Trial-and-repair baseline,catio3_perovskite_scf,2,pass,yes,1,1,0,1,42877,5246,48123
+Trial-and-repair baseline,catio3_perovskite_scf,3,fail,yes,1,1,0,1,59928,5524,65452
+Trial-and-repair baseline,diamond_eos_three_point_compact,1,pass,yes,3,3,0,7,56940,5919,62859
+Trial-and-repair baseline,diamond_eos_three_point_compact,2,pass,yes,3,3,0,7,50636,6049,56685
+Trial-and-repair baseline,diamond_eos_three_point_compact,3,pass,yes,3,3,0,10,51544,6002,57546
+Trial-and-repair baseline,diamond_scf_reference_cell,1,pass,yes,1,1,0,1,49927,5192,55119
+Trial-and-repair baseline,diamond_scf_reference_cell,2,pass,yes,1,1,0,1,42987,3382,46369
+Trial-and-repair baseline,diamond_scf_reference_cell,3,pass,yes,1,1,0,1,43210,4931,48141
+Trial-and-repair baseline,fe_spin_dos,1,pass,yes,2,2,0,1,64703,6752,71455
+Trial-and-repair baseline,fe_spin_dos,2,pass,yes,2,2,0,1,58419,6214,64633
+Trial-and-repair baseline,fe_spin_dos,3,pass,yes,2,2,0,1,75935,6446,82381
+Trial-and-repair baseline,gaas_scf_band_structure,1,pass,yes,2,2,0,1,65302,6618,71920
+Trial-and-repair baseline,gaas_scf_band_structure,2,pass,yes,2,2,0,1,58729,5998,64727
+Trial-and-repair baseline,gaas_scf_band_structure,3,pass,yes,2,2,0,1,58711,6663,65374
+Trial-and-repair baseline,ge_scf_primitive_cell,1,pass,yes,1,1,0,1,50335,4699,55034
+Trial-and-repair baseline,ge_scf_primitive_cell,2,fail,yes,1,1,0,1,43244,4489,47733
+Trial-and-repair baseline,ge_scf_primitive_cell,3,pass,yes,1,1,0,1,43663,5076,48739
+Trial-and-repair baseline,graphene_pdos_pi_window,1,pass,yes,2,2,0,1,64955,6805,71760
+Trial-and-repair baseline,graphene_pdos_pi_window,2,fail,no,2,0,0,1,110723,6395,117118
+Trial-and-repair baseline,graphene_pdos_pi_window,3,pass,yes,2,2,0,1,58779,6138,64917
+Trial-and-repair baseline,hfo2_monoclinic_scf,1,pass,yes,1,1,0,1,49287,4808,54095
+Trial-and-repair baseline,hfo2_monoclinic_scf,2,fail,yes,1,1,0,1,60431,5263,65694
+Trial-and-repair baseline,hfo2_monoclinic_scf,3,fail,no,1,0,0,1,95474,5873,101347
+Trial-and-repair baseline,inse_layered_scf,1,pass,yes,1,1,0,1,68111,6437,74548
+Trial-and-repair baseline,inse_layered_scf,2,pass,yes,1,1,0,1,42798,4544,47342
+Trial-and-repair baseline,inse_layered_scf,3,pass,yes,1,1,0,1,42558,4510,47068
+Trial-and-repair baseline,mgb2_scf_dos,1,pass,yes,2,2,0,1,65728,7030,72758
+Trial-and-repair baseline,mgb2_scf_dos,2,pass,yes,2,2,0,1,58573,6088,64661
+Trial-and-repair baseline,mgb2_scf_dos,3,pass,yes,2,2,0,1,58257,6447,64704
+Trial-and-repair baseline,nacl_rocksalt_scf,1,fail,no,0,0,0,0,49477,4348,53825
+Trial-and-repair baseline,nacl_rocksalt_scf,2,pass,yes,1,1,0,1,44473,4764,49237
+Trial-and-repair baseline,nacl_rocksalt_scf,3,pass,yes,1,1,0,1,44368,4707,49075
+Trial-and-repair baseline,nbse2_layered_scf_dos,1,pass,yes,2,2,0,1,66573,7137,73710
+Trial-and-repair baseline,nbse2_layered_scf_dos,2,pass,yes,2,2,0,2,59070,5449,64519
+Trial-and-repair baseline,nbse2_layered_scf_dos,3,pass,yes,2,2,0,2,59228,5741,64969
+Trial-and-repair baseline,nio_magnetic_oxide_scf,1,pass,yes,1,1,1,1,75382,6546,81928
+Trial-and-repair baseline,nio_magnetic_oxide_scf,2,pass,yes,1,1,1,1,67773,6079,73852
+Trial-and-repair baseline,nio_magnetic_oxide_scf,3,fail,no,1,0,1,1,103599,6950,110549
+Trial-and-repair baseline,si_finite_displacement_phonon,1,fail,no,0,0,1,0,32034,3246,35280
+Trial-and-repair baseline,si_finite_displacement_phonon,2,fail,no,0,0,1,0,25110,2930,28040
+Trial-and-repair baseline,si_finite_displacement_phonon,3,fail,no,0,0,1,0,25109,2926,28035
+Trial-and-repair baseline,si_lcao_scf_primitive,1,pass,yes,1,1,0,1,49649,4716,54365
+Trial-and-repair baseline,si_lcao_scf_primitive,2,pass,yes,1,1,0,1,43050,4565,47615
+Trial-and-repair baseline,si_lcao_scf_primitive,3,pass,yes,1,1,0,1,43481,4551,48032
+Trial-and-repair baseline,si_scf_dos_fixed_cell,1,pass,yes,2,2,0,1,64457,5535,69992
+Trial-and-repair baseline,si_scf_dos_fixed_cell,2,pass,yes,2,2,0,1,57680,4757,62437
+Trial-and-repair baseline,si_scf_dos_fixed_cell,3,fail,no,1,0,0,0,108220,5224,113444
+Trial-and-repair baseline,sige_ordered8_relax,1,fail,no,0,0,0,0,53865,6184,60049
+Trial-and-repair baseline,sige_ordered8_relax,2,fail,no,0,0,1,0,61416,6013,67429
+Trial-and-repair baseline,sige_ordered8_relax,3,fail,no,1,0,0,1,100542,7623,108165
+Trial-and-repair baseline,sio2_alpha_quartz_scf,1,fail,no,1,0,1,1,76061,7326,83387
+Trial-and-repair baseline,sio2_alpha_quartz_scf,2,fail,no,1,0,1,2,69270,6680,75950
+Trial-and-repair baseline,sio2_alpha_quartz_scf,3,fail,no,1,0,1,1,103252,7056,110308
+Trial-and-repair baseline,ta_bcc_reference_cell,1,fail,no,1,0,0,1,66190,4607,70797
+Trial-and-repair baseline,ta_bcc_reference_cell,2,pass,yes,1,1,0,1,42899,4409,47308
+Trial-and-repair baseline,ta_bcc_reference_cell,3,pass,yes,1,1,0,1,42737,4446,47183
+Direct LLM with documentation,al_dfpt_gamma_phonon,1,fail,no,2,0,0,13,8121,438,8559
+Direct LLM with documentation,al_dfpt_gamma_phonon,2,fail,no,2,0,0,13,8121,478,8599
+Direct LLM with documentation,al_dfpt_gamma_phonon,3,fail,no,2,0,0,13,8121,437,8558
+Direct LLM with documentation,al_kmesh_scan,1,fail,no,3,0,0,9,8089,563,8652
+Direct LLM with documentation,al_kmesh_scan,2,fail,no,3,0,0,9,8089,596,8685
+Direct LLM with documentation,al_kmesh_scan,3,fail,no,3,0,0,9,8089,557,8646
+Direct LLM with documentation,aln_wurtzite_scf_band,1,fail,no,2,0,0,3,8031,517,8548
+Direct LLM with documentation,aln_wurtzite_scf_band,2,fail,no,2,0,0,3,8031,529,8560
+Direct LLM with documentation,aln_wurtzite_scf_band,3,fail,no,2,0,0,3,8031,649,8680
+Direct LLM with documentation,carbon_scf_plus_potential,1,fail,no,2,0,0,2,7936,402,8338
+Direct LLM with documentation,carbon_scf_plus_potential,2,fail,no,2,0,0,2,7936,472,8408
+Direct LLM with documentation,carbon_scf_plus_potential,3,fail,no,2,0,0,2,7936,436,8372
+Direct LLM with documentation,catio3_perovskite_scf,1,fail,no,1,0,0,4,7737,310,8047
+Direct LLM with documentation,catio3_perovskite_scf,2,fail,no,1,0,0,3,7737,278,8015
+Direct LLM with documentation,catio3_perovskite_scf,3,fail,no,1,0,0,4,7737,325,8062
+Direct LLM with documentation,diamond_eos_three_point_compact,1,fail,no,3,0,0,9,8084,620,8704
+Direct LLM with documentation,diamond_eos_three_point_compact,2,fail,no,3,0,0,9,8084,665,8749
+Direct LLM with documentation,diamond_eos_three_point_compact,3,fail,no,3,0,0,9,8084,653,8737
+Direct LLM with documentation,diamond_scf_reference_cell,1,fail,no,1,0,0,2,7664,219,7883
+Direct LLM with documentation,diamond_scf_reference_cell,2,fail,no,1,0,0,2,7664,213,7877
+Direct LLM with documentation,diamond_scf_reference_cell,3,fail,no,1,0,0,2,7664,241,7905
+Direct LLM with documentation,fe_spin_dos,1,fail,no,2,0,0,2,8043,450,8493
+Direct LLM with documentation,fe_spin_dos,2,fail,no,2,0,0,2,8043,587,8630
+Direct LLM with documentation,fe_spin_dos,3,fail,no,2,0,0,2,8043,393,8436
+Direct LLM with documentation,gaas_scf_band_structure,1,fail,no,2,0,0,3,7976,528,8504
+Direct LLM with documentation,gaas_scf_band_structure,2,fail,no,2,0,0,3,7976,502,8478
+Direct LLM with documentation,gaas_scf_band_structure,3,fail,no,2,0,0,3,7976,500,8476
+Direct LLM with documentation,ge_scf_primitive_cell,1,fail,no,1,0,0,2,7718,221,7939
+Direct LLM with documentation,ge_scf_primitive_cell,2,fail,no,1,0,0,2,7718,233,7951
+Direct LLM with documentation,ge_scf_primitive_cell,3,fail,no,1,0,0,2,7718,220,7938
+Direct LLM with documentation,graphene_pdos_pi_window,1,fail,no,2,0,0,2,8052,479,8531
+Direct LLM with documentation,graphene_pdos_pi_window,2,fail,no,2,0,0,2,8052,571,8623
+Direct LLM with documentation,graphene_pdos_pi_window,3,fail,no,2,0,0,2,8052,482,8534
+Direct LLM with documentation,hfo2_monoclinic_scf,1,pass,yes,1,1,0,3,7761,500,8261
+Direct LLM with documentation,hfo2_monoclinic_scf,2,fail,no,1,0,0,3,7761,392,8153
+Direct LLM with documentation,hfo2_monoclinic_scf,3,fail,no,1,0,0,3,7761,446,8207
+Direct LLM with documentation,inse_layered_scf,1,fail,no,1,0,0,3,7731,403,8134
+Direct LLM with documentation,inse_layered_scf,2,fail,no,1,0,0,3,7731,377,8108
+Direct LLM with documentation,inse_layered_scf,3,fail,no,1,0,0,3,7731,367,8098
+Direct LLM with documentation,mgb2_scf_dos,1,fail,no,2,0,0,3,8027,521,8548
+Direct LLM with documentation,mgb2_scf_dos,2,fail,no,2,0,0,3,8027,521,8548
+Direct LLM with documentation,mgb2_scf_dos,3,fail,no,2,0,0,3,8027,526,8553
+Direct LLM with documentation,nacl_rocksalt_scf,1,fail,no,1,0,0,3,7716,257,7973
+Direct LLM with documentation,nacl_rocksalt_scf,2,fail,no,1,0,0,3,7716,229,7945
+Direct LLM with documentation,nacl_rocksalt_scf,3,fail,no,1,0,0,3,7716,239,7955
+Direct LLM with documentation,nbse2_layered_scf_dos,1,fail,no,2,0,0,3,8030,673,8703
+Direct LLM with documentation,nbse2_layered_scf_dos,2,fail,no,2,0,0,3,8030,622,8652
+Direct LLM with documentation,nbse2_layered_scf_dos,3,fail,no,2,0,0,3,8030,687,8717
+Direct LLM with documentation,nio_magnetic_oxide_scf,1,fail,no,1,0,0,3,8050,300,8350
+Direct LLM with documentation,nio_magnetic_oxide_scf,2,fail,no,1,0,0,3,8050,274,8324
+Direct LLM with documentation,nio_magnetic_oxide_scf,3,fail,no,1,0,0,3,8050,265,8315
+Direct LLM with documentation,si_finite_displacement_phonon,1,fail,no,1,0,0,6,7748,308,8056
+Direct LLM with documentation,si_finite_displacement_phonon,2,fail,no,1,0,0,0,7748,292,8040
+Direct LLM with documentation,si_finite_displacement_phonon,3,fail,no,1,0,0,0,7748,342,8090
+Direct LLM with documentation,si_lcao_scf_primitive,1,fail,no,1,0,0,2,7673,230,7903
+Direct LLM with documentation,si_lcao_scf_primitive,2,fail,no,1,0,0,2,7673,244,7917
+Direct LLM with documentation,si_lcao_scf_primitive,3,fail,no,1,0,0,2,7673,268,7941
+Direct LLM with documentation,si_scf_dos_fixed_cell,1,fail,no,2,0,0,2,7988,485,8473
+Direct LLM with documentation,si_scf_dos_fixed_cell,2,fail,no,2,0,0,2,7988,426,8414
+Direct LLM with documentation,si_scf_dos_fixed_cell,3,fail,no,2,0,0,2,7988,424,8412
+Direct LLM with documentation,sige_ordered8_relax,1,fail,no,1,0,0,0,7766,425,8191
+Direct LLM with documentation,sige_ordered8_relax,2,fail,no,1,0,0,0,7766,558,8324
+Direct LLM with documentation,sige_ordered8_relax,3,fail,no,1,0,0,0,7766,546,8312
+Direct LLM with documentation,sio2_alpha_quartz_scf,1,fail,no,1,0,0,3,7737,680,8417
+Direct LLM with documentation,sio2_alpha_quartz_scf,2,fail,no,1,0,0,3,7737,752,8489
+Direct LLM with documentation,sio2_alpha_quartz_scf,3,fail,no,1,0,0,3,7737,673,8410
+Direct LLM with documentation,ta_bcc_reference_cell,1,fail,no,1,0,0,2,7758,200,7958
+Direct LLM with documentation,ta_bcc_reference_cell,2,fail,no,1,0,0,2,7758,203,7961
+Direct LLM with documentation,ta_bcc_reference_cell,3,fail,no,1,0,0,2,7758,210,7968
+Direct LLM without documentation,al_dfpt_gamma_phonon,1,fail,no,2,0,0,0,1383,393,1776
+Direct LLM without documentation,al_dfpt_gamma_phonon,2,fail,no,2,0,0,0,1383,482,1865
+Direct LLM without documentation,al_dfpt_gamma_phonon,3,fail,no,2,0,0,0,1383,391,1774
+Direct LLM without documentation,al_kmesh_scan,1,fail,no,3,0,0,12,1284,386,1670
+Direct LLM without documentation,al_kmesh_scan,2,fail,no,3,0,0,12,1284,414,1698
+Direct LLM without documentation,al_kmesh_scan,3,fail,no,3,0,0,12,1284,322,1606
+Direct LLM without documentation,aln_wurtzite_scf_band,1,fail,no,2,0,0,0,1226,708,1934
+Direct LLM without documentation,aln_wurtzite_scf_band,2,fail,no,2,0,0,0,1226,530,1756
+Direct LLM without documentation,aln_wurtzite_scf_band,3,fail,no,2,0,0,0,1226,545,1771
+Direct LLM without documentation,carbon_scf_plus_potential,1,fail,no,1,0,0,0,1131,160,1291
+Direct LLM without documentation,carbon_scf_plus_potential,2,fail,no,2,0,0,0,1131,201,1332
+Direct LLM without documentation,carbon_scf_plus_potential,3,fail,no,2,0,0,0,1131,172,1303
+Direct LLM without documentation,catio3_perovskite_scf,1,fail,no,1,0,0,0,932,228,1160
+Direct LLM without documentation,catio3_perovskite_scf,2,fail,no,1,0,0,0,932,324,1256
+Direct LLM without documentation,catio3_perovskite_scf,3,fail,no,1,0,0,0,932,359,1291
+Direct LLM without documentation,diamond_eos_three_point_compact,1,fail,no,3,0,0,12,1279,188,1467
+Direct LLM without documentation,diamond_eos_three_point_compact,2,fail,no,3,0,0,12,1279,302,1581
+Direct LLM without documentation,diamond_eos_three_point_compact,3,fail,no,3,0,0,12,1279,458,1737
+Direct LLM without documentation,diamond_scf_reference_cell,1,fail,no,1,0,0,0,859,125,984
+Direct LLM without documentation,diamond_scf_reference_cell,2,fail,no,1,0,0,0,859,115,974
+Direct LLM without documentation,diamond_scf_reference_cell,3,fail,no,1,0,0,0,859,177,1036
+Direct LLM without documentation,fe_spin_dos,1,fail,no,2,0,0,0,1238,358,1596
+Direct LLM without documentation,fe_spin_dos,2,fail,no,2,0,0,0,1238,245,1483
+Direct LLM without documentation,fe_spin_dos,3,fail,no,2,0,0,0,1238,308,1546
+Direct LLM without documentation,gaas_scf_band_structure,1,fail,no,2,0,0,0,1171,357,1528
+Direct LLM without documentation,gaas_scf_band_structure,2,fail,no,2,0,0,0,1171,316,1487
+Direct LLM without documentation,gaas_scf_band_structure,3,fail,no,2,0,0,0,1171,302,1473
+Direct LLM without documentation,ge_scf_primitive_cell,1,fail,no,1,0,0,0,913,180,1093
+Direct LLM without documentation,ge_scf_primitive_cell,2,fail,no,1,0,0,0,913,138,1051
+Direct LLM without documentation,ge_scf_primitive_cell,3,fail,no,1,0,0,0,913,308,1221
+Direct LLM without documentation,graphene_pdos_pi_window,1,fail,no,2,0,0,0,1247,530,1777
+Direct LLM without documentation,graphene_pdos_pi_window,2,fail,no,2,0,0,0,1247,451,1698
+Direct LLM without documentation,graphene_pdos_pi_window,3,fail,no,2,0,0,0,1247,378,1625
+Direct LLM without documentation,hfo2_monoclinic_scf,1,fail,no,1,0,0,0,956,312,1268
+Direct LLM without documentation,hfo2_monoclinic_scf,2,fail,no,1,0,0,0,956,247,1203
+Direct LLM without documentation,hfo2_monoclinic_scf,3,fail,no,1,0,0,0,956,227,1183
+Direct LLM without documentation,inse_layered_scf,1,fail,no,1,0,0,0,926,370,1296
+Direct LLM without documentation,inse_layered_scf,2,fail,no,1,0,0,0,926,379,1305
+Direct LLM without documentation,inse_layered_scf,3,fail,no,1,0,0,0,926,250,1176
+Direct LLM without documentation,mgb2_scf_dos,1,fail,no,2,0,0,0,1222,556,1778
+Direct LLM without documentation,mgb2_scf_dos,2,fail,no,2,0,0,0,1222,442,1664
+Direct LLM without documentation,mgb2_scf_dos,3,fail,no,2,0,0,0,1222,407,1629
+Direct LLM without documentation,nacl_rocksalt_scf,1,fail,no,1,0,0,0,911,150,1061
+Direct LLM without documentation,nacl_rocksalt_scf,2,fail,no,1,0,0,0,911,141,1052
+Direct LLM without documentation,nacl_rocksalt_scf,3,fail,no,1,0,0,0,911,193,1104
+Direct LLM without documentation,nbse2_layered_scf_dos,1,fail,no,2,0,0,0,1225,419,1644
+Direct LLM without documentation,nbse2_layered_scf_dos,2,fail,no,2,0,0,0,1225,534,1759
+Direct LLM without documentation,nbse2_layered_scf_dos,3,fail,no,2,0,0,0,1225,557,1782
+Direct LLM without documentation,nio_magnetic_oxide_scf,1,fail,no,1,0,0,0,1245,174,1419
+Direct LLM without documentation,nio_magnetic_oxide_scf,2,fail,no,1,0,0,0,1245,220,1465
+Direct LLM without documentation,nio_magnetic_oxide_scf,3,fail,no,1,0,0,0,1245,216,1461
+Direct LLM without documentation,si_finite_displacement_phonon,1,fail,no,1,0,0,0,943,254,1197
+Direct LLM without documentation,si_finite_displacement_phonon,2,fail,no,1,0,0,0,943,255,1198
+Direct LLM without documentation,si_finite_displacement_phonon,3,fail,no,1,0,0,0,943,168,1111
+Direct LLM without documentation,si_lcao_scf_primitive,1,fail,no,1,0,0,0,868,160,1028
+Direct LLM without documentation,si_lcao_scf_primitive,2,fail,no,1,0,0,0,868,157,1025
+Direct LLM without documentation,si_lcao_scf_primitive,3,fail,no,1,0,0,0,868,167,1035
+Direct LLM without documentation,si_scf_dos_fixed_cell,1,fail,no,2,0,0,0,1183,372,1555
+Direct LLM without documentation,si_scf_dos_fixed_cell,2,fail,no,2,0,0,0,1183,468,1651
+Direct LLM without documentation,si_scf_dos_fixed_cell,3,fail,no,2,0,0,0,1183,309,1492
+Direct LLM without documentation,sige_ordered8_relax,1,fail,no,1,0,0,0,961,485,1446
+Direct LLM without documentation,sige_ordered8_relax,2,fail,no,1,0,0,0,961,131,1092
+Direct LLM without documentation,sige_ordered8_relax,3,fail,no,1,0,0,0,961,111,1072
+Direct LLM without documentation,sio2_alpha_quartz_scf,1,fail,no,1,0,0,0,932,320,1252
+Direct LLM without documentation,sio2_alpha_quartz_scf,2,fail,no,1,0,0,0,932,319,1251
+Direct LLM without documentation,sio2_alpha_quartz_scf,3,fail,no,1,0,0,0,932,337,1269
+Direct LLM without documentation,ta_bcc_reference_cell,1,fail,no,1,0,0,0,953,189,1142
+Direct LLM without documentation,ta_bcc_reference_cell,2,fail,no,1,0,0,0,953,213,1166
+Direct LLM without documentation,ta_bcc_reference_cell,3,fail,no,1,0,0,0,953,185,1138

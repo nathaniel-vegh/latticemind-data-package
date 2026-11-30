@@ -1,0 +1,63 @@
+{
+  "case_id": "ge_scf_primitive_cell",
+  "group": "solver-agnostic (VASP)",
+  "title": "Primitive-cell SCF for bulk germanium",
+  "prompt": "Build a reusable PBE self-consistent VASP workflow for bulk germanium using the two-atom diamond primitive cell with lattice constant 5.66 A. Save the density so a later property step can reuse it, and keep the setup solver-ready.",
+  "study_set": "solver_agnostic",
+  "quick_check": true,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "keep",
+  "expected_cost_class": "small_scf",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/si_scf_dos_relax/si_scf_dos_relax",
+    "tutorials/basic_tutorials/numerical_convergence/numerical_convergence"
+  ],
+  "expected_steps": [
+    "self-consistent"
+  ],
+  "tags": [
+    "germanium",
+    "scf",
+    "density-reuse",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF · simple semiconductor"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "ge_scf_primitive_cell",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "scf"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      }
+    ]
+  },
+  "scientific_rationale": "Small primitive semiconductor SCF with direct Materials Project lattice/electronic-character reference.",
+  "primary_reference_metrics": [
+    "self_consistent_run_completed",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-32",
+  "expected_files": []
+}

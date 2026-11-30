@@ -1,0 +1,62 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [2.46, 2.46, 18]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4599999986463845,
+          2.459999995780084,
+          19.999999988994997
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4599999986463845,
+          2.459999995780084,
+          19.999999988994997
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 3
+  },
+  "materials_project_electronic_character": {
+    "metric": "materials_project_electronic_character",
+    "value": {
+      "band_gap": {
+        "metric": "materials_project_band_gap_ev",
+        "value": 0.0008346672962467428,
+        "units": "eV",
+        "source_file": "project_root/results/graphene_scf.mat",
+        "confidence": 1.0,
+        "failure_reason": "",
+        "dataset": "energy/ksnrg + energy/nocc",
+        "preferred_gap_source": "band_or_scf"
+      },
+      "dos_at_fermi": {
+        "metric": "dos_at_fermi",
+        "value": null,
+        "units": "",
+        "source_file": "",
+        "confidence": 0.0,
+        "failure_reason": "DOS energy and value arrays were not found"
+      }
+    },
+    "units": "electronic_signature",
+    "source_file": "",
+    "confidence": 0.75,
+    "failure_reason": ""
+  }
+}

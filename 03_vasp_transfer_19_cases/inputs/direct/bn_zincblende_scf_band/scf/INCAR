@@ -1,0 +1,5 @@
+ISPIN = 1
+ICHARG = 2
+GGA = PE
+LWAVE = .TRUE.
+SIGMA = 0

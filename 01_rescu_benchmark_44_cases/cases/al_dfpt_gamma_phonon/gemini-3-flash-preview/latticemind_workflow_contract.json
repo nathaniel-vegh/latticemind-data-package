@@ -1,0 +1,264 @@
+{
+  "schema_version": 2,
+  "contract_kind": "dft_workflow",
+  "revision": 1,
+  "source": "planner",
+  "request": {
+    "user_goal": "Create a two-step DFPT smoke workflow for fcc aluminum: first a PBE SCF calculation that saves density and wavefunction data, then one Gamma-centered DFPT phonon calculation using that saved state. In the SCF input, use the one-atom fcc primitive cell, an odd Gamma-centered k mesh such as [5 5 5], metal DFPT settings kpoint.sampling = 'gauss' and kpoint.sigma = 0.025, option.saveWavefunction = 1, diffop.method = 'fft', and domain.fourierInit = false. In the phonon input, use rho.in = './results/scf.mat', psi.in = './results/scf.h5', and dfpt.qpointGridn = [1 1 1]. Write exactly project_root/inputs/scf.input and project_root/inputs/phonon.input. Do not create a phonon band-structure postprocessing step.",
+    "response_mode": "tutorial",
+    "target_observables": [
+      "total_energy",
+      "phonon_modes"
+    ],
+    "required_methods": [
+      "PBE"
+    ],
+    "explicit_exclusions": [],
+    "raw_prompt_summary": "Create a two-step DFPT smoke workflow for fcc aluminum: first a PBE SCF calculation that saves density and wavefunction data, then one Gamma-centered DFPT phonon calculation using that saved state. In the SCF input, use the one-atom fcc primitive cell, an odd Gamma-centered k mesh such as [5 5 5], metal DFPT settings kpoint.sampling = 'gauss' and kpoint.sigma = 0.025, option.saveWavefunction = 1, diffop.method = 'fft', and domain.fourierInit = false. In the phonon input, use rho.in = './results/scf.mat', psi.in = './results/scf.h5', and dfpt.qpointGridn = [1 1 1]. Write exactly project_root/inputs/scf.input and project_root/inputs/phonon.input. Do not create a phonon band-structure postprocessing step."
+  },
+  "system": {
+    "materials": []
+  },
+  "methods": {
+    "xc": "PBE",
+    "spin": {
+      "mode": "unspecified"
+    },
+    "convergence_profile": "unspecified",
+    "cost_profile": "unspecified"
+  },
+  "calculations": [
+    {
+      "id": "scf",
+      "role": "ground_state",
+      "calc_family": "scf",
+      "step": "SCF",
+      "calculation_type": "self-consistent",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/scf.input",
+      "execute": true,
+      "consumes": [],
+      "produces": [
+        "rho",
+        "psi"
+      ],
+      "depends_on": [],
+      "output_path": "./results/scf.mat",
+      "parameters_ref": "params.scf",
+      "validation_profile": "scf_pbe",
+      "method_profile": {
+        "xc": "PBE",
+        "hybrid": false,
+        "requires_gamma_centered_grid": false,
+        "required": true
+      }
+    },
+    {
+      "id": "phonon",
+      "role": "phonon",
+      "calc_family": "dfpt_phonon",
+      "step": "DFPT-PHONON",
+      "calculation_type": "dfpt-phonon",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/phonon.input",
+      "execute": true,
+      "consumes": [
+        "density",
+        "wavefunctions"
+      ],
+      "produces": [
+        "phonon_data"
+      ],
+      "depends_on": [
+        "scf"
+      ],
+      "output_path": "./results/phonon.mat",
+      "parameters_ref": "params.phonon",
+      "validation_profile": "dfpt_phonon"
+    }
+  ],
+  "dependencies": [
+    {
+      "from": "scf",
+      "to": "phonon",
+      "artifact": "rho",
+      "required": true,
+      "accepted_forms": []
+    },
+    {
+      "from": "scf",
+      "to": "phonon",
+      "artifact": "psi",
+      "required": true,
+      "accepted_forms": []
+    }
+  ],
+  "scans": [],
+  "artifacts": [
+    {
+      "role": "rho",
+      "owner_calc": "scf",
+      "path_template": "./results/scf.mat",
+      "required_after": "scf"
+    },
+    {
+      "role": "psi",
+      "owner_calc": "scf",
+      "path_template": "./results/scf.mat",
+      "required_after": "scf"
+    },
+    {
+      "role": "phonon_data",
+      "owner_calc": "phonon",
+      "path_template": "./results/phonon.mat",
+      "required_after": "phonon"
+    }
+  ],
+  "validation": {
+    "prelaunch_required": true,
+    "minimum_launch_probability": 0.95,
+    "approval_required_below": 0.98,
+    "confidence_policy_tier": "high",
+    "workflow_confidence_policy_required": true,
+    "required_check_groups": [
+      "intent",
+      "structure",
+      "method",
+      "dependency",
+      "schema",
+      "execution_preflight",
+      "postprocess_readiness"
+    ]
+  },
+  "assumptions": [
+    "The results directory will host scf.mat and scf.h5 which are explicitly linked in phonon.input.",
+    "Post-processing scripts were auto-injected from RESCU output specifications so script_helper can extract key values after execution.",
+    "Review calculation-specific assumptions before launch.",
+    "Deterministic validators will block launch if required handoffs or specialized parameters are missing."
+  ],
+  "open_questions": [],
+  "documentation_evidence": [
+    {
+      "source": "getting_started/bandstructure/bs_basics.rst - .. _sec:BSSi:",
+      "url": "https://docs.nanoacademic.com/rescu/getting_started/bandstructure/bs_basics/",
+      "title": "bs_basics.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "getting_started/bandstructure/bs_decomp.rst - .. _sec:bsdecomp:",
+      "url": "https://docs.nanoacademic.com/rescu/getting_started/bandstructure/bs_decomp/",
+      "title": "bs_decomp.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "getting_started/bandunfolding.rst - .. _sec:BU:",
+      "url": "https://docs.nanoacademic.com/rescu/getting_started/bandunfolding/",
+      "title": "bandunfolding.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "getting_started/berry/berry.rst - .. _sec:berry:",
+      "url": "https://docs.nanoacademic.com/rescu/getting_started/berry/berry/",
+      "title": "berry.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    }
+  ],
+  "capability_resolution": {
+    "status": "ready",
+    "calculations": [
+      {
+        "calculation_id": "scf",
+        "step": "SCF",
+        "calculation_type": "self-consistent",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "self-consistent SCF RESCU documentation input reference tutorial"
+      },
+      {
+        "calculation_id": "phonon",
+        "step": "DFPT-PHONON",
+        "calculation_type": "dfpt-phonon",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "dfpt-phonon DFPT-PHONON RESCU documentation input reference tutorial"
+      }
+    ],
+    "documentation_queries": [
+      "self-consistent SCF RESCU documentation input reference tutorial",
+      "dfpt-phonon DFPT-PHONON RESCU documentation input reference tutorial"
+    ],
+    "policy": {
+      "unknown_calculations_require_documentation_evidence": true,
+      "unverified_capabilities_block_execution": true,
+      "documented_llm_render_requires_human_review": true
+    }
+  },
+  "confidence_policy": {
+    "schema_version": 1,
+    "base_tier": "high",
+    "effective_tier": "high",
+    "families": [
+      "standard_electronic_structure",
+      "medium_supported_calculation",
+      "manual_review_workflow"
+    ],
+    "reasons": [
+      "Request names a supported but review-sensitive workflow family.",
+      "Request names an advanced workflow family with deterministic schema and launch gates."
+    ],
+    "assumptions": [
+      "Review calculation-specific assumptions before launch.",
+      "Deterministic validators will block launch if required handoffs or specialized parameters are missing."
+    ],
+    "open_questions": [],
+    "questions": [],
+    "requires_human_review": false,
+    "clarification_required": false,
+    "autopilot_allowed": true,
+    "launch_policy": {
+      "minimum_launch_probability": 0.95,
+      "approval_required_below": 0.98,
+      "block_launch_until_questions_resolved": false,
+      "manual_review_required": false
+    }
+  },
+  "solver_bindings": {
+    "rescu": {
+      "binding_version": 1,
+      "required_input_keys": [
+        "info.calculationType"
+      ],
+      "method_rules": [],
+      "field_alias_policy": "canonicalize_before_validation",
+      "documentation_queries": [
+        "self-consistent SCF RESCU documentation input reference tutorial",
+        "dfpt-phonon DFPT-PHONON RESCU documentation input reference tutorial"
+      ]
+    }
+  },
+  "enforcement": {
+    "prompt_numeric_scan_inference": false,
+    "scope_changes_require_patch": true,
+    "canonical_or_registered_input_paths": true,
+    "executor_requires_validated_revision": true,
+    "unknown_calculations_require_documentation_evidence": true,
+    "unverified_capabilities_block_execution": true,
+    "workflow_confidence_policy_required": true
+  },
+  "provenance": {
+    "legacy_contract_kind": "",
+    "legacy_schema_version": 1
+  }
+}

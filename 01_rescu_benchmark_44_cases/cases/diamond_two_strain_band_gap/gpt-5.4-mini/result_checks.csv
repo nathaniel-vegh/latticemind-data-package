@@ -1,0 +1,7 @@
+check,required,outcome,extracted_value,check_detail
+band_run_completed,yes,pass,2/2,Both terminal RESCU band stages returned zero and wrote native band datasets
+all_steps_completed,yes,pass,4/4,Both SCF stages converged and both band stages completed
+rho_dependency_handoff_present,yes,pass,2/2,The MAT and HDF5 density bytes read by each terminal stage match the output from its matching SCF stage
+band_path_present,yes,pass,127 k-points per strain,"Both native band outputs supply the same FCC symmetry path, including the separate U-X segment"
+materials_project_lattice_match,yes,pass,2.503158 A and 2.545584 A,Both primitive vector lengths satisfy the case reference window and the two conventional constants match the request
+materials_project_band_gap_ev,no,pass,4.212722 eV and 4.099985 eV,Both terminal gaps are within the advisory 0.30 eV window about the 4.1145 eV reference

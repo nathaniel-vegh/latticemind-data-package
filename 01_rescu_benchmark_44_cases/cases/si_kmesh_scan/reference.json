@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "case_id": "si_kmesh_scan",
+  "title": "Small k-mesh convergence scan for silicon",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "three_runs_completed": {
+      "metric": "three_runs_completed",
+      "required": true,
+      "extractor": "three_runs_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "energy_spread_mev_per_atom": {
+      "metric": "energy_spread_mev_per_atom",
+      "required": true,
+      "extractor": "energy_spread_mev_per_atom",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "target_range": [
+        1e-06,
+        null
+      ],
+      "units": "meV/atom",
+      "min_point_count": 3,
+      "signature": "nonzero scan energy variation"
+    },
+    "all_steps_completed": {
+      "metric": "all_steps_completed",
+      "required": true,
+      "extractor": "all_steps_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "separate_scan_outputs_present": {
+      "metric": "separate_scan_outputs_present",
+      "required": true,
+      "extractor": "separate_scan_outputs_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "kpoint_scan_variation_present": {
+      "metric": "kpoint_scan_variation_present",
+      "required": true,
+      "extractor": "kpoint_scan_variation_present",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-149",
+      "materials_project_url": "https://materialsproject.org/materials/mp-149",
+      "materials_project_material_id": "mp-149",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        3.8493,
+        3.8493,
+        3.8493
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    },
+    "materials_project_electronic_character": {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "extractor": "materials_project_electronic_character",
+      "source": "Materials Project summary API, mp-149",
+      "materials_project_url": "https://materialsproject.org/materials/mp-149",
+      "materials_project_material_id": "mp-149",
+      "retrieved": "2026-05-05",
+      "target_value": 0.6105,
+      "units": "eV",
+      "is_metal": false,
+      "min_observed_gap_ev": 0.0
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-149",
+    "url": "https://materialsproject.org/materials/mp-149",
+    "retrieved": "2026-05-05",
+    "label": "diamond Si",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-149",
+      "formula_pretty": "Si",
+      "band_gap": 0.6105,
+      "is_metal": false,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 0.0,
+      "energy_above_hull": 0.0,
+      "is_stable": true,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fd-3m",
+        "hall": null,
+        "number": 227,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.5.0"
+      },
+      "lattice": {
+        "a": 3.8492784033699095,
+        "b": 3.8492794116013456,
+        "c": 3.849278,
+        "alpha": 60.00001213094421,
+        "beta": 60.00000346645984,
+        "gamma": 60.0000109754579,
+        "volume": 40.32952684741405
+      },
+      "conventional_lattice": {
+        "a": 5.443702372939453,
+        "b": 5.443702372939453,
+        "c": 5.443702372939453,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 161.31810738968053
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

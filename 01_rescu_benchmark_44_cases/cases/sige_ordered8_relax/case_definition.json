@@ -1,0 +1,189 @@
+{
+  "case_id": "sige_ordered8_relax",
+  "group": "structure relaxation",
+  "title": "Ordered 8-atom Si0.75Ge0.25 relaxation",
+  "prompt": "Create a relaxation workflow for an ordered 8-atom Si0.75Ge0.25 alloy cell. Use PBE, an explicit periodic cell, and write the relaxed structure to a file outside the savepath.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "moderate",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "property_dos_band",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/basic_tutorials/eos_and_geometry_optimization/eos_and_geometry_optimization",
+    "tutorials/band_offset/band_offset"
+  ],
+  "expected_steps": [
+    "relaxation"
+  ],
+  "expected_files": [
+    "project_root/inputs/relaxation.input"
+  ],
+  "tags": [
+    "sige",
+    "alloy",
+    "relaxation"
+  ],
+  "reference_checks": [
+    {
+      "metric": "relaxation_converged",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "relaxed_structure_output_requested",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "relaxation_converged",
+    "automatic_metrics": [
+      "relaxation_converged",
+      "relaxed_structure_output_requested",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 4,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 4,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "relaxation_converged",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "relaxed_structure_output_requested",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "relaxation_converged",
+      "relaxed_structure_output_requested",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "sige_ordered8_relax",
+    "template_ids": [
+      "relaxation"
+    ],
+    "expected_instances": [
+      {
+        "id": "relaxation",
+        "calculation_type": "relaxation",
+        "input_path": "project_root/inputs/relaxation.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "relaxed_structure",
+          "relaxation_process"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/relaxation.rst",
+          "rst_manual/input_reference/md_relaxation/relaxation/sr_input.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": false
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": false,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 4,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 4,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "relaxation_converged",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "relaxed_structure_output_requested",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "scientific_rationale": "Ordered SiGe alloy chemistry is useful, but reference scoring must avoid ambiguous alloy lattice proxies.",
+  "primary_reference_metrics": [
+    "relaxation_converged",
+    "relaxed_structure_output_requested",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-972751",
+  "repair_cycles_before_execution": {
+    "gpt-5.4-mini": 1,
+    "gemini-3-flash-preview": 1,
+    "claude-sonnet-4.6": 1
+  }
+}

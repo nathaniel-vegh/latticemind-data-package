@@ -1,0 +1,260 @@
+{
+  "case_id": "al_kmesh_scan",
+  "group": "total energy",
+  "title": "Three-point aluminum k-mesh scan",
+  "prompt": "Set up a compact convergence study for fcc aluminum that compares 6x6x6, 8x8x8, and 10x10x10 k-point meshes at fixed geometry. Keep the three SCF runs separate and solver-ready.",
+  "study_set": "main",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "fix_in_place",
+  "expected_cost_class": "multi_point_scan",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "getting_started/bandstructure/bs_basics",
+    "getting_started/dos/dos_basics"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "self-consistent",
+    "self-consistent"
+  ],
+  "expected_files": [
+    "project_root/inputs/scf_k666.input",
+    "project_root/inputs/scf_k888.input",
+    "project_root/inputs/scf_k101010.input"
+  ],
+  "tags": [
+    "aluminum",
+    "metal",
+    "k-point",
+    "scan"
+  ],
+  "reference_checks": [
+    {
+      "metric": "three_runs_completed",
+      "required": true,
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "all_steps_completed",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "separate_scan_outputs_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "kpoint_scan_variation_present",
+      "required": true,
+      "source": "harness structural check",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    },
+    {
+      "metric": "materials_project_electronic_character",
+      "required": true,
+      "source": "Materials Project summary API reference",
+      "reference_artifact": "reference.json"
+    }
+  ],
+  "scoring_policy": {
+    "mode": "automatic",
+    "primary_metric": "three_runs_completed",
+    "automatic_metrics": [
+      "three_runs_completed",
+      "all_steps_completed",
+      "separate_scan_outputs_present",
+      "kpoint_scan_variation_present",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ],
+    "human_review_metrics": [],
+    "human_expert_review_required": false,
+    "objective_readiness": {
+      "metric_count": 6,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 6,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "three_runs_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "separate_scan_outputs_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "kpoint_scan_variation_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": true,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    },
+    "diagnostic_metrics": [],
+    "primary_reference_metrics": [
+      "three_runs_completed",
+      "all_steps_completed",
+      "separate_scan_outputs_present",
+      "kpoint_scan_variation_present",
+      "materials_project_lattice_match",
+      "materials_project_electronic_character"
+    ]
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "al_kmesh_scan",
+    "template_ids": [
+      "kmesh_scan"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf_1",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf_k666.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      },
+      {
+        "id": "scf_2",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf_k888.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      },
+      {
+        "id": "scf_3",
+        "calculation_type": "self-consistent",
+        "input_path": "project_root/inputs/scf_k101010.input",
+        "execution_required": true,
+        "requires": [],
+        "produces": [
+          "rho"
+        ],
+        "manual_paths": [
+          "rst_manual/getting_started/inputformat.rst",
+          "rst_manual/tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst"
+        ]
+      }
+    ],
+    "required_dependency_edges": [],
+    "allowed_continuation_artifacts": [],
+    "physical_variation": {
+      "required": true,
+      "parameter": "kpoint.gridn",
+      "minimum_distinct_values": 3,
+      "all_instances_need_unique_savepath": true
+    },
+    "enforcement": {
+      "calculation_type_strict": true,
+      "canonical_or_registered_input_paths": true,
+      "unique_savepaths_for_repeated_instances": true,
+      "reject_substituted_workflow_family": true,
+      "validate_dependency_handoffs": true
+    },
+    "objective_readiness": {
+      "metric_count": 6,
+      "automatic_structural_metric_count": 0,
+      "frozen_reference_metric_count": 6,
+      "tolerance_without_target_count": 0,
+      "human_oracle_metric_count": 0,
+      "fully_objective": true,
+      "metrics": [
+        {
+          "metric": "three_runs_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "all_steps_completed",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "separate_scan_outputs_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "kpoint_scan_variation_present",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_lattice_match",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        },
+        {
+          "metric": "materials_project_electronic_character",
+          "state": "frozen_reference",
+          "has_tolerance": false,
+          "has_frozen_reference": true
+        }
+      ]
+    }
+  },
+  "primary_reference_metrics": [
+    "three_runs_completed",
+    "all_steps_completed",
+    "separate_scan_outputs_present",
+    "kpoint_scan_variation_present",
+    "materials_project_lattice_match",
+    "materials_project_electronic_character"
+  ],
+  "mp_reference_id": "mp-134"
+}

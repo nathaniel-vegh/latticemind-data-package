@@ -1,0 +1,17 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/eos_1';
+element(1).species = 'C';
+element(1).path = './pseudopotentials/C_PBE_TM_DZP.mat';
+atom.fracxyz = [...
+    0.0 0.0 0.0;
+    0.25 0.25 0.25;
+];
+atom.element = [1 1];
+domain.latvec = [1.7086795 1.7086795 0; 1.7086795 0 1.7086795; 0 1.7086795 1.7086795];
+domain.lowres = 0.25;
+units.latvec = 'Angstrom';
+units.length = 'Angstrom';
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [5 5 5];
+option.maxSCFiteration = 100;

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "case_id": "pbtio3_tetragonal_scf",
+  "title": "Tetragonal PbTiO3 ferroelectric SCF",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "self_consistent_run_completed": {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "extractor": "self_consistent_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "polar_structure_preserved": {
+      "metric": "polar_structure_preserved",
+      "required": true,
+      "extractor": "polar_structure_preserved",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "descriptor": {
+        "species_counts": {
+          "Pb": 1,
+          "Ti": 1,
+          "O": 3
+        },
+        "min_atom_count": 5,
+        "prototype": "polar tetragonal ABO3 perovskite"
+      },
+      "units": "structure_descriptor",
+      "signature": "polar_structure_preserved"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-20459",
+      "materials_project_url": "https://materialsproject.org/materials/mp-20459",
+      "materials_project_material_id": "mp-20459",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        3.8796,
+        3.8796,
+        4.2859
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-20459",
+    "url": "https://materialsproject.org/materials/mp-20459",
+    "retrieved": "2026-05-05",
+    "label": "tetragonal PbTiO3",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-20459",
+      "formula_pretty": "TiPbO3",
+      "band_gap": 1.812999999999999,
+      "is_metal": false,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 0.0,
+      "energy_above_hull": 0.0,
+      "is_stable": true,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Tetragonal",
+        "symbol": "P4mm",
+        "hall": null,
+        "number": 99,
+        "point_group": "4mm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.5.0"
+      },
+      "lattice": {
+        "a": 3.8795519,
+        "b": 3.8795519,
+        "c": 4.2858876200000005,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 64.50656431866489
+      },
+      "conventional_lattice": {
+        "a": 3.8795519,
+        "b": 3.8795519,
+        "c": 4.2858876200000005,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 64.50656431866489
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

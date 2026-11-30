@@ -1,9 +1,0 @@
-arm,label,n_cases,reference_pass,reference_pass_pct,ci_low,ci_high,delta_vs_full_pp,execution_pct,validator_pct,false_confidence_pct,tokens_per_run,tokens_per_success,cases_3of3,cases_0of3,cases_split,build_up_stage,is_baseline,repeat_mean_pct,repeat_sd_pp
-latticemind_full_gpt_5_4_mini,LatticeMind (full),69,69,100.0,94.7,100.0,0.0,100.0,100.0,0.0,48938,48938,23,0,0,4,False,100.0,0.0
-latticemind_ablate_no_contract_gpt_5_4_mini,- Workflow contract,69,60,87.0,77.0,93.0,-13.0,91.3,95.7,5.8,61630,70874,20,3,0,,False,87.0,0.0
-latticemind_ablate_no_docs_gpt_5_4_mini,- Documentation,69,58,84.1,73.7,90.9,-15.9,88.4,97.1,11.6,20946,24918,16,2,5,,False,84.1,2.5
-latticemind_ablate_no_repair_gpt_5_4_mini,- Recovery loop,69,55,79.7,68.8,87.5,-20.3,84.1,89.9,15.9,46177,57931,17,3,3,3,False,79.7,6.6
-latticemind_repair_only_gpt_5_4_mini,Trial-and-repair,69,49,71.0,59.4,80.4,-29.0,76.8,76.8,18.8,72238,101723,10,3,10,,True,71.0,2.5
-latticemind_ablate_no_validator_gpt_5_4_mini,- Validation gate,69,40,58.0,46.2,68.9,-42.0,63.8,72.5,17.4,47569,82057,8,5,10,2,False,58.0,9.1
-direct_llm_docs_only_gpt_5_4_mini,Direct LLM (+docs),69,1,1.4,0.3,7.8,-98.6,1.4,1.4,0.0,8318,573937,0,22,1,1,False,1.4,2.5
-direct_llm_no_docs_gpt_5_4_mini,Direct LLM,69,0,0.0,0.0,5.3,-100.0,0.0,0.0,0.0,1394,0,0,23,0,0,False,0.0,0.0

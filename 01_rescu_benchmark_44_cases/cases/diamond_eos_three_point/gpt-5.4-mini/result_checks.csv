@@ -1,0 +1,7 @@
+check,required,outcome,extracted_value,check_detail
+three_runs_completed,yes,pass,,executed 3/3 required run(s)
+minimum_energy_point_identified,yes,pass,2.51906,minimum energy point index 1 identified from 3 EOS point(s)
+all_steps_completed,yes,pass,,"executed 3/3 expected step(s); completed calc types ['self-consistent', 'self-consistent', 'self-consistent']; expected calc coverage ['self-consistent', 'self-consistent', 'self-consistent']"
+separate_scan_outputs_present,yes,pass,,unique info.savepath values 3/3
+eos_scan_variation_present,yes,pass,,SCF-like inputs 3/3; unique lattice signatures 3/3; unique savepaths 3/3
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 2.4749, 2.4749, 2.4749 [from eos_1.input]","project_root/inputs/eos_1.input: observed 2.475, 2.475, 2.475 A; MP target 2.524, 2.524, 2.524 A; allowed 0.2524, 0.2524, 0.2524 A"

@@ -1,0 +1,32 @@
+case,stage,elements,atom_counts,kpoints_type,kpoints_line4,first_vector_A,spin1_gap_eV,xml_status,outcar_footer,effective_ISPIN,effective_ICHARG,last_scf_count
+ge_scf_primitive_cell,scf,Ge,2,Gamma,8 8 8,4.002224381515859,0.04709999999999992,complete XML,True,1,2,14
+diamond_scf_reference_cell,scf,C,2,Gamma,8 8 8,,,truncated XML,False,,,
+nacl_rocksalt_scf,scf,Na Cl,1 1,Gamma,8 8 8,5.64,1.4877000000000002,complete XML,True,1,2,17
+al_kmesh_scan,scf12,Al,1,Gamma,12 12 12,2.8637824638055176,0.18109999999999982,complete XML,True,1,2,10
+al_kmesh_scan,scf16,Al,1,Gamma,16 16 16,2.8637824638055176,0.10989999999999966,complete XML,True,1,2,10
+al_kmesh_scan,scf8,Al,1,Gamma,8 8 8,2.8637824638055176,0.4541000000000004,complete XML,True,1,2,10
+diamond_eos_three_point_compact,scf1,C,2,Gamma,6 6 6,,,truncated XML,False,1,2,
+si_scf_dos_fixed_cell,scf,Si,2,Gamma,4 4 4,3.846660889654819,0.7115999999999998,complete XML,True,1,2,10
+si_scf_dos_fixed_cell,dos,Si,2,Gamma,8 8 8,3.846660889654819,0.6288,complete XML,True,1,2,10
+fe_spin_dos,scf,Fe,2,Monkhorst-Pack,9 9 9,2.482028807246201,0.05150000000000077,complete XML,True,2,2,15
+fe_spin_dos,dos,Fe,2,Monkhorst-Pack,21 21 21,,,truncated XML,False,2,11,
+gaas_scf_band_structure,scf,Ga As,1 1,Gamma,8 8 8,3.9951533137039936,0.5941000000000001,complete XML,True,1,2,12
+gaas_scf_band_structure,band,Ga As,1 1,Line-mode,Reciprocal,,,truncated XML,False,1,11,
+diamond_scf_band_fixed_cell,scf,C,2,Gamma,8 8 8,,,truncated XML,False,,,
+ta_bcc_reference_cell,scf,Ta,1,Gamma,15 15 15,2.3334523779156067,0.025299999999999656,complete XML,True,1,2,12
+nb_bcc_scf_dos,scf,Nb,1,Monkhorst-Pack,12 12 12,2.866544086526492,0.06020000000000003,complete XML,True,1,2,12
+nb_bcc_scf_dos,dos,Nb,1,Monkhorst-Pack,24 24 24,,,truncated XML,False,1,11,
+mgb2_scf_dos,scf,Mg B,1 2,Gamma,12 12 10,3.09,0.08290000000000042,complete XML,True,1,2,13
+mgb2_scf_dos,dos,Mg B,1 2,Gamma,24 24 18,,,truncated XML,False,1,11,
+bn_zincblende_scf_band,scf,B N,1 1,Gamma,3 3 3,2.563969188582421,5.5379,complete XML,True,1,2,11
+bn_zincblende_scf_band,band,B N,1 1,Line-mode,Reciprocal,2.563969188582421,3.940599999999999,complete XML,True,1,2,11
+zno_wurtzite_scf_band,scf,Zn O,2 2,Gamma,6 6 4,3.25,0.42220000000000013,complete XML,True,1,2,15
+zno_wurtzite_scf_band,band,Zn O,2 2,Line-mode,Reciprocal,,,truncated XML,False,1,11,
+gan_wurtzite_scf_band,scf,Ga N,2 2,Gamma,8 8 6,,,truncated XML,False,2,2,
+diamond_band_compressed_cell,scf,C,2,Gamma,8 8 8,,,truncated XML,False,,,
+diamond_two_strain_band_gap,scf354,C,2,Gamma,5 5 5,2.5031580054003784,4.1959,complete XML,True,1,2,9
+diamond_two_strain_band_gap,scf360,C,2,Gamma,5 5 5,2.545584412271571,4.079199999999998,complete XML,True,1,2,9
+diamond_two_strain_band_gap,band354,C,2,Line-mode,Reciprocal,2.5031580054003784,4.593300000000001,complete XML,True,1,2,9
+diamond_two_strain_band_gap,band360,C,2,Line-mode,Reciprocal,2.545584412271571,4.488200000000001,complete XML,True,1,2,9
+fe_spin_scf_dos_chain,scf,Fe,1,Gamma,12 12 12,2.8665,0.16400000000000003,complete XML,True,2,2,14
+fe_spin_scf_dos_chain,dos,Fe,1,Gamma,24 24 24,,,truncated XML,False,2,11,

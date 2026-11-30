@@ -1,0 +1,14 @@
+[
+  {
+    "inputs": [
+      "scf.input"
+    ],
+    "expected_outputs_present": false
+  },
+  {
+    "inputs": [
+      "scf.input"
+    ],
+    "expected_outputs_present": true
+  }
+]

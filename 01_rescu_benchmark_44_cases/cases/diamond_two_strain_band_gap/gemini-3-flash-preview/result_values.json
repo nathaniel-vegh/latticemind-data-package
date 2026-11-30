@@ -1,0 +1,130 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/strain_1_scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          2.5031580054003784,
+          2.5031580054003784,
+          2.5031580054003784
+        ]
+      },
+      {
+        "source": "project_root/inputs/strain_1_scf.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          3.5399999999999996,
+          3.5399999999999996,
+          3.5399999999999996
+        ]
+      },
+      {
+        "source": "project_root/inputs/strain_2_scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          2.545584412271571,
+          2.545584412271571,
+          2.545584412271571
+        ]
+      },
+      {
+        "source": "project_root/inputs/strain_2_scf.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          3.6,
+          3.6,
+          3.6
+        ]
+      },
+      {
+        "source": "project_root/results/strain_1_band.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5031580040230152,
+          2.5031580040230152,
+          2.5031580040230152
+        ]
+      },
+      {
+        "source": "project_root/results/strain_1_band.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5031580040230152,
+          2.5031580040230152,
+          2.5031580040230152
+        ]
+      },
+      {
+        "source": "project_root/results/strain_1_scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5031580040230152,
+          2.5031580040230152,
+          2.5031580040230152
+        ]
+      },
+      {
+        "source": "project_root/results/strain_1_scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5031580040230152,
+          2.5031580040230152,
+          2.5031580040230152
+        ]
+      },
+      {
+        "source": "project_root/results/strain_2_band.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.545584410870863,
+          2.545584410870863,
+          2.545584410870863
+        ]
+      },
+      {
+        "source": "project_root/results/strain_2_band.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.545584410870863,
+          2.545584410870863,
+          2.545584410870863
+        ]
+      },
+      {
+        "source": "project_root/results/strain_2_scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.545584410870863,
+          2.545584410870863,
+          2.545584410870863
+        ]
+      },
+      {
+        "source": "project_root/results/strain_2_scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.545584410870863,
+          2.545584410870863,
+          2.545584410870863
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/strain_1_scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 12
+  },
+  "materials_project_band_gap_ev": {
+    "metric": "materials_project_band_gap_ev",
+    "value": 4.16957958179705,
+    "units": "eV",
+    "source_file": "project_root/results/strain_1_band.mat",
+    "confidence": 1.0,
+    "failure_reason": "",
+    "dataset": "band/bandGap",
+    "preferred_gap_source": "band_or_scf"
+  }
+}

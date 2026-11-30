@@ -1,0 +1,9 @@
+[
+  {
+    "inputs": [
+      "scf.input",
+      "phonon.input"
+    ],
+    "expected_outputs_present": true
+  }
+]

@@ -1,0 +1,49 @@
+LCAO.status = true;
+info.calculationType = 'relaxation';
+
+% --- output routing ---
+info.savepath = './results/relax';
+info.outfile  = './results/relax.out';
+
+% --- structure ---
+atom.xyz = 'xyz/slab_InGaN_x038_110_3x3.xyz';
+
+% --- pseudopotentials / NAO basis (TM-DZP) ---
+element(1).species = 'Ga';
+element(1).path    = './Ga_PBE_TM_DZP.mat';
+
+element(2).species = 'In';
+element(2).path    = './In_PBE_TM_DZP.mat';
+
+element(3).species = 'N';
+element(3).path    = './N_PBE_TM_DZP.mat';
+
+% --- lattice vectors (Å) ---
+domain.latvec = [
+  15.555000000000, 0.000000000000, 0.000000000000;
+  0.000000000000, 16.570530076011, 0.000000000000;
+  0.000000000000, 0.000000000000, 63.780000000000
+];
+units.domain.latvec = 'Angstrom';
+units.atom.xyz      = 'Angstrom';
+
+% --- converged grid + kpoints ---
+domain.lowres = 0.14;
+kpoint.gridn  = [2,2,1];
+
+% --- XC ---
+functional.list = {'XC_GGA_X_PBE','XC_GGA_C_PBE'};
+
+% --- relaxation controls ---
+sr.method = 'qn';
+sr.tol    = 0.01;
+sr.tol    = 1e-2;
+sr.maxit  = 5;
+sr.relaxedstructure = './results/relaxed.xyz';
+
+% Optional: freeze bottom layers by providing a 10-column xyz mask:
+% sr.moveableAtomList = './moveable_mask.xyz';
+
+% --- misc ---
+eigensolver.emptyBand = 2;
+smi.lwork = 1000000;

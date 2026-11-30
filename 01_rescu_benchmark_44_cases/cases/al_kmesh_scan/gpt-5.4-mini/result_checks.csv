@@ -1,0 +1,7 @@
+check,required,outcome,extracted_value,check_detail
+three_runs_completed,yes,pass,,executed 3/3 required run(s)
+all_steps_completed,yes,pass,,"executed 3/3 expected step(s); completed calc types ['self-consistent', 'self-consistent', 'self-consistent']; expected calc coverage ['self-consistent', 'self-consistent', 'self-consistent']"
+separate_scan_outputs_present,yes,pass,,unique info.savepath values 3/3
+kpoint_scan_variation_present,yes,pass,,unique kpoint.gridn values 3/3
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 2.8638, 2.8638, 2.8638 [from scf_k666.input]","project_root/inputs/scf_k666.input: observed 2.864, 2.864, 2.864 A; MP target 2.856, 2.856, 2.856 A; allowed 0.2856, 0.2856, 0.2856 A"
+materials_project_electronic_character,yes,pass,"band_gap=0 eV, dos_at_fermi=None","MP classifies material as metallic; band-preferred gap=0.0 (dos gap=0.0), DOS@EF=None; thresholds gap<=0.25, DOS@EF>=1e-06"

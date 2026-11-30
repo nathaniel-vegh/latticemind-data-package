@@ -1,0 +1,33 @@
+LCAO.status = true;
+info.calculationType = 'dos';
+
+% --- output routing (prefix, NOT a directory) ---
+info.savepath = 'results/pdos/pdos_regionB_mid';
+info.outfile  = 'results/pdos/pdos_regionB_mid.out';
+
+% --- read converged SCF charge density / eigenvalues ---
+rho.in = 'results/scf';
+
+% --- k-point sampling for DOS ---
+kpoint.sampling = 'gauss';
+kpoint.gridn    = [1,1,1];
+kpoint.sigma    = 0.050000;
+
+% --- IMPORTANT: force band coverage for a wide DOS window ---
+% RESCU warns that DOS range can be limited by band coverage and suggests increasing eigensolver.bandi.
+% We therefore force band indices explicitly in the DOS step:
+eigensolver.bandi = [1, 3200];
+
+% --- Secondary knob: also request extra empty bands beyond valence (kept for flexibility) ---
+% Note: if eigensolver.bandi is set, emptyBand may not change the effective band window,
+% but we keep it in case your RESCU build uses it for internal heuristics.
+eigensolver.emptyBand = 400;
+
+% --- energy units + DOS grid ---
+units.energy   = 'eV';
+dos.status     = true;
+dos.range      = [-8.000000,14.000000];
+dos.resolution = 0.020000;
+
+dos.projAtom = [193:201, 203:217, 219:229, 231:233, 235:249, 251:256];
+dos.projL = [0,1,2];

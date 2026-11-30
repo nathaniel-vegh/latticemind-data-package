@@ -1,0 +1,10 @@
+[
+  {
+    "inputs": [
+      "eos_1.input",
+      "eos_2.input",
+      "eos_3.input"
+    ],
+    "expected_outputs_present": true
+  }
+]

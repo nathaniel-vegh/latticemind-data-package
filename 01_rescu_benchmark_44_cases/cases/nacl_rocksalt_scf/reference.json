@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "case_id": "nacl_rocksalt_scf",
+  "title": "NaCl rocksalt reference-cell SCF",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "self_consistent_run_completed": {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "extractor": "self_consistent_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "reusable_density_written": {
+      "metric": "reusable_density_written",
+      "required": true,
+      "extractor": "reusable_density_written",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-22862",
+      "materials_project_url": "https://materialsproject.org/materials/mp-22862",
+      "materials_project_material_id": "mp-22862",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        5.588,
+        5.588,
+        5.588
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-22862",
+    "url": "https://materialsproject.org/materials/mp-22862",
+    "retrieved": "2026-05-05",
+    "label": "rocksalt NaCl",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-22862",
+      "formula_pretty": "NaCl",
+      "band_gap": 5.0037,
+      "is_metal": false,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 0.0,
+      "energy_above_hull": 0.0,
+      "is_stable": true,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": null,
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.6.0"
+      },
+      "lattice": {
+        "a": 3.9514029221314546,
+        "b": 3.9514021724801687,
+        "c": 3.951402,
+        "alpha": 59.999984700652746,
+        "beta": 59.999990976469185,
+        "gamma": 59.99999737523848,
+        "volume": 43.625325465502776
+      },
+      "conventional_lattice": {
+        "a": 5.588126435439935,
+        "b": 5.588126435439935,
+        "c": 5.588126435439935,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 174.50130186202978
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

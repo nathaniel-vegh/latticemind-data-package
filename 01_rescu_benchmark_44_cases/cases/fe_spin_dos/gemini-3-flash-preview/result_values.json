@@ -1,0 +1,123 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          2.482028807246201,
+          2.482028807246201,
+          2.482028807246201
+        ]
+      },
+      {
+        "source": "project_root/results/dos/dos.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4820288058804643,
+          2.4820288058804643,
+          2.4820288058804643
+        ]
+      },
+      {
+        "source": "project_root/results/dos/dos.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4820288058804643,
+          2.4820288058804643,
+          2.4820288058804643
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4820288058804643,
+          2.4820288058804643,
+          2.4820288058804643
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4820288058804643,
+          2.4820288058804643,
+          2.4820288058804643
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 5
+  },
+  "materials_project_electronic_character": {
+    "metric": "materials_project_electronic_character",
+    "value": {
+      "band_gap": {
+        "metric": "materials_project_band_gap_ev",
+        "value": 0.0,
+        "units": "eV",
+        "source_file": "project_root/results/scf.mat",
+        "confidence": 1.0,
+        "failure_reason": "",
+        "dataset": "energy/Ebg",
+        "preferred_gap_source": "band_or_scf"
+      },
+      "dos_at_fermi": {
+        "metric": "dos_at_fermi",
+        "value": 23.875441347249502,
+        "units": "states/eV",
+        "source_file": "project_root/results/dos/dos.mat",
+        "confidence": 0.9,
+        "failure_reason": "",
+        "efermi_ev": -0.7611419655241587
+      }
+    },
+    "units": "electronic_signature",
+    "source_file": "",
+    "confidence": 0.75,
+    "failure_reason": ""
+  },
+  "materials_project_magnetic_character": {
+    "metric": "materials_project_magnetic_character",
+    "value": {
+      "structure_motif": {
+        "metric": "structure_motif",
+        "value": {
+          "species_counts": {
+            "Fe": 1
+          },
+          "atom_count": 1,
+          "lattice_lengths_angstrom": [
+            2.482028807246201,
+            2.482028807246201,
+            2.482028807246201
+          ],
+          "has_2d_vacuum_axis": false,
+          "has_spin_setting": true
+        },
+        "units": "descriptor",
+        "source_file": "project_root/inputs/scf.input",
+        "confidence": 0.85,
+        "failure_reason": ""
+      },
+      "magnetic_moment_muB": {
+        "metric": "magnetic_moment_muB",
+        "value": 2.37333678890434,
+        "units": "muB",
+        "source_file": "project_root/results/scf.mat",
+        "confidence": 0.7,
+        "failure_reason": "",
+        "dataset": "atom/magmom"
+      }
+    },
+    "units": "magnetic_signature",
+    "source_file": "",
+    "confidence": 0.75,
+    "failure_reason": ""
+  }
+}

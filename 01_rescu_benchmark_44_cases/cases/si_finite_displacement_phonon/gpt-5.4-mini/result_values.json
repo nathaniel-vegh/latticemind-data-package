@@ -1,0 +1,39 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/phonon.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.839589821842953,
+          3.839589821842953,
+          3.839589821842953
+        ]
+      },
+      {
+        "source": "project_root/results/1displaced.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          7.679179639460435,
+          7.679179639460435,
+          7.679179639460435
+        ]
+      },
+      {
+        "source": "project_root/results/phonon.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          7.679179639460435,
+          7.679179639460435,
+          7.679179639460435
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/phonon.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 3
+  }
+}

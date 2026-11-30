@@ -1,0 +1,14 @@
+# SCF for bcc Fe, collinear spin-polarized
+SYSTEM = bcc Fe SCF
+ENCUT = 520
+PREC = Accurate
+EDIFF = 1E-6
+ISMEAR = 1
+SIGMA = 0.2
+IBRION = -1
+NSW = 0
+ISPIN = 2
+MAGMOM = 2*3.0
+LCHARG = .TRUE.
+LWAVE = .TRUE.
+ALGO = Fast

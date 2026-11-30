@@ -1,0 +1,9 @@
+info.calculationType = 'dfpt-phonon';
+info.savepath = './results/phonon';
+rho.in = './results/scf.mat';
+psi.in = './results/scf.h5';
+dfpt.qpointGridn = [1,1,1];
+mixing.tol = 1e-5*[1 1];
+symmetry.spacesymmetry = 1;
+symmetry.pointsymmetry = 1;
+symmetry.timereversal = 1;

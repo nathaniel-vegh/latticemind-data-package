@@ -1,0 +1,12 @@
+SYSTEM = GaAs zinc blende SCF
+ENCUT = 400
+PREC = Accurate
+EDIFF = 1E-6
+ISMEAR = 0
+SIGMA = 0.05
+IBRION = -1
+NSW = 0
+ISIF = 2
+ISPIN = 1
+LCHARG = .TRUE.
+LWAVE = .FALSE.

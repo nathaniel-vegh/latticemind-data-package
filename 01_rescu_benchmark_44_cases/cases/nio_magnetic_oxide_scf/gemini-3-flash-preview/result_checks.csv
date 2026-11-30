@@ -1,0 +1,6 @@
+check,required,outcome,extracted_value,check_detail
+spin_polarized_run_completed,yes,pass,,spin-related input and completed run found
+magnetic_assumption_documented,yes,pass,"{""species_counts"": {""Ni"": 1, ""O"": 1}, ""atom_count"": 2, ""lattice_lengths_angstrom"": [2.960189402352492, 2.960189402352492, 2.960189402352492], ""has_2d_vacuum_axis"": false, ""has_spin_setting"": true}","structure descriptor matched observed species counts {'Ni': 1, 'O': 1}"
+spin_seed_present,yes,pass,,project_root/inputs/scf.input defines spin.type='collinear' with magmom keyword
+materials_project_lattice_match,yes,pass,"lattice lengths (A) 2.9602, 2.9602, 2.9602 [from scf.input]","project_root/inputs/scf.input: observed 2.96, 2.96, 2.96 A; MP target 2.96, 2.96, 2.96 A (conventional/primitive-cell equivalent); allowed 0.3552, 0.3552, 0.3552 A"
+materials_project_magnetic_character,yes,pass,"structure_motif={'species_counts': {'Ni': 1, 'O': 1}, 'atom_count': 2, 'lattice_lengths_angstrom': [2.960189402352492, 2.960189402352492, 2.960189402352492], 'has_2d_vacuum_axis': False, 'has_spin_setting': True} descriptor; magnetic_moment_muB=0.0574393 muB","MP magnetic=True (FM); observed spin setting=True, moment=0.05743927998779633; required spin setting or moment>=0.05"

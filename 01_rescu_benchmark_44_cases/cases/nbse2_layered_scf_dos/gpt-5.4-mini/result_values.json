@@ -1,0 +1,85 @@
+{
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.4990476041734553,
+          3.4990476041734553,
+          13.413739
+        ]
+      },
+      {
+        "source": "project_root/results/dos.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.499047602248104,
+          3.499047602248104,
+          13.413738992619088
+        ]
+      },
+      {
+        "source": "project_root/results/dos.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.499047602248104,
+          3.499047602248104,
+          13.413738992619088
+        ]
+      },
+      {
+        "source": "project_root/results/scf.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.499047602248104,
+          3.499047602248104,
+          13.413738992619088
+        ]
+      },
+      {
+        "source": "project_root/results/scf.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.499047602248104,
+          3.499047602248104,
+          13.413738992619088
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 5
+  },
+  "materials_project_electronic_character": {
+    "metric": "materials_project_electronic_character",
+    "value": {
+      "band_gap": {
+        "metric": "materials_project_band_gap_ev",
+        "value": 0,
+        "units": "eV",
+        "source_file": "project_root/results/scf.mat",
+        "confidence": 1.0,
+        "failure_reason": "",
+        "dataset": "energy/ksnrg + energy/EFermi",
+        "preferred_gap_source": "band_or_scf"
+      },
+      "dos_at_fermi": {
+        "metric": "dos_at_fermi",
+        "value": 177.9598250875037,
+        "units": "states/eV",
+        "source_file": "project_root/results/dos.mat",
+        "confidence": 0.9,
+        "failure_reason": "",
+        "efermi_ev": -1.3290803493170276
+      }
+    },
+    "units": "electronic_signature",
+    "source_file": "",
+    "confidence": 0.75,
+    "failure_reason": ""
+  }
+}

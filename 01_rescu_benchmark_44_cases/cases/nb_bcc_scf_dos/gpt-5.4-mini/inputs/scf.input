@@ -1,0 +1,25 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+units.length = 'Angstrom';
+element(1).species = 'Nb';
+element(1).path = './pseudopotentials/Nb_PBE_TM_DZP.mat';
+atom.fracxyz = [...
+    0.0 0.0 0.0;
+];
+atom.element = [1];
+domain.latvec = [...
+    -1.9110293910176612 1.9110293910176612 1.9110293910176612;
+    1.9110293910176612 -1.9110293910176612 1.9110293910176612;
+    1.9110293910176612 1.9110293910176612 -1.9110293910176612;
+];
+domain.lowres = 0.5;
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [12 12 12];
+kpoint.sampling = 'tetrahedron+blochl';
+mixing.type = 'density';
+mixing.beta = 0.3;
+mixing.maxhistory = 8;
+mixing.tol = 1e-05;
+option.maxscfiteration = 100;
+option.savedensity = true;

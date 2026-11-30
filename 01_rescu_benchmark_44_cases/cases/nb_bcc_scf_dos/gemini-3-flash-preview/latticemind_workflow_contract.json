@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "contract_kind": "dft_workflow",
+  "revision": 1,
+  "source": "planner",
+  "request": {
+    "user_goal": "Create a reusable two-step workflow for bcc niobium using the one-atom primitive cell with lattice constant 3.31 A: first SCF, then DOS using the saved density. Keep the setup small but physically reasonable for a superconducting metal.",
+    "response_mode": "tutorial",
+    "target_observables": [
+      "total_energy",
+      "density_of_states"
+    ],
+    "required_methods": [],
+    "explicit_exclusions": [],
+    "raw_prompt_summary": "Create a reusable two-step workflow for bcc niobium using the one-atom primitive cell with lattice constant 3.31 A: first SCF, then DOS using the saved density. Keep the setup small but physically reasonable for a superconducting metal."
+  },
+  "system": {
+    "materials": []
+  },
+  "methods": {
+    "xc": "unspecified",
+    "spin": {
+      "mode": "unspecified"
+    },
+    "convergence_profile": "laptop_safe",
+    "cost_profile": "laptop_safe"
+  },
+  "calculations": [
+    {
+      "id": "scf",
+      "role": "ground_state",
+      "calc_family": "scf",
+      "step": "SCF",
+      "calculation_type": "self-consistent",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/scf.input",
+      "execute": true,
+      "consumes": [],
+      "produces": [
+        "rho"
+      ],
+      "depends_on": [],
+      "output_path": "project_root/results/scf/rho.in",
+      "parameters_ref": "params.scf",
+      "validation_profile": "scf"
+    },
+    {
+      "id": "dos",
+      "role": "density_of_states",
+      "calc_family": "dos",
+      "step": "DOS",
+      "calculation_type": "dos",
+      "material_id": "primary",
+      "input_path": "project_root/inputs/dos.input",
+      "execute": true,
+      "consumes": [
+        "density"
+      ],
+      "produces": [
+        "dos"
+      ],
+      "depends_on": [
+        "scf"
+      ],
+      "output_path": "project_root/results/dos/dos.out",
+      "parameters_ref": "params.dos",
+      "validation_profile": "dos"
+    }
+  ],
+  "dependencies": [
+    {
+      "from": "scf",
+      "to": "dos",
+      "artifact": "rho",
+      "required": true,
+      "accepted_forms": []
+    }
+  ],
+  "scans": [],
+  "artifacts": [
+    {
+      "role": "rho",
+      "owner_calc": "scf",
+      "path_template": "project_root/results/scf/rho.in",
+      "required_after": "scf"
+    },
+    {
+      "role": "dos",
+      "owner_calc": "dos",
+      "path_template": "project_root/results/dos/dos.out",
+      "required_after": "dos"
+    }
+  ],
+  "validation": {
+    "prelaunch_required": true,
+    "minimum_launch_probability": 0.95,
+    "approval_required_below": 0.98,
+    "confidence_policy_tier": "high",
+    "workflow_confidence_policy_required": true,
+    "required_check_groups": [
+      "intent",
+      "structure",
+      "method",
+      "dependency",
+      "schema",
+      "execution_preflight",
+      "postprocess_readiness"
+    ]
+  },
+  "assumptions": [
+    "The primitive BCC cell uses lattice vectors [[-1.655, 1.655, 1.655], [1.655, -1.655, 1.655], [1.655, 1.655, -1.655]].",
+    "Results are separated into subdirectories to prevent file overwriting.",
+    "Post-processing scripts were auto-injected from RESCU output specifications so script_helper can extract key values after execution."
+  ],
+  "open_questions": [],
+  "documentation_evidence": [
+    {
+      "source": "tutorials/band_offset/band_offset.rst - band offset",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/band_offset/band_offset/",
+      "title": "band_offset.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/advanced_tutorials/p_in_si/p_in_si.rst - SCF and impurity state analysis of P-in-Si donor system",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/advanced_tutorials/p_in_si/p_in_si/",
+      "title": "p_in_si.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/basic_tutorials/numerical_convergence/numerical_convergence.rst - numerical convergence",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/basic_tutorials/numerical_convergence/numerical_convergence/",
+      "title": "numerical_convergence.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    },
+    {
+      "source": "tutorials/advanced_tutorials/si_doping_pc/si_doping_pc.rst - DFT on a windows PC phosphorus doping in silicon tutorial",
+      "url": "https://docs.nanoacademic.com/rescu/tutorials/advanced_tutorials/si_doping_pc/si_doping_pc/",
+      "title": "si_doping_pc.rst",
+      "snippet": "",
+      "supports": [],
+      "source_type": "doc"
+    }
+  ],
+  "capability_resolution": {
+    "status": "ready",
+    "calculations": [
+      {
+        "calculation_id": "scf",
+        "step": "SCF",
+        "calculation_type": "self-consistent",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "self-consistent SCF RESCU documentation input reference tutorial"
+      },
+      {
+        "calculation_id": "dos",
+        "step": "DOS",
+        "calculation_type": "dos",
+        "support_level": "deterministic",
+        "deterministic_render": true,
+        "documentation_verified": true,
+        "requires_human_review": false,
+        "docs_query": "dos DOS RESCU documentation input reference tutorial"
+      }
+    ],
+    "documentation_queries": [
+      "self-consistent SCF RESCU documentation input reference tutorial",
+      "dos DOS RESCU documentation input reference tutorial"
+    ],
+    "policy": {
+      "unknown_calculations_require_documentation_evidence": true,
+      "unverified_capabilities_block_execution": true,
+      "documented_llm_render_requires_human_review": true
+    }
+  },
+  "confidence_policy": {
+    "schema_version": 1,
+    "base_tier": "high",
+    "effective_tier": "high",
+    "families": [
+      "standard_electronic_structure"
+    ],
+    "reasons": [],
+    "assumptions": [],
+    "open_questions": [],
+    "questions": [],
+    "requires_human_review": false,
+    "clarification_required": false,
+    "autopilot_allowed": true,
+    "launch_policy": {
+      "minimum_launch_probability": 0.95,
+      "approval_required_below": 0.98,
+      "block_launch_until_questions_resolved": false,
+      "manual_review_required": false
+    }
+  },
+  "solver_bindings": {
+    "rescu": {
+      "binding_version": 1,
+      "required_input_keys": [
+        "info.calculationType"
+      ],
+      "method_rules": [],
+      "field_alias_policy": "canonicalize_before_validation",
+      "documentation_queries": [
+        "self-consistent SCF RESCU documentation input reference tutorial",
+        "dos DOS RESCU documentation input reference tutorial"
+      ]
+    }
+  },
+  "enforcement": {
+    "prompt_numeric_scan_inference": false,
+    "scope_changes_require_patch": true,
+    "canonical_or_registered_input_paths": true,
+    "executor_requires_validated_revision": true,
+    "unknown_calculations_require_documentation_evidence": true,
+    "unverified_capabilities_block_execution": true,
+    "workflow_confidence_policy_required": true
+  },
+  "provenance": {
+    "legacy_contract_kind": "",
+    "legacy_schema_version": 1
+  }
+}

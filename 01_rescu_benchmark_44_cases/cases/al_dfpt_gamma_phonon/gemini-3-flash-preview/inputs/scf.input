@@ -1,0 +1,26 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+atom.element = [1];
+atom.fracxyz = [...
+    0.0 0.0 0.0;
+];
+domain.latvec = [...
+    0.0 2.025 2.025;
+    2.025 0.0 2.025;
+    2.025 2.025 0.0;
+];
+domain.fourierInit = false;
+domain.lowres = 0.5;
+units.length = 'Angstrom';
+element(1).species = 'Al';
+element(1).path = './pseudopotentials/Al_PBE_TM_DZP.mat';
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [5 5 5];
+kpoint.sampling = 'gauss';
+kpoint.sigma = 0.025;
+option.saveWavefunction = 1;
+option.saveDensity = 1;
+option.maxSCFiteration = 100;
+diffop.method = 'fft';
+mixing.tol = [1e-08,1e-08];

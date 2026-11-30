@@ -1,0 +1,76 @@
+{
+  "case_id": "diamond_eos_three_point_compact",
+  "group": "solver-agnostic (VASP)",
+  "title": "Compact three-point diamond EOS study",
+  "prompt": "Set up a compact three-point equation-of-state study for diamond using lattice constants just below, near, and just above equilibrium. Keep the runs separate and ready for energy-volume comparison.",
+  "study_set": "solver_agnostic",
+  "quick_check": false,
+  "run_mode": "full",
+  "laptop_scale": "small",
+  "case_status": "simplified",
+  "expected_cost_class": "multi_point_scan",
+  "publication_eligible": true,
+  "source_tutorial_ids": [
+    "tutorials/advanced_tutorials/eos/eos"
+  ],
+  "expected_steps": [
+    "self-consistent",
+    "self-consistent",
+    "self-consistent"
+  ],
+  "tags": [
+    "diamond",
+    "equation-of-state",
+    "scan",
+    "solver:vasp",
+    "solver_agnostic_subset"
+  ],
+  "reference_checks": [],
+  "scoring_policy": {
+    "mode": "automatic",
+    "automatic_metrics": [],
+    "human_expert_review_required": false,
+    "solver_agnostic": true,
+    "scored_columns": [
+      "validator_pass",
+      "runnable_project",
+      "execution_success"
+    ],
+    "axes": "SCF x3 · EOS contract scan"
+  },
+  "workflow_contract": {
+    "schema_version": 1,
+    "case_id": "diamond_eos_three_point_compact",
+    "contract_kind": "solver_neutral_structure",
+    "template_ids": [
+      "eos_scan"
+    ],
+    "expected_instances": [
+      {
+        "id": "scf_1",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "scf_2",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      },
+      {
+        "id": "scf_3",
+        "calculation_type": "self-consistent",
+        "execution_required": true
+      }
+    ]
+  },
+  "primary_reference_metrics": [
+    "three_runs_completed",
+    "minimum_energy_point_identified",
+    "all_steps_completed",
+    "separate_scan_outputs_present",
+    "eos_scan_variation_present",
+    "materials_project_lattice_match"
+  ],
+  "mp_reference_id": "mp-66",
+  "expected_files": []
+}

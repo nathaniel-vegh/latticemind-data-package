@@ -1,0 +1,29 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+atom.element = [1 1];
+atom.xyz = [...
+    0 0 0;
+    0 0 1.21;
+];
+atom.magmomd = [1 90 0; 1 90 120];
+domain.latvec = [...
+    10.0 0.0 0.0;
+    0.0 10.0 0.0;
+    0.0 0.0 15.0;
+];
+domain.lowres = 0.4;
+domain.fourierinit = false;
+element(1).species = 'O';
+element(1).path = './pseudopotentials/O_PBE_TM_DZP.mat';
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [1 1 1];
+kpoint.sampling = 'tetrahedron+blochl';
+spin.type = 'non-collinear';
+option.centerMolecule = true;
+option.saveDensity = true;
+option.maxSCFiteration = 100;
+units.length = 'Angstrom';
+symmetry.spacesymmetry = false;
+symmetry.pointsymmetry = false;
+symmetry.timereversal = false;

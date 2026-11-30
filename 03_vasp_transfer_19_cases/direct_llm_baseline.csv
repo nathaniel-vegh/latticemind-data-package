@@ -1,0 +1,5 @@
+workflow_type,runnable_inputs,cases
+single SCF,3,4
+multipoint scan,1,2
+dependency chain,3,13
+all cases,7,19

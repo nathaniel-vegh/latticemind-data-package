@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "case_id": "sio2_alpha_quartz_scf",
+  "title": "Alpha-quartz SiO2 reference-cell SCF",
+  "created": "2026-05-05",
+  "reference_status": "materials_project_backed_objective_policy",
+  "source": "Materials Project summary API values retrieved for relaxed PBE-facing benchmark scoring; RESCU total energies and Fermi levels are not compared directly to MP VASP values.",
+  "metrics": {
+    "self_consistent_run_completed": {
+      "metric": "self_consistent_run_completed",
+      "required": true,
+      "extractor": "self_consistent_run_completed",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "oracle_type": "workflow_or_artifact_presence",
+      "signature": "scored by deterministic harness checks"
+    },
+    "oxide_network_preserved": {
+      "metric": "oxide_network_preserved",
+      "required": true,
+      "extractor": "oxide_network_preserved",
+      "source": "publish_ready_objective_oracle_bootstrap_2026-05-05",
+      "descriptor": {
+        "species_counts": {
+          "Si": 1,
+          "O": 2
+        },
+        "min_atom_count": 3,
+        "prototype": "alpha quartz SiO2 network"
+      },
+      "units": "structure_descriptor",
+      "signature": "oxide_network_preserved"
+    },
+    "materials_project_lattice_match": {
+      "metric": "materials_project_lattice_match",
+      "required": true,
+      "extractor": "materials_project_lattice_match",
+      "source": "Materials Project summary API, mp-7000",
+      "materials_project_url": "https://materialsproject.org/materials/mp-7000",
+      "materials_project_material_id": "mp-7000",
+      "retrieved": "2026-05-05",
+      "target_lengths_angstrom": [
+        4.915,
+        4.915,
+        5.4313
+      ],
+      "tolerance_rel": 0.1,
+      "tolerance_abs": 0.15
+    }
+  },
+  "updated": "2026-05-05",
+  "materials_project": {
+    "material_id": "mp-7000",
+    "url": "https://materialsproject.org/materials/mp-7000",
+    "retrieved": "2026-05-05",
+    "label": "alpha-quartz SiO2",
+    "comparability": "direct_material_or_requested_prototype",
+    "fields": {
+      "material_id": "mp-7000",
+      "formula_pretty": "SiO2",
+      "band_gap": 5.719,
+      "is_metal": false,
+      "is_magnetic": false,
+      "ordering": "NM",
+      "total_magnetization": 0.0,
+      "energy_above_hull": 0.0,
+      "is_stable": true,
+      "deprecated": false,
+      "symmetry": {
+        "crystal_system": "Trigonal",
+        "symbol": "P3_121",
+        "hall": null,
+        "number": 152,
+        "point_group": "32",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.6.0"
+      },
+      "lattice": {
+        "a": 4.914966,
+        "b": 4.914966353455409,
+        "c": 5.43130114,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 119.99999127648242,
+        "volume": 113.6254509687595
+      },
+      "conventional_lattice": {
+        "a": 4.914966176727704,
+        "b": 4.914966176727704,
+        "c": 5.43130114,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 119.99999999999999,
+        "volume": 113.62544098063607
+      }
+    }
+  },
+  "database_citation": {
+    "database": "Materials Project",
+    "homepage": "https://materialsproject.org",
+    "paper": "A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder, K. A. Persson, 'Commentary: The Materials Project: A materials genome approach to accelerating materials innovation', APL Materials 1, 011002 (2013)",
+    "doi": "10.1063/1.4812323",
+    "data_license": "CC BY 4.0"
+  }
+}

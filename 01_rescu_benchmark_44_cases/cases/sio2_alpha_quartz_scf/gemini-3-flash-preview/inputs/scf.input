@@ -1,0 +1,16 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/sio2_scf';
+units.domain.latvec = 'Bohr';
+units.length = 'Bohr';
+domain.latvec = [9.278555271912532 0.0 0.0; -4.639277635956264 8.035464575894283 0.0; 0.0 0.0 10.20452107297916];
+domain.lowres = 0.25;
+atom.element = [1,1,1,2,2,2,2,2,2];
+atom.fracxyz = [0.4697 0.0 0.666666666666667; 0.0 0.4697 0.3333333333333335; 0.5303 0.5303 2.220446049250313e-16; 0.4135 0.2669000000000001 0.7856; 0.7331 0.14659999999999995 0.45226666666666665; 0.8533999999999999 0.5865000000000001 0.11893333333333334; 0.2669000000000001 0.41350000000000003 0.21440000000000006; 0.14659999999999998 0.7331 0.5477333333333334; 0.5864999999999999 0.8534 0.8810666666666667];
+element(1).path = 'pseudopotentials/Si_PBE_TM_DZP.mat';
+element(1).species = 'Si';
+element(2).path = 'pseudopotentials/O_PBE_TM_DZP.mat';
+element(2).species = 'O';
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [6,6,5];
+kpoint.shift = [0.5,0.5,0];
+option.saveDensity = true;

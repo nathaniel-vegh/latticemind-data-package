@@ -1,0 +1,20 @@
+info.calculationType = 'self-consistent';
+info.savepath = './results/scf';
+atom.element = [1];
+atom.fracxyz = [...
+    0 0 0;
+];
+element(1).species = 'Nb';
+element(1).path = './pseudopotentials/Nb_PBE_TM_DZP.mat';
+domain.latvec = [...
+    -1.655 1.655 1.655;
+    1.655 -1.655 1.655;
+    1.655 1.655 -1.655;
+];
+domain.lowres = 0.5;
+functional.libxc = true;
+functional.list = {'XC_GGA_X_PBE' 'XC_GGA_C_PBE'};
+kpoint.gridn = [12 12 12];
+kpoint.sampling = 'tetrahedron+blochl';
+units.length = 'Angstrom';
+option.maxSCFiteration = 100;

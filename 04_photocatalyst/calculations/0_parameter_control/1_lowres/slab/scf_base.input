@@ -1,0 +1,34 @@
+LCAO.status = true;
+info.calculationType = 'self-consistent';
+
+info.savepath = './results/scf_lrTAG';
+info.outfile  = './results/scf_lrTAG.out';
+
+atom.xyz = './slab_110_3x3.xyz';
+
+element(1).species = 'Ga';
+element(1).path    = './Ga_PBE_TM_DZP.mat';
+
+element(2).species = 'In';
+element(2).path    = './In_PBE_TM_DZP.mat';
+
+element(3).species = 'N';
+element(3).path    = './N_PBE_TM_DZP.mat';
+
+% Lattice vectors injected by runalllowres.py (Angstrom)
+domain.latvec = [
+LATVEC_BLOCK
+];
+units.domain.latvec = 'Angstrom';
+units.atom.xyz      = 'Angstrom';
+
+domain.lowres = LOWRES;
+
+% k grid injected too (lets you switch Gamma vs 2x2x1 cleanly)
+kpoint.gridn = KGRID;
+
+functional.list = {'XC_GGA_X_PBE','XC_GGA_C_PBE'};
+eigensolver.emptyBand = 1;
+
+force.status = false;
+smi.lwork = 1000000;

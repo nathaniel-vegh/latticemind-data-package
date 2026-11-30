@@ -1,0 +1,156 @@
+{
+  "energy_spread_mev_per_atom": {
+    "metric": "energy_spread_mev_per_atom",
+    "value": 0.05941573393908328,
+    "units": "meV/atom",
+    "source_file": "project_root/results/scf_k444.mat",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "point_count": 3
+  },
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/scf_k444.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.839589821842953,
+          3.839589821842953,
+          3.839589821842953
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf_k444.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          5.43,
+          5.43,
+          5.43
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf_k666.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.839589821842953,
+          3.839589821842953,
+          3.839589821842953
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf_k666.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          5.43,
+          5.43,
+          5.43
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf_k888.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          3.839589821842953,
+          3.839589821842953,
+          3.839589821842953
+        ]
+      },
+      {
+        "source": "project_root/inputs/scf_k888.input (fcc conventional-equivalent)",
+        "kind": "input_equivalent",
+        "lengths_angstrom": [
+          5.43,
+          5.43,
+          5.43
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k444.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.8395898197302176,
+          3.8395898197302176,
+          3.8395898197302176
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k444.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.8395898197302176,
+          3.8395898197302176,
+          3.8395898197302176
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k666.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.8395898197302176,
+          3.8395898197302176,
+          3.8395898197302176
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k666.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.8395898197302176,
+          3.8395898197302176,
+          3.8395898197302176
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k888.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.8395898197302176,
+          3.8395898197302176,
+          3.8395898197302176
+        ]
+      },
+      {
+        "source": "project_root/results/scf_k888.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          3.8395898197302176,
+          3.8395898197302176,
+          3.8395898197302176
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/scf_k444.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 12
+  },
+  "materials_project_electronic_character": {
+    "metric": "materials_project_electronic_character",
+    "value": {
+      "band_gap": {
+        "metric": "materials_project_band_gap_ev",
+        "value": 0.7087353152213781,
+        "units": "eV",
+        "source_file": "project_root/results/si_scf_k4.mat",
+        "confidence": 1.0,
+        "failure_reason": "",
+        "dataset": "energy/ksnrg + energy/nocc",
+        "preferred_gap_source": "band_or_scf"
+      },
+      "dos_at_fermi": {
+        "metric": "dos_at_fermi",
+        "value": null,
+        "units": "",
+        "source_file": "",
+        "confidence": 0.0,
+        "failure_reason": "DOS energy and value arrays were not found"
+      }
+    },
+    "units": "electronic_signature",
+    "source_file": "",
+    "confidence": 0.75,
+    "failure_reason": ""
+  }
+}

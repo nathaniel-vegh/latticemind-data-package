@@ -1,0 +1,7 @@
+info.calculationType = 'band-structure';
+info.savepath = './results/band/bandstructure';
+rho.in = './results/scf';
+kpoint.type = 'line';
+kpoint.gridn = 128;
+kpoint.sympoints = {'L' 'G' 'X' 'U' 'K' 'G'};
+units.energy = 'unspecified';

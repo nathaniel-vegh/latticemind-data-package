@@ -1,0 +1,101 @@
+{
+  "minimum_energy_point_identified": {
+    "metric": "eos_fit",
+    "value": 2.5099252617088,
+    "units": "Angstrom",
+    "source_file": "project_root/results/eos_2.mat",
+    "confidence": 0.8,
+    "failure_reason": "",
+    "point_count": 3,
+    "energy_spread_mev_per_atom": 0.5394959077049677,
+    "minimum_index": 1,
+    "lattice_values": [
+      2.4844161387979784,
+      2.5222498871045467,
+      2.560083635411115
+    ]
+  },
+  "materials_project_lattice_match": {
+    "metric": "materials_project_lattice_match",
+    "value": [
+      {
+        "source": "project_root/inputs/eos_1.input",
+        "kind": "input",
+        "lengths_angstrom": [2.496086938, 2.496086938, 2.496086938]
+      },
+      {
+        "source": "project_root/inputs/eos_2.input",
+        "kind": "input",
+        "lengths_angstrom": [
+          2.522249888492415,
+          2.522249888492415,
+          2.522249888492415
+        ]
+      },
+      {
+        "source": "project_root/inputs/eos_3.input",
+        "kind": "input",
+        "lengths_angstrom": [2.548412839, 2.548412839, 2.548412839]
+      },
+      {
+        "source": "project_root/results/eos_1.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4844161387979784,
+          2.4844161387979784,
+          2.4844161387979784
+        ]
+      },
+      {
+        "source": "project_root/results/eos_1.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.4844161387979784,
+          2.4844161387979784,
+          2.4844161387979784
+        ]
+      },
+      {
+        "source": "project_root/results/eos_2.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5222498871045467,
+          2.5222498871045467,
+          2.5222498871045467
+        ]
+      },
+      {
+        "source": "project_root/results/eos_2.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.5222498871045467,
+          2.5222498871045467,
+          2.5222498871045467
+        ]
+      },
+      {
+        "source": "project_root/results/eos_3.h5",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.560083635411115,
+          2.560083635411115,
+          2.560083635411115
+        ]
+      },
+      {
+        "source": "project_root/results/eos_3.mat",
+        "kind": "result",
+        "lengths_angstrom": [
+          2.560083635411115,
+          2.560083635411115,
+          2.560083635411115
+        ]
+      }
+    ],
+    "units": "Angstrom",
+    "source_file": "project_root/inputs/eos_1.input",
+    "confidence": 0.85,
+    "failure_reason": "",
+    "candidate_count": 9
+  }
+}
